@@ -43,17 +43,22 @@ See [`wiki/pillars.md`](wiki/pillars.md) for the live Coverage & Gap Map showing
 
 ```text
 .
-├── AGENTS.md           # Compiler invariants, 16 Focus Pillars, and INGEST/QUERY/LINT/SYNTHESIZE specs
+├── AGENTS.md           # Compiler invariants, 16 Focus Pillars, and workflow specs
+├── .agents/skills/     # Reusable agent workflows (research, ingest, wiki-audit, synthesize-site)
 ├── sources.yaml        # Tiered RSS and YouTube feeds
-├── state.json          # Ingestion cursor state for fetch_sources.py
+├── state.json          # Ingestion cursor state for fetch_sources.py and fetch_url.py
 ├── scripts/
 │   ├── fetch_sources.py
-│   └── lint_wiki.py
+│   ├── fetch_url.py    # Targeted primary-source archiver for raw/research/
+│   └── lint_wiki.py    # Structural linter for wiki/
 ├── site/               # VitePress web portal (srcDir: ../wiki)
 ├── tests/
-│   └── test_fetch_sources.py
+│   ├── test_fetch_sources.py
+│   ├── test_fetch_url.py
+│   └── test_wiki_lint.py
 ├── raw/                # Immutable primary sources (never edit)
 │   ├── articles/       # Markdown articles with frontmatter
+│   ├── research/       # Verbatim primary sources archived via fetch_url.py
 │   └── talks/          # YouTube talk transcripts with frontmatter
 └── wiki/               # Compiled knowledge (Reference + Human Synthesis layers)
     ├── home.md         # Human-facing landing page (rewritten to / in VitePress)
@@ -66,11 +71,20 @@ See [`wiki/pillars.md`](wiki/pillars.md) for the live Coverage & Gap Map showing
     └── watchlist/      # Unproven tools and contested claims (60-day TTL)
 ```
 
-## Operational Workflows
+## Agent Skills & Operational Workflows
 
-### 1. Fetch New Sources (`fetch_sources.py`)
+All multi-step maintenance loops live in `.agents/skills/`, so you can trigger them with a short natural-language request instead of pasting long prompts:
 
-Preview new items without writing files:
+| Skill | When to use | Example prompt |
+| :--- | :--- | :--- |
+| [`research`](.agents/skills/research/SKILL.md) | Investigate a topic or close a `wiki/pillars.md` gap | *"Research \<topic\>"* |
+| [`ingest`](.agents/skills/ingest/SKILL.md) | Compile pending `raw/` files in `state.json` into `wiki/` | *"Run ingest on pending sources"* |
+| [`wiki-audit`](.agents/skills/wiki-audit/SKILL.md) | Split overgrown pages, reconcile contradictions, audit 60-day `watchlist/` TTLs | *"Run a wiki-audit pass"* |
+| [`synthesize-site`](.agents/skills/synthesize-site/SKILL.md) | Refresh `wiki/guides/` narrative prose, weave cross-links, and verify `site/` | *"Run synthesize-site"* |
+
+### 1. Fetch New Sources (`fetch_sources.py` & `fetch_url.py`)
+
+Preview new feed items without writing files:
 
 ```bash
 uv run python scripts/fetch_sources.py --dry-run
@@ -88,30 +102,36 @@ Backfill YouTube channels via `yt-dlp` (with optional per-source cap):
 uv run python scripts/fetch_sources.py --backfill --limit 20
 ```
 
-Run checks after any script/test edit:
+Archive specific primary URLs into `raw/research/` (used by the `research` skill):
 
 ```bash
-uv run ty check && uv run ruff check . && uv run pytest
+uv run python scripts/fetch_url.py --tag <slug> <url_1> <url_2> ...
 ```
 
-### 2. INGEST (Compile `raw/` → `wiki/`)
+### 2. RESEARCH (Scout → Archive → Compile)
 
-Copy-paste prompt for an agent session:
+Ask an agent *"Research \<topic\>"* (or *"Close the gap in Pillar N"*). Using `.agents/skills/research/SKILL.md`, it will scout 5–10 high-signal primary sources, archive them verbatim into `raw/research/` via `scripts/fetch_url.py`, run `ingest` into `wiki/`, update `wiki/pillars.md` and `wiki/guides/` links, run checks, and commit/push.
 
-```text
-Follow AGENTS.md (including Signal Filter) and run INGEST on all uncompiled files in raw/ (entries in state.json with compilation_status "pending" or unset). Read wiki/index.md first, update existing wiki/concepts/ or wiki/playbooks/ pages rather than creating duplicates, preserve disagreements in ## Tensions & Trade-offs, keep pages under ~250 lines, update compilation_status in state.json ("ingested" or "rejected_signal"), and update wiki/index.md and wiki/log.md.
-```
+### 3. INGEST (Compile `raw/` → `wiki/`)
 
-### 3. LINT (Audit `wiki/` Integrity)
+After running `fetch_sources.py`, ask an agent to *"Run ingest"*. Using `.agents/skills/ingest/SKILL.md`, it triages `"pending"` entries in `state.json`, updates existing `wiki/concepts/` or `wiki/playbooks/` pages (or creates new atomic pages `<= 260` lines), preserves disagreements in `## Tensions & Trade-offs`, and updates `state.json`, `wiki/index.md`, and `wiki/log.md`.
 
-Run deterministic structural checks first:
+### 4. LINT & Audit (`lint_wiki.py` + `wiki-audit`)
+
+Run deterministic structural checks anytime:
 
 ```bash
 uv run python scripts/lint_wiki.py
 ```
 
-Then run LLM review strictly for semantic contradictions and topic-splitting:
+Periodically ask an agent to *"Run a wiki-audit pass"* (`.agents/skills/wiki-audit/SKILL.md`) to split pages approaching 260 lines, reconcile unlinked contradictions into `## Tensions & Trade-offs`, and graduate or prune 60-day `wiki/watchlist/` items.
 
-```text
-Follow AGENTS.md and run LINT across wiki/: run `uv run python scripts/lint_wiki.py` first for structural checks, then review pages strictly for contradicted claims not captured in ## Tensions & Trade-offs and any multi-topic grab-bag pages that violate the Single-Mechanism Rule.
+### 5. CONNECT + SYNTHESIZE & Build Site
+
+After major ingestion batches, ask an agent to *"Run synthesize-site"* (`.agents/skills/synthesize-site/SKILL.md`) to keep 100% of atomic pages reachable from `wiki/guides/` in narrative prose and verify the VitePress build:
+
+```bash
+uv run python scripts/lint_wiki.py
+uv run ty check && uv run ruff check . && uv run pytest
+npm --prefix site run docs:build
 ```
