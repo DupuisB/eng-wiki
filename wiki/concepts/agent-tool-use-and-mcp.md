@@ -3,11 +3,16 @@ topic: Agent Tool Use, MCP Design, and Code Mode
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2025-06-12-what-are-mcp-servers.md
   - raw/articles/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-desktop.md
+  - raw/articles/2025-08-25-build-better-agents-with-morphllm.md
   - raw/articles/2025-09-11-writing-effective-tools-for-agents-with-agents.md
   - raw/articles/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.md
+  - raw/articles/2025-11-06-you-should-write-an-agent.md
   - raw/articles/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.md
   - raw/articles/2026-03-04-designing-mcp-tools-for-agents-lessons-from-building-datadogs-mcp-server.md
+  - raw/articles/2026-09-03-your-agent-speaks-mcp-give-it-a-computer.md
+  - raw/articles/2026-10-23-feng-shui-for-robots-the-fly-mcp-server.md
   - raw/articles/2026-11-13-kitesurf-is-now-open-source.md
   - raw/articles/2026-11-25-introducing-search-for-agents.md
 ---
@@ -28,6 +33,11 @@ Stuffing dozens of 1:1 REST-wrapped MCP tools into context consumes **55K–134K
 - **SQL over raw fetch**: Exposing a SQL query tool lets agents `SELECT`/`COUNT`/`LIMIT` in-engine rather than brute-force fetching raw logs (`raw/articles/2026-03-04-designing-mcp-tools-for-agents-lessons-from-building-datadogs-mcp-server.md`).
 - **Packaging (`.mcpb`)**: Bundles local MCP servers + deps + `manifest.json` with OS keychain secret storage and MDM/GPO enterprise controls (`raw/articles/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-desktop.md`).
 - **Agent-native web & browser interfaces**: Cloudflare **Search for Agents** exposes `/.well-known/search` (via `GET` or HTTP `QUERY` RFC 10008) returning ranked Markdown chunks rather than pre-generated answers (`raw/articles/2026-11-25-introducing-search-for-agents.md`); **Kitesurf** compiles Rust browser engines (Blitz/Stylo/Linebender) to Wasm + Dynamic Workers exposing CDP/WebMCP without Chromium containers (`raw/articles/2026-11-13-kitesurf-is-now-open-source.md`).
+
+### 3. Secret Isolation, Context Segregation, and Fast Apply
+- **Local Stdio Secret Exposure**: Stdio MCPs store plaintext tokens in `claude_desktop_config.json` / `settings.json`, exposing them to any other local MCP server; prefer remote isolated VMs behind OAuth (`mcp.fly.io`, 5-Sprite cap, `read-only`/`destructive` annotations, MCP resource refs instead of raw file dumps) (`raw/articles/2025-06-12-what-are-mcp-servers.md`, `raw/articles/2026-09-03-your-agent-speaks-mcp-give-it-a-computer.md`, `raw/articles/2026-10-23-feng-shui-for-robots-the-fly-mcp-server.md`).
+- **Segregated Context Arrays vs. MCP Bloat**: Custom ~30-line agent loops can segregate sub-agent toolsets and token budgets directly (`raw/articles/2025-11-06-you-should-write-an-agent.md`).
+- **Semantic Edit Merging (`Morph Fast Apply`)**: Vendor-reported **98% accuracy in ~6 s/file** (>4,500 tok/s) vs. **86% in ~35 s** for search-and-replace (`raw/articles/2025-08-25-build-better-agents-with-morphllm.md`).
 
 ## Quantitative Benchmarks
 - **Tool Search Tool**: Cut initial context **77K $\rightarrow$ 8.7K tokens (-85%)** and raised MCP eval accuracy on Opus 4 (**49% $\rightarrow$ 74%**) and Opus 4.5 (**79.5% $\rightarrow$ 88.1%**) (`raw/articles/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.md`).

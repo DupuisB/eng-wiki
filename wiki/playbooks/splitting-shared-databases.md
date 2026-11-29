@@ -1,8 +1,9 @@
 ---
 topic: Splitting Shared Monolith Databases at Scale
-confidence: medium
+confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2022-11-22-amazon-s-distributed-computing-manifesto.md
   - raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md
 ---
 
@@ -18,6 +19,9 @@ Prerequisites: an opinionated service framework (`Rapid`), managed DB platform (
 
 ## Quantitative Impact
 - Created **30+ domain schemas**, deleted **>70 dead tables**, and completed full datacenter migrations with **<5 seconds** write-cutover downtime (`raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md`).
+
+## Historical Context: Amazon's 1997–1998 Manifesto
+- Direct client-to-DB access ($147M $\to$ >$600M sales) coupled schemas to app deployments and bottlenecked the central DB; Amazon's Distributed Computing Manifesto encapsulated data behind three-tier SOA APIs—a warning against reintroducing tight schema coupling in modern two-tier/embedded-DB apps (`raw/articles/2022-11-22-amazon-s-distributed-computing-manifesto.md`).
 
 ## Tensions & Trade-offs
 - **Architectural purity vs. adoption (2025-06-17)**: Allowing teams to add new tables to restricted schemas and migrate table-by-table (or via table-level ACLs for Auth) avoided a feature freeze; upfront platform cost (`Rapid` + `OrgStore` + `PG Proxy`) is only justified once shared-DB pain is severe (`raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md`).

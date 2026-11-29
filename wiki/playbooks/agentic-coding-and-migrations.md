@@ -4,6 +4,10 @@ confidence: high
 last_verified: 2026-11-29
 sources:
   - raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md
+  - raw/articles/2025-12-16-on-the-success-of-natural-language-programming.md
+  - raw/articles/2026-01-18-why-i-stopped-using-nbdev.md
+  - raw/articles/2026-04-09-spec-driven-development-isn-t-waterfall.md
+  - raw/articles/2026-05-03-how-to-work-and-compound-with-ai.md
   - raw/articles/2026-06-23-how-we-migrated-a-live-routing-system-using-ai-assisted-refactoring.md
   - raw/articles/2026-11-18-quoting-daniel-stenberg.md
   - raw/articles/2026-11-25-migrating-our-messages-api-to-rust.md
@@ -26,6 +30,11 @@ sources:
   - **Three-tier loop**: Inner local sandbox (<1s, synthetic reproducers) $\rightarrow$ Slack human PR review seam (catches shortcuts like hardcoding remote tool definitions) $\rightarrow$ Production shadow verification + `CLAUDE.md` rule capture (`raw/articles/2026-11-25-migrating-our-messages-api-to-rust.md`).
 - **Datadog Routing Migration (FDB $\rightarrow$ PostgreSQL + DuckDB)**: Human-designed schema behind an existing `Controller` interface + AI-generated "why" intent docs + stub-test-iterate loop + 30-second live blue/green diffing (`raw/articles/2026-06-23-how-we-migrated-a-live-routing-system-using-ai-assisted-refactoring.md`).
 - **Batch-write then build**: With 140 parallel agents writing compiler v3, suppress incremental builds until the batch lands, then switch to long-lived subagents (`raw/talks/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-sumner-anthropic.md`).
+
+### 3. Spec-Driven Development, Typed Codebases, & Compounding Context
+- **Typed Languages & Conventional Trees**: Dropping `nbdev` for TypeScript/Next.js eliminates notebook-vs-source confusion; **94%** of LLM TypeScript compile errors are type violations (`raw/articles/2026-01-18-why-i-stopped-using-nbdev.md`).
+- **Spec-Driven Development (SDD) & Neurosymbolic Loops**: SDD (`Kiro` + EARS/RFC2119 + Lean/TLA+) pulls designs *up* into versioned specs for long-horizon agents (`raw/articles/2026-04-09-spec-driven-development-isn-t-waterfall.md`, `raw/articles/2025-12-16-on-the-success-of-natural-language-programming.md`).
+- **Compounding Workflow**: Separate `~/vault` (with annotated `INDEX.md`) from `~/src`, avoid `@import` in `CLAUDE.md`, refine `SKILL.md` from corrected transcripts rather than direct edits, and run a fresh-context pair-programmer pane to catch execution/direction drift (`raw/articles/2026-05-03-how-to-work-and-compound-with-ai.md`).
 
 ## Quantitative Benchmarks
 - **Messages API (Python $\rightarrow$ Rust)**: **~70% less CPU/req**, **~20% faster median TTFT**, zero downtime; incremental FFI cut CPU only **8–10%** due to 3 boundary crossings/token. At April milestone, Rust passed **~98% of tests** while matching only **~25%** of production inputs (`raw/articles/2026-11-25-migrating-our-messages-api-to-rust.md`).

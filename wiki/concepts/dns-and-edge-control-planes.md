@@ -3,6 +3,7 @@ topic: DNS Control Planes, Synthetic Probing, and Git Serving at Scale
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2020-10-21-why-i-switched-from-netlify-back-to-github-pages.md
   - raw/articles/2026-08-19-20-the-ci-traffic-without-getting-slower-how-we-rebuilt-git-serving-at-datadog.md
   - raw/articles/2026-10-13-redesigning-source-control-at-anthropic.md
   - raw/articles/2026-11-02-how-we-halved-dns-build-delay-and-cut-memory-use-by-85.md
@@ -26,6 +27,9 @@ sources:
 
 ### 4. DNS-Layer Blocking Failures (`Quad9` France Withdrawal)
 - Court-ordered copyright DNS blocking forced Quad9 (`9.9.9.9`) out of France; because Quad9 doesn't log users, hardcoded IoT/hospitals suffer silent outages while users bypass blocks in <1 min (`raw/articles/2026-11-17-quad9s-withdrawal-from-france-a-canary-in-the-coal-mine.md`).
+
+### 5. DNS Migration Pitfalls
+- Nameserver cuts to hosts that don't auto-migrate MX records (e.g., Netlify) silently bounce email for days; pairing external proxy Origin certs with another host's TLS can trigger `Peer's Certificate issuer is not recognized` errors (`raw/articles/2020-10-21-why-i-switched-from-netlify-back-to-github-pages.md`).
 
 ## Tensions & Trade-offs
 - **Correctness vs. OOM on mega-zones (2026-11-02)**: "Never turn uncertainty into less work" holds everywhere except >20M-record zones that OOM on full builds, requiring a bounded targeted fallback (`raw/articles/2026-11-02-how-we-halved-dns-build-delay-and-cut-memory-use-by-85.md`).

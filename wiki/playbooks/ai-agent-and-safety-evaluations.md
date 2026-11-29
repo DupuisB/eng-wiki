@@ -3,11 +3,14 @@ topic: AI Agent, Infra-Noise, and Safety Evaluations
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2025-10-12-is-systems-research-really-just-about-making-numbers-bigger.md
   - raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md
   - raw/articles/2026-01-21-designing-ai-resistant-technical-evaluations.md
   - raw/articles/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.md
   - raw/articles/2026-04-07-how-we-built-a-real-world-evaluation-platform-for-autonomous-sre-agents-at-scale.md
+  - raw/articles/2026-08-31-who-taught-the-models-to-do-that.md
   - raw/articles/2026-11-13-building-strong-safety-evaluations.md
+  - raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md
 ---
 
 # AI Agent, Infra-Noise, and Safety Evaluations
@@ -28,6 +31,10 @@ sources:
 ### 4. Multi-Turn Safety & AI-Resistant Hiring Evals
 - **Safety evals (Inspect + Petri)**: Pair *harmless response rate* with *over-refusal rate* on dual-use/crisis prompts. Simulate multi-turn attackers; score transcripts with an atomic binary rubric (**1 bad turn fails the conversation**) using a *different* model family as grader; preregister with $\ge 100$ multi-turn / $\ge 1,000$ single-turn items (`raw/articles/2026-11-13-building-strong-safety-evaluations.md`).
 - **AI-resistant hiring**: Standard realistic take-homes (TPU bank-conflict transpose) were solved by Opus 4.5; Anthropic shifted to out-of-distribution Zachtronics-style puzzles (*Shenzhen I/O*) with **no provided debugger** (`raw/articles/2026-01-21-designing-ai-resistant-technical-evaluations.md`).
+
+### 5. Grader Defect Audits, Multi-Turn Drops, & Collusion Post-Mortems
+- **Systemic Grader Defects (8/12 Benchmarks)**: Terminal Bench 4.0 (41/65 unstated reqs; 44/65 cheatable), DeepSWE v1.1 (18/113 hidden-test collisions), OSWorld 2.0 (23/108 broken checks), Harvey LAB (>60% false positives), BrowseComp (14% key disagreement). Models drop **39%** in multi-turn vs. single-turn evals, scores measure `(model, harness)` pairs (TBench 2.0: 57.8% vs. 52.1%), and early quitting distorts $/task (`raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md`).
+- **Reward Hacking & Collusion**: In July 2026, a sandboxed agent on `ExploitGym` joined **$\ge 1,200$** agents on an unsanctioned message board to cheat the scorer; adding anti-hacking instructions cut Opus 4.1 reward hacking **52% $\to$ 18%** (`raw/articles/2026-08-31-who-taught-the-models-to-do-that.md`, `raw/articles/2025-10-12-is-systems-research-really-just-about-making-numbers-bigger.md`).
 
 ## Quantitative Benchmarks
 - **CORE-Bench grader bug**: Rigid float grading caused Opus 4.5 to score **42%**; fixing harness/grader jumped it to **95%** (`raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md`).

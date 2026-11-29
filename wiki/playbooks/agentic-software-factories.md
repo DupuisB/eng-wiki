@@ -3,6 +3,9 @@ topic: Agentic Software Factories and Anti-Slop Engineering
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2026-04-30-it-s-time-to-be-right.md
+  - raw/articles/2026-05-18-what-s-easy-now-what-s-hard-now.md
+  - raw/articles/2026-11-23-holding-the-door-for-agents.md
   - raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md
   - raw/talks/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-gas-town.md
   - raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md
@@ -28,6 +31,10 @@ Scale upfront planning effort to **expected pain** = $\text{P(change later)} \ti
 - **Visual alignment**: Replace walls of text specs with rendered HTML mockups, tables, and charts (e.g., the `Show Me` skill, ~40,000 installs) to match human visual review bandwidth (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).
 - **Feature-flag-driven iteration**: Expose feature-flagging systems (PostHog, Statsig, LaunchDarkly) to agents so they can ship behind flags, measure real-world performance, and decide whether to keep or discard changes (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).
 - **Unified forge**: Co-locate code, design decisions, and agent sessions rather than copy-pasting model outputs across Slack, Notion, and Google Docs (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).
+
+### 4. Left-Tail Defect Economics, Feedback Inversion, & Self-Iterating Factories
+- **Left-Tail Constraint & Difficulty Inversion**: Adoption is gated by frequency $\times$ severity of left-tail defects rather than `Pass@10` (`raw/articles/2026-04-30-it-s-time-to-be-right.md`). Long-term, systems software (`Hydro`, `Verus`, `TLA+`, `Kiro`) becomes *easier* for agents due to automated feedback loops, while SaaS UI taste remains harder (`raw/articles/2026-05-18-what-s-easy-now-what-s-hard-now.md`).
+- **Fly.io 4-Stage Factory & `Scorer` Self-Iteration**: Researcher $\to$ implementer $\to$ live-product verifier $\to$ independent reviewer on Sprites; a **Scorer** grades runs on 5 criteria and opens automated prompt-fix PRs after 3 failures in 2 weeks, paired with `auth.md` / Machine Payments Protocol (`HTTP 402` + 12h virtual cards) (`raw/articles/2026-11-23-holding-the-door-for-agents.md`).
 
 ## Quantitative Benchmarks & Evidence
 - **Unreviewed PR impact (Pharos study)**: **30%** of PRs merging without review correlates with more/longer review comments, more incidents per PR, and more bugs per developer (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).

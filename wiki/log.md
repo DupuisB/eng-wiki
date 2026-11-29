@@ -19,3 +19,8 @@
 - Split `wiki/concepts/cloud-iam-chatops-and-post-quantum-privacy.md` into `cloud-iam-and-security-chatops.md` and `post-quantum-anonymous-credentials.md`.
 - Split `wiki/concepts/high-scale-ui-and-data-visualization.md` into `browser-ui-rendering-and-scheduling.md`, `high-scale-data-visualization.md`, and `steganographic-screenshot-watermarking.md`.
 - Updated `wiki/index.md` (total: 30 concepts, 12 playbooks, 1 watchlist = 43 pages).
+
+## 2026-11-29 — Map-Reduce INGEST (409 unindexed files across 20 batches)
+- Partitioned 409 unindexed `raw/articles/` files into 20 parallel map batches (`.tmp/batch-1.md`..`.tmp/batch-20.md`), extracting 243 high-signal sources and filtering 166 low-signal/career/tutorial files.
+- Reduced into 33 new atomic single-mechanism pages and 18 updated existing pages across `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` (total: 63 concepts, 20 playbooks, 1 watchlist = 84 pages covering 438 high-signal `raw/` sources).
+- Updated `wiki/index.md` and `wiki/log.md`, removed `.tmp/`, and verified green `lint_wiki.py` and `pytest`.

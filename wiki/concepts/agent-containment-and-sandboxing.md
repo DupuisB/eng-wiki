@@ -4,8 +4,11 @@ confidence: high
 last_verified: 2026-11-29
 sources:
   - raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md
+  - raw/articles/2026-01-12-agent-safety-is-a-box.md
+  - raw/articles/2026-02-02-how-to-run-untrusted-code-safely.md
   - raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md
   - raw/articles/2026-05-25-how-we-contain-claude-across-products.md
+  - raw/articles/2026-06-08-building-agents-that-don-t-break-themselves.md
   - raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md
   - raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md
 ---
@@ -27,6 +30,9 @@ Users approve **~93%** of interactive permission prompts due to approval fatigue
 
 ### 3. Neurosymbolic Ontology & Hook Guardrails
 - Attach deterministic validators (`Pydantic`, `SHACL`, `SPARQL`, `SWRL`, `ODRL`) backed by a 4-tier ontology ladder (Taxonomy $\rightarrow$ RDFS/OWL Ontology $\rightarrow$ PROV-O Knowledge Graph $\rightarrow$ Governance rules, bootstrapped from `schema.org`/`FOAF`/`SKOS`) to frontier harness lifecycle hooks (`PreToolUse`, `PostToolUse`, `UserPromptSubmit`) (`raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md`).
+
+- **Deterministic Gateway & Cedar Policies**: In-agent prompt guardrails cannot survive prompt injection; force all side-effects through an external Gateway enforcing neurosymbolic **Cedar** policies (e.g., refund `< 500`, 1/order) (`raw/articles/2026-01-12-agent-safety-is-a-box.md`).
+- **5-Requirement Hardware Sandbox & Brains-vs-Hands**: Containers share host kernels (MITRE **T1611**); untrusted code needs hardware VMs, allowlist-only egress (DNS `REFUSED` + raw IP block), external policy control, ~1–9 s CoW checkpoints (`SpriteDoc`/`Hermes`), and **zero-at-rest credential injection** (env vars injected per-command only) (`raw/articles/2026-02-02-how-to-run-untrusted-code-safely.md`, `raw/articles/2026-06-08-building-agents-that-don-t-break-themselves.md`).
 
 ## Quantitative Benchmarks
 - OS sandboxing cut permission prompts by **84%** (`raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md`).

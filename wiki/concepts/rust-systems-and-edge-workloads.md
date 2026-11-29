@@ -3,6 +3,7 @@ topic: Rust Systems Engineering, Thread-per-Core, and Edge Workloads
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2020-03-22-two-years-with-rust.md
   - raw/articles/2020-11-02-introducing-glommio-a-thread-per-core-crate-for-rust-and-linux.md
   - raw/articles/2024-05-23-how-we-migrated-our-static-analyzer-from-java-to-rust.md
   - raw/articles/2025-04-09-squeezing-every-millisecond-how-we-rebuilt-the-datadog-lambda-extension-in-rust.md
@@ -26,5 +27,6 @@ sources:
 - Fixed `opentelemetry-rust` single-slot active context into a proper context stack (**2–4× faster** context ops) + deferred-decision trace-chunk sampler (converting dropped spans to metrics), cutting trace ingestion **20×** while tripling indexed spans/service (`raw/articles/2026-09-01-making-rust-observability-reliable-at-scale-with-opentelemetry.md`).
 
 ## Tensions & Trade-offs
+- **`unsafe` Action-at-a-Distance (2020-03-22)**: In low-level Rust systems (e.g., Firecracker), `unsafe` blocks can silently violate memory/lifecycle invariants of safe code thousands of lines away (`raw/articles/2020-03-22-two-years-with-rust.md`).
 - **Portability vs. `io_uring` / native acceleration (2020-11-02, 2025-06-24)**: `Glommio` trades Linux-only `io_uring` coupling for lock-free tail latency; `dtln-rs` trades native GPU acceleration for a single Wasm `AudioWorklet` artifact (`raw/articles/2020-11-02-introducing-glommio-a-thread-per-core-crate-for-rust-and-linux.md`, `raw/articles/2025-06-24-how-we-built-a-real-time-client-side-noise-suppression-library-without-server-de.md`).
 - **Zero-regression migration vs. binary size (2025-04-09)**: Bundling the legacy Go extension for 4 ms failover delayed shipping the 7 MB binary (`raw/articles/2025-04-09-squeezing-every-millisecond-how-we-rebuilt-the-datadog-lambda-extension-in-rust.md`).

@@ -3,6 +3,7 @@ topic: Agent-Native Organization Operations and Provenance
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2026-11-24-using-ai-without-losing-your-humanity.md
   - raw/articles/2026-11-26-quoting-jack-despain-zhou.md
   - raw/articles/2026-11-26-the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features.md
   - raw/talks/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman-ramp.md
@@ -25,3 +26,4 @@ sources:
 ## Failure Modes & Tensions
 - **No sustainable feature moat (2026-11-25)**: Any shipped feature is rapidly cloned by competitors (`raw/talks/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp.md`).
 - **Voice homogenization & editorial provenance (2026-11-26)**: Unedited LLM prose erodes authorial trust by making pitches and talks sound identically like "Claude" (`raw/articles/2026-11-26-quoting-jack-despain-zhou.md`); The New York Times warned photographers against Photoshop updates bundling AI features to preserve strict photojournalistic chain-of-custody (`raw/articles/2026-11-26-the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features.md`).
+- **In-Distribution Collapse & Slop Propagation (2026-11-24)**: Cutting >80% of system prompts and periodically deleting `CLAUDE.md`/skills restores reliability at the cost of homogenized defaults ("every gap you leave, Claude fills with an in-distribution choice"); Opus 5 distillation spread overwrought prose into open models (`raw/articles/2026-11-24-using-ai-without-losing-your-humanity.md`).

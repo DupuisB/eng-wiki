@@ -7,6 +7,7 @@ sources:
   - raw/articles/2021-10-15-our-journey-taking-kubernetes-state-metrics-to-the-next-level.md
   - raw/articles/2022-04-13-its-always-dns-except-when-its-not-a-deep-dive-through-grpc-kubernetes-and-aws-n.md
   - raw/articles/2023-05-26-not-just-another-network-latency-issue-how-we-unraveled-a-series-of-hidden-bottl.md
+  - raw/articles/2024-05-09-it-s-always-tcp-nodelay-every-damn-time.md
 ---
 
 # Kubernetes Job Overhead, KSM Scaling, and Network Latency Debugging
@@ -22,6 +23,9 @@ sources:
 ### 3. Multi-Layer Network Latency & Conntrack Cascades
 - **gRPC + Cilium RPF + VPC Conntrack (`node-local-dns` outage)**: Switching gRPC to `round_robin` exposed a 300 ms reconnect backoff; ~900 clients flooded deleted pod IPs with **30,000 SYN/sec** during the 30–60 s DNS window. Because Cilium's `ens6` had no host IP (`no_addr`), Linux RPF loose mode (`rpf=2`) fell back to strict mode (`-EXDEV`) and silently dropped SYNs—exhausting **AWS VPC hypervisor conntrack** (`conntrack_allowance_exceeded`) while host `conntrack` stayed `<60k`. Fix: default gRPC backoff + Cilium `unreachable` route (`cilium#18505`) (`raw/articles/2022-04-13-its-always-dns-except-when-its-not-a-deep-dive-through-grpc-kubernetes-and-aws-n.md`).
 - **Four layered rollout latency bottlenecks**: Fixing (1) Envoy 2-core CPU throttling, (2) Linux ENA single-queue kernel bug (`cilium#18311`), (3) EC2 hypervisor `bw_*_allowance_exceeded` (network-optimized instances), and (4) `preStop` maintenance-mode draining cut remote-cache `p99` from **>1 s to <100 ms** and allowed scaling down the cache **6×** (`raw/articles/2023-05-26-not-just-another-network-latency-issue-how-we-unraveled-a-series-of-hidden-bottl.md`).
+
+### 4. `TCP_NODELAY` vs. Nagle + Delayed ACK Stalls
+- Nagle's algorithm + Delayed ACK deadlock pipelined request-response protocols for 1 RTT (~500 µs intra-DC, ms cross-AZ); enable `TCP_NODELAY` by default in latency-sensitive distributed systems and avoid non-portable `TCP_QUICKACK` (`raw/articles/2024-05-09-it-s-always-tcp-nodelay-every-damn-time.md`).
 
 ## Tensions & Trade-offs
 - **Standalone HTTP KSM vs. embedded Go library (2021-10-15)**: Embedding eliminates serialization bottlenecks at scale, requiring the Agent runner to support long-running stateful threads (`raw/articles/2021-10-15-our-journey-taking-kubernetes-state-metrics-to-the-next-level.md`).

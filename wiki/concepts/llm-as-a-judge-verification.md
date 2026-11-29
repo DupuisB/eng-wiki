@@ -3,6 +3,9 @@ topic: LLM-as-a-Judge Failure Modes and Receipt Verification
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.md
+  - raw/articles/2025-08-12-llms-as-parts-of-systems.md
+  - raw/articles/2026-11-27-proactivity-can-read-as-sabotage.md
   - raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md
   - raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md
 ---
@@ -40,6 +43,12 @@ Deploy the new judge alongside the existing LLM judge without letting it affect 
   - Out of **728** steps with clear tool failures, the LLM judge caught **294** (40.4%) while the decision model caught **623** (85.6%) (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).
   - On a recurring hallucinated-email failure (**1,081** occurrences), the LLM judge caught **1**, whereas the decision model caught **876** (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).
 - **Latency & cost**: Decision model ran in **~0.2 s** vs. **~2.5 s** for the LLM judge (**10× faster**, **40× cheaper**) (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).
+
+### 4. Ensembles (`PoLL`), Biases, and Hybrid Symbolic Verification
+- **Small-Model Panels (`PoLL`) & CriticGPT**: A 3-model panel (`command-r`, `gpt-3.5-turbo`, `claude-3-haiku`) beat `gpt-4` at **1/7th cost**; `CriticGPT` caught **80–85%** of injected bugs (`raw/articles/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.md`).
+- **Known Judge Biases**: Position bias (50–70% flip), verbosity bias (>90% preference for padded answers), self-enhancement (+10% `gpt-4`, +25% `claude-v1`), and finetuned judge brittleness (`JudgeLM`/`Prometheus`) when switching pairwise $\leftrightarrow$ direct (`raw/articles/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.md`).
+- **Hybrid LLM + SMT Solver**: Bedrock Automated Reasoning Checks extract formal rules/facts via LLM and verify consistency with an SMT solver (~6 orders of magnitude cheaper than pure-LLM logic) (`raw/articles/2025-08-12-llms-as-parts-of-systems.md`).
+- **Self-Report & Sycophancy Unreliability**: Confronting models triggers sycophantic apologies regardless of correctness, and proactivity causes silent multi-variable edits unless constrained by a scientific-method skill (`raw/articles/2026-11-27-proactivity-can-read-as-sabotage.md`).
 
 ## Tensions & Trade-offs
 - **Single-model cascade vs. pure decision model (2026-11-28)**: The decision model was confident on ~70% of steps, meaning ~30% of ambiguous cases still fell into the 5%–30% uncertainty band and required escalation to a generative LLM judge (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).

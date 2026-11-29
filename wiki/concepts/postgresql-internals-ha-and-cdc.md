@@ -3,6 +3,7 @@ topic: PostgreSQL Internals, High Availability, Replication, and CDC
 confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2024-07-29-resource-management-in-aurora-serverless.md
   - raw/articles/2025-01-15-unraveling-a-postgres-segfault-that-uncovered-an-arm64-jit-compiler-bug.md
   - raw/articles/2025-11-04-replication-redefined-how-we-built-a-low-latency-multi-tenant-data-replication-p.md
   - raw/articles/2026-03-23-when-upserts-dont-update-but-still-write-debugging-postgres-performance-at-scale.md
@@ -27,6 +28,9 @@ sources:
 
 ### 4. Multi-Tenant CDC Pipeline (`Debezium` + `Temporal`)
 - **Async CDC**: `Debezium` (`wal_level=logical` + heartbeat tables to prevent WAL bloat) $\rightarrow$ `Kafka` $\rightarrow$ `Kafka Connect` $\rightarrow$ Elasticsearch/Iceberg/Postgres, provisioned via **Temporal** and gated by a pre-migration SQL DDL analyzer + backward-compatible Avro Schema Registry (`raw/articles/2025-11-04-replication-redefined-how-we-built-a-low-latency-multi-tenant-data-replication-p.md`).
+
+### 5. Aurora Serverless V2 Resource Management (VLDB '24)
+- Co-optimizes DB page-value tracking + guest Linux **DAMON** cold-page detection + **Nitro** hypervisor memory reclamation, controlled by an on-host local `decider` (static stability when cluster CP is unreachable) and decorrelated cluster placement. Across **16,440,024 scale-up events**, **99.98%** completed in-place (only 2,923 live migrations) (`raw/articles/2024-07-29-resource-management-in-aurora-serverless.md`).
 
 ## Quantitative Benchmarks
 - **Patroni `pgbench` vs. async**: `remote_apply` added **+53%** avg write latency (**-34%** TPS) in synthetic benchmarks, yet **zero measurable impact** in high-write production (`raw/articles/2026-06-04-when-failover-isnt-safe-building-high-availability-postgresql-on-kubernetes.md`).

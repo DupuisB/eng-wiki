@@ -1,9 +1,13 @@
 ---
 topic: Contextual Retrieval and Hybrid RAG
-confidence: medium
+confidence: high
 last_verified: 2026-11-29
 sources:
+  - raw/articles/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.md
+  - raw/articles/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.md
+  - raw/articles/2023-10-09-ai-engineer-2023-keynote-building-blocks-for-llm-systems.md
   - raw/articles/2024-09-19-introducing-contextual-retrieval.md
+  - raw/articles/2025-06-22-evaluating-long-context-question-answer-systems.md
 ---
 
 # Contextual Retrieval and Hybrid RAG
@@ -20,6 +24,11 @@ Standard chunking destroys local context (e.g., *"revenue grew by 3%"* without c
 - **Contextual Embeddings alone**: **3.7%** (**-35%**) (`raw/articles/2024-09-19-introducing-contextual-retrieval.md`).
 - **Contextual Embeddings + Contextual BM25**: **2.9%** (**-49%**) (`raw/articles/2024-09-19-introducing-contextual-retrieval.md`).
 - **Contextual Embeddings + Contextual BM25 + Reranking**: **1.9%** (**-67%**) (`raw/articles/2024-09-19-introducing-contextual-retrieval.md`).
+
+## Failure Modes & Long-Context Trade-offs
+- **Untuned ANN & Chunking Traps**: Untuned cloud ANN indexes can drop recall to **~50%** (vs. ~95% tuned); 1,500-token chunks blur vectors—use section/bullet-level chunks with title/header boosts (`5×`/`2×` BM25) (`raw/articles/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.md`, `raw/articles/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.md`).
+- **Lost in the Middle & Irrelevance Blindness**: In 20-doc QA, middle-positioned answers plunge below no-RAG (even position 1 peaks at 75%), and helpful-tuned LLMs fail to abstain on irrelevant context without distance gating (`raw/articles/2023-10-09-ai-engineer-2023-keynote-building-blocks-for-llm-systems.md`).
+- **Multi-Doc Synthesis (`Loong`, 2024)**: Using RAG *reduced* performance vs. long-context baselines on dispersed cross-document comparison/clustering tasks, though `NovelQA` (>200k) shows sharp degradation past **100k tokens** (`raw/articles/2025-06-22-evaluating-long-context-question-answer-systems.md`).
 
 ## Tensions & Trade-offs
 - **Reranking depth vs. runtime latency (2024-09-19)**: Reranking 150 candidates and passing top-20 (outperforming top-10/top-5) maximizes recall at higher runtime API cost and latency; generic document summaries prepended to chunks yielded minimal gains (`raw/articles/2024-09-19-introducing-contextual-retrieval.md`).

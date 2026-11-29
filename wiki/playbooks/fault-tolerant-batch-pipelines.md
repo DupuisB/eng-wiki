@@ -1,9 +1,11 @@
 ---
 topic: Fault-Tolerant Batch Data Pipelines
-confidence: medium
+confidence: high
 last_verified: 2026-11-29
 sources:
   - raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md
+  - raw/articles/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.md
+  - raw/articles/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.md
 ---
 
 # Fault-Tolerant Batch Data Pipelines
@@ -29,6 +31,10 @@ Avoid long-running monolithic jobs where a late node failure discards hours of c
 
 ### 4. Graceful Degradation on SLA Miss
 When pre-aggregation pipelines miss a deadline, route queries to raw underlying data rather than failing dashboards—trading slightly higher query latency for continued availability (`raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md`).
+
+### 5. Airflow Scheduling Semantics, `Sputnik` Schema Safety, & Swim-Lane Testing
+- **Airflow Period-End Triggering**: Airflow runs *one `schedule_interval` after `start_date`* (unlike cron's period-start), causing operators to misread normal `2020-06-14` runs starting `2020-06-15 00:00` as a 1-day lag (`raw/articles/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.md`).
+- **Airbnb `Sputnik` & Netflix Swim Lanes**: `Sputnik` normalizes DataFrame schemas to fix Spark `HiveWriter`'s positional-column corruption bug (`SPARK-14543`); Netflix runs `dev` vs. `master` in parallel swim lanes + KS drift checks, catching **80%** of issues proactively and cutting **15%** unused column storage (`raw/articles/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.md`).
 
 ## Quantitative Benchmarks & Scale
 - **Throughput**: Trillions of data points processed daily (`raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md`).

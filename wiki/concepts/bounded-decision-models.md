@@ -3,10 +3,13 @@ topic: Bounded Decision Models vs. Generative LLMs
 confidence: high
 last_verified: 2026-11-29
 sources:
-  - raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md
-  - raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md
+  - raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md
+  - raw/articles/2026-10-04-strands-decider-why-not-an-encoder.md
+  - raw/articles/2026-10-20-how-to-use-decision-models-for-evals.md
   - raw/articles/2026-11-18-an-updated-clairic-and-clairic-flash-are-now-open-weight-from-the-new-workers-ai.md
+  - raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md
   - raw/talks/2026-11-27-why-cloudflare-became-a-neolab-michelle-chen-cloudflare.md
+  - raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md
   - raw/talks/2026-11-28-autocomplete-for-actions-system-one-from-the-ui-to-the-db-scott-roberts-workday.md
 ---
 
@@ -39,6 +42,8 @@ Glean applies a two-step selection rule (`raw/talks/2026-11-27-stop-paying-llm-p
 - **Cloudflare CI triage hybrid (`Clef` + `Clairic` + `GLM 5.3`)**: Cut end-to-end latency from **17.2 s to 9.2 s** (~2× faster), **72% cheaper**, LLM calls **5–6 $\rightarrow$ 1**, and LLM tokens **40,000 $\rightarrow$ 1,800** (**~94% reduction**) (`raw/talks/2026-11-27-why-cloudflare-became-a-neolab-michelle-chen-cloudflare.md`).
 - **Clairic extraction & pricing (open-weight)**: Clairic 27B ($0.24/MTok input, output free) hit **1,263/1,263** tracked assertions and **576/576** receipt fields (`p50 = 358 ms` text, `453 ms` image); Clairic-flash 9B ($0.10/MTok input) hit `p50 = 155 ms` text (`raw/articles/2026-11-18-an-updated-clairic-and-clairic-flash-are-now-open-weight-from-the-new-workers-ai.md`).
 - **Workday `Jev` economics**: **~$20 per 1M judgments**, **~20 ms** UI intent classification (96% accuracy across 7 UI cards + chat fallback), and **117** synthetic resumes scored in **2.3 s** via DuckDB UDF (`raw/talks/2026-11-28-autocomplete-for-actions-system-one-from-the-ui-to-the-db-scott-roberts-workday.md`).
+
+- **Pointer Heads, Gated DeltaNet, & Eval Calibration (`strands-decider-2B`)**: Stripping `Qwen3.5-2B`'s LM head and attaching a ~1M-param **pointer head** (scoring option hidden states against `<answer>`) with rank-16 LoRA + KL self-distillation reached **0.009 Brier** and **100%** on JevBench *easy* (`p50 ~100 ms` on RTX 3090, $O(1)$ forward passes) (`raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md`). Comparing `strands-decider-2B` (75% linear Gated DeltaNet) vs. `T5Gemma` encoders showed encoders are faster on short prompts (~35 ms vs. ~65 ms) but scale quadratically and generalize worse OOD (`raw/articles/2026-10-04-strands-decider-why-not-an-encoder.md`). On 98 leasing traces (6 models), tuning thresholds for $\ge 80\%$ P/R eliminated `Clef Flash` and `Liquid d1` while `OpenAI Decisions` hit **F1=0.87** at **$0.0372/100 runs** (`Perplexity Decider`: **F1=0.79** at **$0.0082**) (`raw/articles/2026-10-20-how-to-use-decision-models-for-evals.md`).
 
 ## Failure Modes
 - **Generative schema/language drift**: General-purpose LLMs used as rankers occasionally output responses in the wrong language or violate programmatic formatting rules (~10% failure rate in Glean's ranker) (`raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md`).
