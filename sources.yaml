@@ -1,0 +1,26 @@
+sources:
+  - name: AI Engineer
+    type: youtube_channel
+    channel_id: UCLKPca3kwwd-B59HNr-_lvA
+    handle: "@aiDotEngineer"
+    tier: 1
+
+  - name: Anthropic Engineering
+    type: rss
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+    tier: 1
+
+  - name: Simon Willison
+    type: rss
+    url: https://simonwillison.net/atom/everything/
+    tier: 1
+
+  - name: Cloudflare Blog
+    type: rss
+    url: https://blog.cloudflare.com/rss/
+    tier: 2
+
+  - name: Datadog Engineering
+    type: rss
+    url: https://www.datadoghq.com/blog/engineering/index.xml
+    tier: 2
