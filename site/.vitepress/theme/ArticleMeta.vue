@@ -10,13 +10,23 @@ const meta = computed(() => frontmatter.value?._wikiMeta as
       lastVerified: string
       sourceCount: number
       sources: string[]
-      category: string
+      category: 'guides' | 'playbooks' | 'concepts' | 'watchlist'
     }
   | undefined)
+
+const categoryLabel: Record<string, string> = {
+  guides: 'Synthesis Guide',
+  playbooks: 'Playbook',
+  concepts: 'Concept',
+  watchlist: 'Watchlist',
+}
 </script>
 
 <template>
   <div v-if="meta" class="wiki-meta-bar">
+    <span class="wiki-cat-pill">
+      {{ categoryLabel[meta.category] ?? meta.category }}
+    </span>
     <span class="wiki-badge" :class="`wiki-badge--${meta.confidence}`">
       {{ meta.confidence }} confidence
     </span>

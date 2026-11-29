@@ -7,7 +7,6 @@ import { scanWiki } from './wiki.mts'
 const require = createRequire(import.meta.url)
 const vueDir = path.dirname(require.resolve('vue/package.json'))
 const vueServerRenderer = require.resolve('vue/server-renderer')
-
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const wikiDir = path.resolve(__dirname, '../../wiki')
 const wikiData = scanWiki(wikiDir)
@@ -16,7 +15,8 @@ export default defineConfig({
   srcDir: '../wiki',
   base: '/eng-wiki/',
   title: 'Engineering Knowledge Wiki',
-  description: 'Synthesized production post-mortems, systems architecture, and ML engineering playbooks.',
+  description:
+    'Synthesized production post-mortems, systems architecture, and ML engineering playbooks.',
   cleanUrls: true,
   lastUpdated: false,
 
@@ -26,6 +26,9 @@ export default defineConfig({
         'vue/server-renderer': vueServerRenderer,
         vue: vueDir,
       },
+    },
+    build: {
+      chunkSizeWarningLimit: 2000,
     },
   },
 
@@ -79,6 +82,7 @@ export default defineConfig({
     },
     nav: [
       { text: 'Catalog', link: '/' },
+      { text: 'Guides', link: wikiData.firstRoutes.guides },
       { text: 'Playbooks', link: wikiData.firstRoutes.playbooks },
       { text: 'Concepts', link: wikiData.firstRoutes.concepts },
       { text: 'Watchlist', link: wikiData.firstRoutes.watchlist },
@@ -93,6 +97,15 @@ export default defineConfig({
 
   transformPageData(pageData) {
     const slug = pageData.relativePath.replace(/\.md$/, '').replace(/\\/g, '/')
+
+    if (slug === 'index') {
+      pageData.frontmatter._homePortal = {
+        guides: wikiData.guideCards,
+        stats: wikiData.stats,
+      }
+      return
+    }
+
     const meta = wikiData.pagesBySlug.get(slug)
     if (!meta) return
 

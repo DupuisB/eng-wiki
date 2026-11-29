@@ -3,7 +3,7 @@ import path from 'node:path'
 import type { DefaultTheme } from 'vitepress'
 
 export type Confidence = 'high' | 'medium' | 'low'
-export type Category = 'playbooks' | 'concepts' | 'watchlist'
+export type Category = 'guides' | 'playbooks' | 'concepts' | 'watchlist'
 
 export interface WikiPageMeta {
   /** Route path without leading slash or .md, e.g. "concepts/aurora-dsql-architecture" */
@@ -12,6 +12,7 @@ export interface WikiPageMeta {
   route: string
   category: Category
   topic: string
+  summary: string
   confidence: Confidence
   lastVerified: string
   sources: string[]
@@ -38,7 +39,6 @@ const CONFIDENCE_BADGE: Record<Confidence, string> = {
 
 /**
  * Parse YAML frontmatter from a wiki markdown file.
- * Supports scalar keys (`topic`, `confidence`, `last_verified`) and list (`sources`).
  */
 export function parseFrontmatter(content: string): {
   topic: string
@@ -95,12 +95,32 @@ export function parseFrontmatter(content: string): {
 }
 
 /**
+ * Extract the first plain-text summary paragraph after the H1 heading.
+ */
+function extractSummary(content: string): string {
+  const body = content.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
+  const lines = body.split(/\r?\n/)
+  for (const line of lines) {
+    const trimmed = line.trim()
+    if (!trimmed || trimmed.startsWith('#') || trimmed.startsWith('-')) continue
+    return trimmed
+      .replace(/\s*\(`raw\/[^)]+\)\.?/g, '')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .trim()
+  }
+  return ''
+}
+
+/**
  * Extract outgoing wiki page slugs referenced via [[slug]] or [text](relOrAbsLink).
  */
 function extractOutgoingSlugs(content: string, currentCategory: Category): Set<string> {
   const targets = new Set<string>()
-  // Strip frontmatter
-  const body = content.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
+  const body = content
+    .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
+    .replace(/```[\s\S]*?```/g, '')
+    .replace(/`[^`\n]+`/g, '')
 
   // 1. Obsidian-style wikilinks: [[concepts/foo]] or [[concepts/foo|Label]]
   const wikiRe = /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]/g
@@ -109,7 +129,7 @@ function extractOutgoingSlugs(content: string, currentCategory: Category): Set<s
     targets.add(slug)
   }
 
-  // 2. Standard markdown links to internal wiki pages: [label](concepts/foo.md) or (/concepts/foo)
+  // 2. Standard markdown links to internal wiki pages
   const mdRe = /\[[^\]]*\]\(([^)]+)\)/g
   for (const m of body.matchAll(mdRe)) {
     const href = m[1].trim().split('#')[0]
@@ -126,6 +146,7 @@ function extractOutgoingSlugs(content: string, currentCategory: Category): Set<s
     }
 
     if (
+      normalized.startsWith('guides/') ||
       normalized.startsWith('concepts/') ||
       normalized.startsWith('playbooks/') ||
       normalized.startsWith('watchlist/')
@@ -137,26 +158,44 @@ function extractOutgoingSlugs(content: string, currentCategory: Category): Set<s
   return targets
 }
 
+export interface GuideCard {
+  route: string
+  topic: string
+  summary: string
+  sourceCount: number
+}
+
+export interface WikiStats {
+  guides: number
+  playbooks: number
+  concepts: number
+  watchlist: number
+}
+
 export interface WikiIndexData {
   pagesBySlug: Map<string, WikiPageMeta>
   backlinksBySlug: Map<string, BacklinkRef[]>
   sidebar: DefaultTheme.SidebarItem[]
   firstRoutes: Record<Category, string>
+  guideCards: GuideCard[]
+  stats: WikiStats
 }
 
 /**
- * Scan ../wiki/{playbooks,concepts,watchlist} and build metadata, backlinks, and sidebar.
+ * Scan ../wiki/{guides,playbooks,concepts,watchlist} and build metadata, backlinks, and sidebar.
  */
 export function scanWiki(wikiDir: string): WikiIndexData {
-  const categories: { dir: Category; label: string }[] = [
-    { dir: 'playbooks', label: 'Playbooks' },
-    { dir: 'concepts', label: 'Concepts' },
-    { dir: 'watchlist', label: 'Watchlist' },
+  const categories: { dir: Category; label: string; collapsed: boolean }[] = [
+    { dir: 'guides', label: 'Synthesis Guides', collapsed: false },
+    { dir: 'playbooks', label: 'Playbooks', collapsed: false },
+    { dir: 'concepts', label: 'Concepts', collapsed: true },
+    { dir: 'watchlist', label: 'Watchlist', collapsed: false },
   ]
 
   const pagesBySlug = new Map<string, WikiPageMeta>()
   const outgoingBySlug = new Map<string, Set<string>>()
   const pagesByCategory: Record<Category, WikiPageMeta[]> = {
+    guides: [],
     playbooks: [],
     concepts: [],
     watchlist: [],
@@ -177,6 +216,7 @@ export function scanWiki(wikiDir: string): WikiIndexData {
         route: `/${slug}`,
         category: dir,
         topic: fm.topic,
+        summary: extractSummary(content),
         confidence: fm.confidence,
         lastVerified: fm.lastVerified,
         sources: fm.sources,
@@ -208,9 +248,19 @@ export function scanWiki(wikiDir: string): WikiIndexData {
     }
   }
 
-  // Sort backlinks alphabetically by topic
+  // Sort backlinks: guides first, then playbooks, concepts, watchlist; alphabetically within each
+  const catOrder: Record<Category, number> = {
+    guides: 0,
+    playbooks: 1,
+    concepts: 2,
+    watchlist: 3,
+  }
   for (const list of backlinksBySlug.values()) {
-    list.sort((a, b) => a.topic.localeCompare(b.topic))
+    list.sort((a, b) => {
+      const catDiff = catOrder[a.category] - catOrder[b.category]
+      if (catDiff !== 0) return catDiff
+      return a.topic.localeCompare(b.topic)
+    })
   }
 
   // Sort each category by confidence (high -> medium -> low), then alphabetically by topic
@@ -222,30 +272,48 @@ export function scanWiki(wikiDir: string): WikiIndexData {
 
   const sidebar: DefaultTheme.SidebarItem[] = []
   const firstRoutes: Record<Category, string> = {
+    guides: '/',
     playbooks: '/',
     concepts: '/',
     watchlist: '/',
   }
 
-  for (const { dir, label } of categories) {
+  for (const { dir, label, collapsed } of categories) {
     const pages = pagesByCategory[dir].sort(sortPages)
     if (pages.length > 0) {
       firstRoutes[dir] = pages[0].route
     }
     sidebar.push({
       text: `${label} (${pages.length})`,
-      collapsed: dir === 'concepts' ? false : false,
+      collapsed,
       items: pages.map((p) => ({
-        text: `${CONFIDENCE_BADGE[p.confidence]} ${p.topic}`,
+        text:
+          dir === 'guides'
+            ? p.topic.replace(/^Guide:\s*/, '')
+            : `${CONFIDENCE_BADGE[p.confidence]} ${p.topic}`,
         link: p.route,
       })),
     })
   }
+
+  const guideCards: GuideCard[] = pagesByCategory.guides.map((g) => ({
+    route: g.route,
+    topic: g.topic.replace(/^Guide:\s*/, ''),
+    summary: g.summary,
+    sourceCount: g.sources.length,
+  }))
 
   return {
     pagesBySlug,
     backlinksBySlug,
     sidebar,
     firstRoutes,
+    guideCards,
+    stats: {
+      guides: pagesByCategory.guides.length,
+      playbooks: pagesByCategory.playbooks.length,
+      concepts: pagesByCategory.concepts.length,
+      watchlist: pagesByCategory.watchlist.length,
+    },
   }
 }
