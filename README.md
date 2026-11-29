@@ -25,7 +25,7 @@ All source ingestion (`INGEST`), human-facing synthesis (`SYNTHESIZE`), and gap 
 3. Effective agent prompting
 4. Context engineering and memory hygiene
 5. Current agent capabilities and hard limitations
-6. Designing and writing effective Skills (`SKILL.md`) and MCPs
+6. Designing and writing effective Skills (`SKILL.md`) and `AGENTS.md`
 7. High-leverage tools and MCPs worth adopting
 8. Token and cost optimization (tool comparisons, trade-offs, and ROI)
 9. Repo structure for agent-assisted engineering

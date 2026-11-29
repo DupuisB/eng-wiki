@@ -16,7 +16,7 @@ Every `INGEST`, `SYNTHESIZE`, and source-hunting pass prioritizes these **16 per
 3. **Effective agent prompting** (prompt engineering, prompt debt, programmatic optimization)
 4. **Context engineering & memory hygiene** (attention budgets, compaction, progressive loading, forgetting)
 5. **Current agent capabilities & hard limitations** (multi-turn decay, evals, bounded decision models)
-6. **Designing & writing effective Skills (`SKILL.md`) and MCPs** (tool schemas, Code Mode, progressive disclosure)
+6. **Designing & writing effective Skills (`SKILL.md`) and `AGENTS.md`** (instruction hierarchy, progressive disclosure, evals)
 7. **High-leverage tools & MCPs worth adopting** (vetted developer tooling, 60-day watchlist graduation)
 8. **Token & cost optimization** (tool/model comparisons, trade-offs, spend caps, ROI)
 9. **Repo structure for agent-assisted engineering** (layout, docs-as-code, harnesses, durable compute)

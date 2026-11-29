@@ -20,7 +20,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 | 3 | Effective agent prompting | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 4 | Context engineering & memory hygiene | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 5 | Current agent capabilities & hard limitations | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 6 | Designing & writing effective Skills (`SKILL.md`) and MCPs | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
+| 6 | Designing & writing effective Skills (`SKILL.md`) and `AGENTS.md` | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 7 | High-leverage tools & MCPs worth adopting | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 8 | Token & cost optimization (comparisons, trade-offs, ROI) | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 9 | Repo structure for agent-assisted engineering | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
@@ -54,9 +54,9 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Covered by**: [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md), [Hallucination Detection and Abstractive Summary Evaluation](concepts/hallucination-detection-and-summary-eval.md), [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md).
 - **Next to hunt**: Failure taxonomies on cross-repo refactoring, stateful concurrency bugs, and long-horizon planning decay.
 
-### 6. Designing & writing effective Skills (`SKILL.md`) and MCPs — **Strong**
-- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md).
-- **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries and custom MCP servers.
+### 6. Designing & writing effective Skills (`SKILL.md`) and `AGENTS.md` — **Strong**
+- **Covered by**: [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md).
+- **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries and `AGENTS.md` instruction-hierarchy benchmarks.
 
 ### 7. High-leverage tools & MCPs worth adopting — **Strong**
 - **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
