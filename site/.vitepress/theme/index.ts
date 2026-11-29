@@ -10,8 +10,8 @@ export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
-      'doc-before': () => [h(HomePortal), h(ArticleMeta)],
-      'doc-footer-before': () => h(ArticleBacklinks),
+      'doc-before': () => h(ArticleMeta),
+      'doc-footer-before': () => [h(HomePortal), h(ArticleBacklinks)],
     })
   },
 } satisfies Theme

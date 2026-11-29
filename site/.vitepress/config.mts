@@ -19,6 +19,10 @@ export default defineConfig({
     'Synthesized production post-mortems, systems architecture, and ML engineering playbooks.',
   cleanUrls: true,
   lastUpdated: false,
+  rewrites: {
+    'home.md': 'index.md',
+    'index.md': 'catalog.md',
+  },
 
   vite: {
     resolve: {
@@ -81,11 +85,11 @@ export default defineConfig({
       label: 'On this page',
     },
     nav: [
-      { text: 'Catalog', link: '/' },
+      { text: 'Home', link: '/' },
       { text: 'Guides', link: wikiData.firstRoutes.guides },
       { text: 'Playbooks', link: wikiData.firstRoutes.playbooks },
       { text: 'Concepts', link: wikiData.firstRoutes.concepts },
-      { text: 'Watchlist', link: wikiData.firstRoutes.watchlist },
+      { text: 'Catalog', link: '/catalog' },
       { text: 'Log', link: '/log' },
     ],
     sidebar: wikiData.sidebar,
@@ -97,8 +101,9 @@ export default defineConfig({
 
   transformPageData(pageData) {
     const slug = pageData.relativePath.replace(/\.md$/, '').replace(/\\/g, '/')
+    const fileSlug = pageData.filePath.replace(/\.md$/, '').replace(/\\/g, '/')
 
-    if (slug === 'index') {
+    if (slug === 'index' || fileSlug === 'home') {
       pageData.frontmatter._homePortal = {
         guides: wikiData.guideCards,
         stats: wikiData.stats,
