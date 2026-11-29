@@ -1,6 +1,6 @@
 ---
 topic: Fault-Tolerant Batch Data Pipelines
-confidence: high
+confidence: medium
 last_verified: 2026-11-29
 sources:
   - raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md

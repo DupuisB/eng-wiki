@@ -1,6 +1,6 @@
 ---
 topic: Splitting Shared Monolith Databases at Scale
-confidence: high
+confidence: medium
 last_verified: 2026-11-29
 sources:
   - raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md

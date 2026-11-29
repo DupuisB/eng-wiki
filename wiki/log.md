@@ -12,3 +12,10 @@
 - Processed remaining 190 unindexed `raw/articles/` and `raw/talks/` files via 13 map-phase extraction batches (`.tmp/batch-1.md`..`batch-13.md`) and reduced them into 34 new/updated pages across `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` (total: 27 concepts, 12 playbooks, 1 watchlist = 40 pages covering all 195 `raw/` sources).
 - Updated `wiki/concepts/bounded-decision-models.md` and `wiki/playbooks/agentic-software-factories.md` with System 1 (`Clef`/`Clairic`/Workday) and software-factory findings.
 - Updated `wiki/index.md` and ran LINT verification.
+
+## 2026-11-29 — Structural LINT Hardening & Grab-Bag Splits
+- Added `scripts/lint_wiki.py` and `tests/test_wiki_lint.py` to enforce frontmatter schema, `raw/` citation paths, `confidence: high` >= 2 sources, <= 260-line limit, `wiki/index.md` 1:1 parity, and 60-day `wiki/watchlist/` TTL.
+- Recalibrated single-source pages (`contextual-retrieval-and-rag.md`, `quantile-sketches.md`, `fault-tolerant-batch-pipelines.md`, `splitting-shared-databases.md`) from `confidence: high` to `medium`.
+- Split `wiki/concepts/cloud-iam-chatops-and-post-quantum-privacy.md` into `cloud-iam-and-security-chatops.md` and `post-quantum-anonymous-credentials.md`.
+- Split `wiki/concepts/high-scale-ui-and-data-visualization.md` into `browser-ui-rendering-and-scheduling.md`, `high-scale-data-visualization.md`, and `steganographic-screenshot-watermarking.md`.
+- Updated `wiki/index.md` (total: 30 concepts, 12 playbooks, 1 watchlist = 43 pages).

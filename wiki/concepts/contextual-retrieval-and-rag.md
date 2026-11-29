@@ -1,6 +1,6 @@
 ---
 topic: Contextual Retrieval and Hybrid RAG
-confidence: high
+confidence: medium
 last_verified: 2026-11-29
 sources:
   - raw/articles/2024-09-19-introducing-contextual-retrieval.md

@@ -1,6 +1,6 @@
 ---
 topic: Quantile Sketches and Relative-Error Percentiles
-confidence: high
+confidence: medium
 last_verified: 2026-11-29
 sources:
   - raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md
