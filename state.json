@@ -1,0 +1,1369 @@
+{
+  "processed": {
+    "01M5J4YTFMTRT7PG1Y8HAPNPYG": {
+      "fetched_at": "2026-11-29T16:04:07.613931+00:00",
+      "path": "raw/articles/2026-11-02-how-we-halved-dns-build-delay-and-cut-memory-use-by-85.md",
+      "source": "Cloudflare Blog",
+      "title": "How we halved DNS build delay and cut memory use by 85%",
+      "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/"
+    },
+    "01M66XYRNK559YY01V2P37EBD7": {
+      "fetched_at": "2026-11-29T16:04:07.715847+00:00",
+      "path": "raw/articles/2026-10-30-4-real-tracking-exploitation-and-patching-of-emudhras-weak-keys.md",
+      "source": "Cloudflare Blog",
+      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
+      "url": "https://blog.cloudflare.com/emudhra-patching/"
+    },
+    "01M6GJ3RNQ17SDPWXJVW49JAFW": {
+      "fetched_at": "2026-11-29T16:04:07.553152+00:00",
+      "path": "raw/articles/2026-11-03-introducing-zero-wire-a-hub-for-investigating-critical-internet-vulnerabilities.md",
+      "source": "Cloudflare Blog",
+      "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
+      "url": "https://blog.cloudflare.com/zero-wire/"
+    },
+    "01M6HXVSQY6XGPSH12AFMB81B9": {
+      "fetched_at": "2026-11-29T16:04:07.449335+00:00",
+      "path": "raw/articles/2026-11-05-agents-arent-humans-but-they-kinda-are.md",
+      "source": "Cloudflare Blog",
+      "title": "Agents aren’t humans (but they kinda are)",
+      "url": "https://blog.cloudflare.com/trusted-agent-delegation/"
+    },
+    "01M6HZ245M2MBZAF7ZQXKC85X6": {
+      "fetched_at": "2026-11-29T16:04:07.494613+00:00",
+      "path": "raw/articles/2026-11-04-see-the-agents-set-the-terms-new-visibility-and-control-for-personal-agents.md",
+      "source": "Cloudflare Blog",
+      "title": "See the agents, set the terms: New visibility and control for personal agents",
+      "url": "https://blog.cloudflare.com/personal-agents-visibility-control/"
+    },
+    "01M6PDR60R01B25PZF6REB72W3": {
+      "fetched_at": "2026-11-29T16:04:07.389233+00:00",
+      "path": "raw/articles/2026-11-06-the-post-quantum-future-of-web-privacy.md",
+      "source": "Cloudflare Blog",
+      "title": "The post-quantum future of web privacy",
+      "url": "https://blog.cloudflare.com/vole-mole/"
+    },
+    "01M6SMASVYY5EVPJPHFF7WNPFG": {
+      "fetched_at": "2026-11-29T16:04:07.307447+00:00",
+      "path": "raw/articles/2026-11-09-launching-the-vite-ecosystem-fund.md",
+      "source": "Cloudflare Blog",
+      "title": "Launching the Vite Ecosystem Fund",
+      "url": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/"
+    },
+    "01M742VWRK37TPYYPMXERSCWKN": {
+      "fetched_at": "2026-11-29T16:04:07.248602+00:00",
+      "path": "raw/articles/2026-11-11-choosing-quepaxa-an-unusual-consensus-algorithm.md",
+      "source": "Cloudflare Blog",
+      "title": "Choosing QuePaxa, an unusual consensus algorithm",
+      "url": "https://blog.cloudflare.com/choosing-quepaxa/"
+    },
+    "01M7950HA1NFDM7V5HW3AMZ0SB": {
+      "fetched_at": "2026-11-29T16:04:07.171584+00:00",
+      "path": "raw/articles/2026-11-13-introducing-spend-management-spending-limits-and-alerts-for-cloudflare.md",
+      "source": "Cloudflare Blog",
+      "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
+      "url": "https://blog.cloudflare.com/spend-management/"
+    },
+    "01M7B3YSRJB0B2GD4ZN00Q227F": {
+      "fetched_at": "2026-11-29T16:04:07.105318+00:00",
+      "path": "raw/articles/2026-11-13-adapting-to-ai-penetration-testing-orchestrators-the-modern-security-model.md",
+      "source": "Cloudflare Blog",
+      "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/"
+    },
+    "01M7B8MAKWAA44XACM7ZT7P4NN": {
+      "fetched_at": "2026-11-29T16:04:07.036163+00:00",
+      "path": "raw/articles/2026-11-13-kitesurf-is-now-open-source.md",
+      "source": "Cloudflare Blog",
+      "title": "Kitesurf is now open source",
+      "url": "https://blog.cloudflare.com/kitesurf-open-source/"
+    },
+    "01M7NJA4ESQ31MDVBT2RBP1ZHX": {
+      "fetched_at": "2026-11-29T16:04:06.969775+00:00",
+      "path": "raw/articles/2026-11-17-quad9s-withdrawal-from-france-a-canary-in-the-coal-mine.md",
+      "source": "Cloudflare Blog",
+      "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+      "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/"
+    },
+    "01M7QERD06VJ8ESJENBCYJESX5": {
+      "fetched_at": "2026-11-29T16:04:06.922000+00:00",
+      "path": "raw/articles/2026-11-18-how-cloudflare-waf-helps-protect-against-java4shell-cve-2026-114938.md",
+      "source": "Cloudflare Blog",
+      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
+      "url": "https://blog.cloudflare.com/java4shell-waf-protection/"
+    },
+    "01M7R5N9JG35DGY66ZG3E9RXSW": {
+      "fetched_at": "2026-11-29T16:04:06.780235+00:00",
+      "path": "raw/articles/2026-11-19-internet-traffic-and-attacks-during-the-2026-u-s-midterm-elections.md",
+      "source": "Cloudflare Blog",
+      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
+      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/"
+    },
+    "01M7R89D5X67THE8N5T2YSWARZ": {
+      "fetched_at": "2026-11-29T16:04:06.854023+00:00",
+      "path": "raw/articles/2026-11-18-an-updated-clairic-and-clairic-flash-are-now-open-weight-from-the-new-workers-ai.md",
+      "source": "Cloudflare Blog",
+      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+      "url": "https://blog.cloudflare.com/open-clairic/"
+    },
+    "01M7V6MST3Z48AB8DBH1WGS8EX": {
+      "fetched_at": "2026-11-29T16:04:06.695704+00:00",
+      "path": "raw/articles/2026-11-20-nginx2root-five-new-nginx-vulnerabilities-and-how-cloudflare-protects-origins-fr.md",
+      "source": "Cloudflare Blog",
+      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+      "url": "https://blog.cloudflare.com/nginx2root/"
+    },
+    "01M7X76K1JK00SF9K4YN83WANQ": {
+      "fetched_at": "2026-11-29T16:04:06.622117+00:00",
+      "path": "raw/articles/2026-11-20-how-cloudflare-waf-helps-protect-against-phpaftershell-and-other-critical-php-fl.md",
+      "source": "Cloudflare Blog",
+      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
+      "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/"
+    },
+    "01M7X91JJQ5CWGQ65DZBAHW4Q9": {
+      "fetched_at": "2026-11-29T16:04:06.559218+00:00",
+      "path": "raw/articles/2026-11-20-how-cloudflare-waf-protects-against-ruby2shell-cve-2026-132825.md",
+      "source": "Cloudflare Blog",
+      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
+      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/"
+    },
+    "01M7XNSFEMYQNMHGRYWVF2TQ82": {
+      "fetched_at": "2026-11-29T16:04:06.495814+00:00",
+      "path": "raw/articles/2026-11-23-probing-dns-at-cloudflare.md",
+      "source": "Cloudflare Blog",
+      "title": "Probing DNS at Cloudflare",
+      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/"
+    },
+    "01M87EHEACB4SNPV680X1CZPQ1": {
+      "fetched_at": "2026-11-29T16:04:06.454015+00:00",
+      "path": "raw/articles/2026-11-25-introducing-search-for-agents.md",
+      "source": "Cloudflare Blog",
+      "title": "Introducing Search for Agents",
+      "url": "https://blog.cloudflare.com/search-for-agents/"
+    },
+    "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
+      "fetched_at": "2026-11-29T16:04:05.774399+00:00",
+      "path": "raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md",
+      "source": "Simon Willison",
+      "title": "External sandboxes for coding agents",
+      "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
+    },
+    "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/": {
+      "fetched_at": "2026-11-29T16:04:06.004274+00:00",
+      "path": "raw/articles/2026-11-17-gpt6-2-astra-and-gpt6-2-sol.md",
+      "source": "Simon Willison",
+      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
+      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/"
+    },
+    "https://simonwillison.net/2026/Nov/18/daniel-stenberg/": {
+      "fetched_at": "2026-11-29T16:04:05.681289+00:00",
+      "path": "raw/articles/2026-11-18-quoting-daniel-stenberg.md",
+      "source": "Simon Willison",
+      "title": "Quoting Daniel Stenberg",
+      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/"
+    },
+    "https://simonwillison.net/2026/Nov/18/datasette-arrows/": {
+      "fetched_at": "2026-11-29T16:04:05.651560+00:00",
+      "path": "raw/articles/2026-11-18-datasette-arrows-0-1a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-arrows 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
+    },
+    "https://simonwillison.net/2026/Nov/18/llm-gemini/": {
+      "fetched_at": "2026-11-29T16:04:05.511101+00:00",
+      "path": "raw/articles/2026-11-18-llm-gemini-0-38.md",
+      "source": "Simon Willison",
+      "title": "llm-gemini 0.38",
+      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
+    },
+    "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/": {
+      "fetched_at": "2026-11-29T16:04:05.744219+00:00",
+      "path": "raw/articles/2026-11-18-the-psf-end-of-year-fundraiser.md",
+      "source": "Simon Willison",
+      "title": "The PSF end-of-year fundraiser",
+      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/"
+    },
+    "https://simonwillison.net/2026/Nov/19/postgresql-19/": {
+      "fetched_at": "2026-11-29T16:04:05.304584+00:00",
+      "path": "raw/articles/2026-11-19-postgresql-19-released.md",
+      "source": "Simon Willison",
+      "title": "PostgreSQL 19 Released",
+      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
+    },
+    "https://simonwillison.net/2026/Nov/20/levent-alpoge/": {
+      "fetched_at": "2026-11-29T16:04:05.009412+00:00",
+      "path": "raw/articles/2026-11-20-quoting-levent-alpoge.md",
+      "source": "Simon Willison",
+      "title": "Quoting Levent Alpöge",
+      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
+    },
+    "https://simonwillison.net/2026/Nov/20/llm-gemini/": {
+      "fetched_at": "2026-11-29T16:04:05.237341+00:00",
+      "path": "raw/articles/2026-11-20-llm-gemini-0-38-1.md",
+      "source": "Simon Willison",
+      "title": "llm-gemini 0.38.1",
+      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
+    },
+    "https://simonwillison.net/2026/Nov/20/ravi-vakil/": {
+      "fetched_at": "2026-11-29T16:04:04.979630+00:00",
+      "path": "raw/articles/2026-11-20-quoting-ravi-vakil.md",
+      "source": "Simon Willison",
+      "title": "Quoting Ravi Vakil",
+      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/"
+    },
+    "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/": {
+      "fetched_at": "2026-11-29T16:04:05.270939+00:00",
+      "path": "raw/articles/2026-11-20-token-fraud-is-here-and-its-bad-youtube.md",
+      "source": "Simon Willison",
+      "title": "Token fraud is here and it’s BAD (YouTube)",
+      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+    },
+    "https://simonwillison.net/2026/Nov/21/muru/": {
+      "fetched_at": "2026-11-29T16:04:04.949687+00:00",
+      "path": "raw/articles/2026-11-21-muru.md",
+      "source": "Simon Willison",
+      "title": "Muru",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/"
+    },
+    "https://simonwillison.net/2026/Nov/22/select-styling/": {
+      "fetched_at": "2026-11-29T16:04:04.891760+00:00",
+      "path": "raw/articles/2026-11-22-select-styling-specimens.md",
+      "source": "Simon Willison",
+      "title": "Select Styling Specimens",
+      "url": "https://simonwillison.net/2026/Nov/22/select-styling/"
+    },
+    "https://simonwillison.net/2026/Nov/23/datasette-charts/": {
+      "fetched_at": "2026-11-29T16:04:04.857489+00:00",
+      "path": "raw/articles/2026-11-23-datasette-charts-0-1a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+    },
+    "https://simonwillison.net/2026/Nov/23/glm-54/": {
+      "fetched_at": "2026-11-29T16:04:04.776245+00:00",
+      "path": "raw/articles/2026-11-23-glm-5-4-toward-generalized-coding-with-our-first-loop-transformer.md",
+      "source": "Simon Willison",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
+    },
+    "https://simonwillison.net/2026/Nov/23/ladybird/": {
+      "fetched_at": "2026-11-29T16:04:04.815135+00:00",
+      "path": "raw/articles/2026-11-23-ladybird-s-first-alpha-release.md",
+      "source": "Simon Willison",
+      "title": "Ladybird's first alpha release",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/"
+    },
+    "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/": {
+      "fetched_at": "2026-11-29T16:04:04.617693+00:00",
+      "path": "raw/articles/2026-11-24-gpt-6-2-astra-solves-a-historical-mystery.md",
+      "source": "Simon Willison",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+    },
+    "https://simonwillison.net/2026/Nov/24/datasette-agent/": {
+      "fetched_at": "2026-11-29T16:04:04.742293+00:00",
+      "path": "raw/articles/2026-11-24-datasette-agent-0-7a1.md",
+      "source": "Simon Willison",
+      "title": "datasette-agent 0.7a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/"
+    },
+    "https://simonwillison.net/2026/Nov/24/datasette-charts-2/": {
+      "fetched_at": "2026-11-29T16:04:04.669974+00:00",
+      "path": "raw/articles/2026-11-24-datasette-charts-0-2a1.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts 0.2a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/"
+    },
+    "https://simonwillison.net/2026/Nov/24/datasette-charts/": {
+      "fetched_at": "2026-11-29T16:04:04.709494+00:00",
+      "path": "raw/articles/2026-11-24-datasette-charts-0-2a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts 0.2a0",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+    },
+    "https://simonwillison.net/2026/Nov/24/llm-inflection-points/": {
+      "fetched_at": "2026-11-29T16:04:04.594033+00:00",
+      "path": "raw/articles/2026-11-24-three-llm-inflection-points-in-twelve-months.md",
+      "source": "Simon Willison",
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+    },
+    "https://simonwillison.net/2026/Nov/25/datasette-charts/": {
+      "fetched_at": "2026-11-29T16:04:04.518478+00:00",
+      "path": "raw/articles/2026-11-25-datasette-charts-0-3a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts 0.3a0",
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/"
+    },
+    "https://simonwillison.net/2026/Nov/25/scott-aaronson/": {
+      "fetched_at": "2026-11-29T16:04:04.470961+00:00",
+      "path": "raw/articles/2026-11-25-quoting-scott-aaronson.md",
+      "source": "Simon Willison",
+      "title": "Quoting Scott Aaronson",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+    },
+    "https://simonwillison.net/2026/Nov/26/hn-50651685/": {
+      "fetched_at": "2026-11-29T16:04:04.438125+00:00",
+      "path": "raw/articles/2026-11-26-the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features.md",
+      "source": "Simon Willison",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
+    },
+    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/": {
+      "fetched_at": "2026-11-29T16:04:04.332430+00:00",
+      "path": "raw/articles/2026-11-26-quoting-jack-despain-zhou.md",
+      "source": "Simon Willison",
+      "title": "Quoting Jack Despain Zhou",
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+    },
+    "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/": {
+      "fetched_at": "2026-11-29T16:04:04.387294+00:00",
+      "path": "raw/articles/2026-11-26-sqlite3-rsync-database-remote-copy-tool-for-sqlite.md",
+      "source": "Simon Willison",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"
+    },
+    "https://simonwillison.net/2026/Nov/27/datasette-charts/": {
+      "fetched_at": "2026-11-29T16:04:04.242125+00:00",
+      "path": "raw/articles/2026-11-27-datasette-charts-0-4a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    "https://simonwillison.net/2026/Nov/27/datasette-mcp/": {
+      "fetched_at": "2026-11-29T16:04:04.286666+00:00",
+      "path": "raw/articles/2026-11-27-datasette-mcp-0-4.md",
+      "source": "Simon Willison",
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+    },
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+      "fetched_at": "2026-11-29T16:04:04.047951+00:00",
+      "path": "raw/articles/2026-11-28-code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated-image-mo.md",
+      "source": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": {
+      "fetched_at": "2026-11-29T16:04:04.079339+00:00",
+      "path": "raw/articles/2026-11-28-datasette-charts-pie-0-1a0.md",
+      "source": "Simon Willison",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations": {
+      "fetched_at": "2026-11-29T16:04:01.477941+00:00",
+      "path": "raw/articles/2026-01-21-designing-ai-resistant-technical-evaluations.md",
+      "source": "Anthropic Engineering",
+      "title": "Designing AI-resistant technical evaluations",
+      "url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations"
+    },
+    "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues": {
+      "fetched_at": "2026-11-29T16:04:02.397207+00:00",
+      "path": "raw/articles/2025-09-17-a-postmortem-of-three-recent-issues.md",
+      "source": "Anthropic Engineering",
+      "title": "A postmortem of three recent issues",
+      "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues"
+    },
+    "https://www.anthropic.com/engineering/advanced-tool-use": {
+      "fetched_at": "2026-11-29T16:04:01.830007+00:00",
+      "path": "raw/articles/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.md",
+      "source": "Anthropic Engineering",
+      "title": "Introducing advanced tool use on the Claude Developer Platform",
+      "url": "https://www.anthropic.com/research/advanced-tool-use"
+    },
+    "https://www.anthropic.com/engineering/april-23-postmortem": {
+      "fetched_at": "2026-11-29T16:04:00.714130+00:00",
+      "path": "raw/articles/2026-04-23-an-update-on-recent-claude-code-quality-reports.md",
+      "source": "Anthropic Engineering",
+      "title": "An update on recent Claude Code quality reports",
+      "url": "https://www.anthropic.com/research/april-23-postmortem"
+    },
+    "https://www.anthropic.com/engineering/building-c-compiler": {
+      "fetched_at": "2026-11-29T16:04:01.371190+00:00",
+      "path": "raw/articles/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.md",
+      "source": "Anthropic Engineering",
+      "title": "Building a C compiler with a team of parallel Claudes",
+      "url": "https://www.anthropic.com/research/building-c-compiler"
+    },
+    "https://www.anthropic.com/engineering/building-effective-agents": {
+      "fetched_at": "2026-11-29T16:04:03.456901+00:00",
+      "path": "raw/articles/2024-12-19-building-effective-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Building effective agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents"
+    },
+    "https://www.anthropic.com/engineering/claude-code-auto-mode": {
+      "fetched_at": "2026-11-29T16:04:00.926127+00:00",
+      "path": "raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md",
+      "source": "Anthropic Engineering",
+      "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "url": "https://www.anthropic.com/research/claude-code-auto-mode"
+    },
+    "https://www.anthropic.com/engineering/claude-code-best-practices": {
+      "fetched_at": "2026-11-29T16:04:02.993895+00:00",
+      "path": "raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md",
+      "source": "Anthropic Engineering",
+      "title": "Claude Code: Best practices for agentic coding",
+      "url": "https://www.anthropic.com/research/claude-code-best-practices"
+    },
+    "https://www.anthropic.com/engineering/claude-code-sandboxing": {
+      "fetched_at": "2026-11-29T16:04:02.070639+00:00",
+      "path": "raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md",
+      "source": "Anthropic Engineering",
+      "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
+      "url": "https://www.anthropic.com/research/claude-code-sandboxing"
+    },
+    "https://www.anthropic.com/engineering/claude-think-tool": {
+      "fetched_at": "2026-11-29T16:04:03.113072+00:00",
+      "path": "raw/articles/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-situations.md",
+      "source": "Anthropic Engineering",
+      "title": "The \"think\" tool: Enabling Claude to stop and think in complex tool use situations",
+      "url": "https://www.anthropic.com/research/claude-think-tool"
+    },
+    "https://www.anthropic.com/engineering/code-execution-with-mcp": {
+      "fetched_at": "2026-11-29T16:04:01.970639+00:00",
+      "path": "raw/articles/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Code execution with MCP: Building more efficient agents",
+      "url": "https://www.anthropic.com/research/code-execution-with-mcp"
+    },
+    "https://www.anthropic.com/engineering/contextual-retrieval": {
+      "fetched_at": "2026-11-29T16:04:03.615165+00:00",
+      "path": "raw/articles/2024-09-19-introducing-contextual-retrieval.md",
+      "source": "Anthropic Engineering",
+      "title": "Introducing Contextual Retrieval",
+      "url": "https://www.anthropic.com/engineering/contextual-retrieval"
+    },
+    "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents": {
+      "fetched_at": "2026-11-29T16:04:01.617332+00:00",
+      "path": "raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+    },
+    "https://www.anthropic.com/engineering/desktop-extensions": {
+      "fetched_at": "2026-11-29T16:04:02.618540+00:00",
+      "path": "raw/articles/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-desktop.md",
+      "source": "Anthropic Engineering",
+      "title": "Desktop Extensions: One-click MCP server installation for Claude Desktop",
+      "url": "https://www.anthropic.com/research/desktop-extensions"
+    },
+    "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
+      "fetched_at": "2026-11-29T16:04:02.280034+00:00",
+      "path": "raw/articles/2025-09-29-effective-context-engineering-for-ai-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    },
+    "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents": {
+      "fetched_at": "2026-11-29T16:04:01.721969+00:00",
+      "path": "raw/articles/2025-11-26-effective-harnesses-for-long-running-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Effective harnesses for long-running agents",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+    },
+    "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills": {
+      "fetched_at": "2026-11-29T16:04:02.179002+00:00",
+      "path": "raw/articles/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.md",
+      "source": "Anthropic Engineering",
+      "title": "Equipping agents for the real world with Agent Skills",
+      "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills"
+    },
+    "https://www.anthropic.com/engineering/eval-awareness-browsecomp": {
+      "fetched_at": "2026-11-29T16:04:01.149707+00:00",
+      "path": "raw/articles/2026-03-06-eval-awareness-in-claude-opus-4-6s-browsecomp-performance.md",
+      "source": "Anthropic Engineering",
+      "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
+      "url": "https://www.anthropic.com/research/eval-awareness-browsecomp"
+    },
+    "https://www.anthropic.com/engineering/harness-design-long-running-apps": {
+      "fetched_at": "2026-11-29T16:04:01.051079+00:00",
+      "path": "raw/articles/2026-03-24-harness-design-for-long-running-application-development.md",
+      "source": "Anthropic Engineering",
+      "title": "Harness design for long-running application development",
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+    },
+    "https://www.anthropic.com/engineering/how-we-contain-claude": {
+      "fetched_at": "2026-11-29T16:04:00.597299+00:00",
+      "path": "raw/articles/2026-05-25-how-we-contain-claude-across-products.md",
+      "source": "Anthropic Engineering",
+      "title": "How we contain Claude across products",
+      "url": "https://www.anthropic.com/research/how-we-contain-claude"
+    },
+    "https://www.anthropic.com/engineering/infrastructure-noise": {
+      "fetched_at": "2026-11-29T16:04:01.259840+00:00",
+      "path": "raw/articles/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.md",
+      "source": "Anthropic Engineering",
+      "title": "Quantifying infrastructure noise in agentic coding evals",
+      "url": "https://www.anthropic.com/research/infrastructure-noise"
+    },
+    "https://www.anthropic.com/engineering/managed-agents": {
+      "fetched_at": "2026-11-29T16:04:00.818163+00:00",
+      "path": "raw/articles/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.md",
+      "source": "Anthropic Engineering",
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+      "url": "https://www.anthropic.com/research/managed-agents"
+    },
+    "https://www.anthropic.com/engineering/multi-agent-research-system": {
+      "fetched_at": "2026-11-29T16:04:02.872482+00:00",
+      "path": "raw/articles/2025-06-13-how-we-built-our-multi-agent-research-system.md",
+      "source": "Anthropic Engineering",
+      "title": "How we built our multi-agent research system",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    "https://www.anthropic.com/engineering/redesigning-source-control": {
+      "fetched_at": "2026-11-29T16:04:00.462345+00:00",
+      "path": "raw/articles/2026-10-13-redesigning-source-control-at-anthropic.md",
+      "source": "Anthropic Engineering",
+      "title": "Redesigning source control at Anthropic",
+      "url": "https://www.anthropic.com/research/redesigning-source-control"
+    },
+    "https://www.anthropic.com/engineering/swe-bench-sonnet": {
+      "fetched_at": "2026-11-29T16:04:03.279908+00:00",
+      "path": "raw/articles/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.md",
+      "source": "Anthropic Engineering",
+      "title": "Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet",
+      "url": "https://www.anthropic.com/engineering/swe-bench-sonnet"
+    },
+    "https://www.anthropic.com/engineering/writing-tools-for-agents": {
+      "fetched_at": "2026-11-29T16:04:02.504483+00:00",
+      "path": "raw/articles/2025-09-11-writing-effective-tools-for-agents-with-agents.md",
+      "source": "Anthropic Engineering",
+      "title": "Writing effective tools for agents — with agents",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents"
+    },
+    "https://www.anthropic.com/research/building-strong-safety-evaluations": {
+      "fetched_at": "2026-11-29T16:04:00.221728+00:00",
+      "path": "raw/articles/2026-11-13-building-strong-safety-evaluations.md",
+      "source": "Anthropic Engineering",
+      "title": "Building strong safety evaluations",
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+    },
+    "https://www.anthropic.com/research/components-of-agent-memory": {
+      "fetched_at": "2026-11-29T16:04:00.320999+00:00",
+      "path": "raw/articles/2026-11-06-the-components-of-agent-memory.md",
+      "source": "Anthropic Engineering",
+      "title": "The components of agent memory",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory"
+    },
+    "https://www.anthropic.com/research/confidential-inference-trusted-vms": {
+      "fetched_at": "2026-11-29T16:04:02.722468+00:00",
+      "path": "raw/articles/2025-06-18-confidential-inference-via-trusted-virtual-machines.md",
+      "source": "Anthropic Engineering",
+      "title": "Confidential Inference via Trusted Virtual Machines",
+      "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+    },
+    "https://www.anthropic.com/research/migrating-api-to-rust": {
+      "fetched_at": "2026-11-29T16:04:00.112939+00:00",
+      "path": "raw/articles/2026-11-25-migrating-our-messages-api-to-rust.md",
+      "source": "Anthropic Engineering",
+      "title": "Migrating our Messages API to Rust",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-incident-response/": {
+      "fetched_at": "2026-11-29T16:04:11.751493+00:00",
+      "path": "raw/articles/2023-06-01-2023-03-08-incident-a-deep-dive-into-our-incident-response.md",
+      "source": "Datadog Engineering",
+      "title": "2023-03-08 incident: A deep dive into our incident response",
+      "url": "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-incident-response/"
+    },
+    "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-platform-level-impact/": {
+      "fetched_at": "2026-11-29T16:04:11.897446+00:00",
+      "path": "raw/articles/2023-05-24-2023-03-08-incident-a-deep-dive-into-the-platform-level-impact.md",
+      "source": "Datadog Engineering",
+      "title": "2023-03-08 incident: A deep dive into the platform-level impact",
+      "url": "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-platform-level-impact/"
+    },
+    "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-platform-level-recovery/": {
+      "fetched_at": "2026-11-29T16:04:11.710855+00:00",
+      "path": "raw/articles/2023-06-16-2023-03-08-incident-a-deep-dive-into-the-platform-level-recovery.md",
+      "source": "Datadog Engineering",
+      "title": "2023-03-08 incident: A deep dive into the platform-level recovery",
+      "url": "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-platform-level-recovery/"
+    },
+    "https://www.datadoghq.com/blog/engineering/agent-go-binaries/": {
+      "fetched_at": "2026-11-29T16:04:09.367210+00:00",
+      "path": "raw/articles/2026-02-18-how-we-reduced-the-size-of-our-agent-go-binaries-by-up-to-77.md",
+      "source": "Datadog Engineering",
+      "title": "How we reduced the size of our Agent Go binaries by up to 77%",
+      "url": "https://www.datadoghq.com/blog/engineering/agent-go-binaries/"
+    },
+    "https://www.datadoghq.com/blog/engineering/ai-assisted-storage-migration/": {
+      "fetched_at": "2026-11-29T16:04:08.802969+00:00",
+      "path": "raw/articles/2026-06-23-how-we-migrated-a-live-routing-system-using-ai-assisted-refactoring.md",
+      "source": "Datadog Engineering",
+      "title": "How we migrated a live routing system using AI-assisted refactoring",
+      "url": "https://www.datadoghq.com/blog/engineering/ai-assisted-storage-migration/"
+    },
+    "https://www.datadoghq.com/blog/engineering/async-python-profiler/": {
+      "fetched_at": "2026-11-29T16:04:08.420917+00:00",
+      "path": "raw/articles/2026-09-30-how-we-built-an-async-aware-python-profiler.md",
+      "source": "Datadog Engineering",
+      "title": "How we built an async-aware Python profiler",
+      "url": "https://www.datadoghq.com/blog/engineering/async-python-profiler/"
+    },
+    "https://www.datadoghq.com/blog/engineering/being-a-solutions-engineer-at-datadog/": {
+      "fetched_at": "2026-11-29T16:04:17.956865+00:00",
+      "path": "raw/articles/2017-05-17-being-a-solutions-engineer-at-datadog.md",
+      "source": "Datadog Engineering",
+      "title": "Being a solutions engineer at Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/being-a-solutions-engineer-at-datadog/"
+    },
+    "https://www.datadoghq.com/blog/engineering/bits-ai-eval-platform/": {
+      "fetched_at": "2026-11-29T16:04:09.087468+00:00",
+      "path": "raw/articles/2026-04-07-how-we-built-a-real-world-evaluation-platform-for-autonomous-sre-agents-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "How we built a real-world evaluation platform for autonomous SRE agents at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/bits-ai-eval-platform/"
+    },
+    "https://www.datadoghq.com/blog/engineering/cdc-replication-search/": {
+      "fetched_at": "2026-11-29T16:04:09.545927+00:00",
+      "path": "raw/articles/2025-11-04-replication-redefined-how-we-built-a-low-latency-multi-tenant-data-replication-p.md",
+      "source": "Datadog Engineering",
+      "title": "Replication redefined: How we built a low-latency, multi-tenant data replication platform",
+      "url": "https://www.datadoghq.com/blog/engineering/cdc-replication-search/"
+    },
+    "https://www.datadoghq.com/blog/engineering/cgo-and-python/": {
+      "fetched_at": "2026-11-29T16:04:16.983928+00:00",
+      "path": "raw/articles/2018-04-16-cgo-and-python.md",
+      "source": "Datadog Engineering",
+      "title": "Cgo and Python",
+      "url": "https://www.datadoghq.com/blog/engineering/cgo-and-python/"
+    },
+    "https://www.datadoghq.com/blog/engineering/computing-accurate-percentiles-with-ddsketch/": {
+      "fetched_at": "2026-11-29T16:04:16.250675+00:00",
+      "path": "raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md",
+      "source": "Datadog Engineering",
+      "title": "Computing accurate percentiles with DDSketch",
+      "url": "https://www.datadoghq.com/blog/engineering/computing-accurate-percentiles-with-ddsketch/"
+    },
+    "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/": {
+      "fetched_at": "2026-11-29T16:04:08.214469+00:00",
+      "path": "raw/articles/2026-11-05-how-we-continuously-validate-formal-specifications-in-production.md",
+      "source": "Datadog Engineering",
+      "title": "How we continuously validate formal specifications in production",
+      "url": "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/"
+    },
+    "https://www.datadoghq.com/blog/engineering/crunchconf-talk-self-serve-analytics/": {
+      "fetched_at": "2026-11-29T16:04:11.539320+00:00",
+      "path": "raw/articles/2023-12-21-scaling-self-serve-analytics-the-tools-empowering-5-000-employees.md",
+      "source": "Datadog Engineering",
+      "title": "Scaling self-serve analytics: The tools empowering 5,000 employees",
+      "url": "https://www.datadoghq.com/blog/engineering/crunchconf-talk-self-serve-analytics/"
+    },
+    "https://www.datadoghq.com/blog/engineering/data-pipeline-completeness/": {
+      "fetched_at": "2026-11-29T16:04:08.751049+00:00",
+      "path": "raw/articles/2026-07-01-how-we-measure-data-completeness-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "How we measure data completeness at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/data-pipeline-completeness/"
+    },
+    "https://www.datadoghq.com/blog/engineering/datadog-lambda-extension-rust/": {
+      "fetched_at": "2026-11-29T16:04:10.378834+00:00",
+      "path": "raw/articles/2025-04-09-squeezing-every-millisecond-how-we-rebuilt-the-datadog-lambda-extension-in-rust.md",
+      "source": "Datadog Engineering",
+      "title": "Squeezing every millisecond: How we rebuilt the Datadog Lambda Extension in Rust",
+      "url": "https://www.datadoghq.com/blog/engineering/datadog-lambda-extension-rust/"
+    },
+    "https://www.datadoghq.com/blog/engineering/debugging-postgres-performance/": {
+      "fetched_at": "2026-11-29T16:04:09.151636+00:00",
+      "path": "raw/articles/2026-03-23-when-upserts-dont-update-but-still-write-debugging-postgres-performance-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "When upserts don’t update but still write: Debugging Postgres performance at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/debugging-postgres-performance/"
+    },
+    "https://www.datadoghq.com/blog/engineering/detecting-faulty-deployments/": {
+      "fetched_at": "2026-11-29T16:04:10.331125+00:00",
+      "path": "raw/articles/2025-06-03-detecting-faulty-deployments-our-journey-from-unlabeled-data-to-supervised-learn.md",
+      "source": "Datadog Engineering",
+      "title": "Detecting faulty deployments: Our journey from unlabeled data to supervised learning",
+      "url": "https://www.datadoghq.com/blog/engineering/detecting-faulty-deployments/"
+    },
+    "https://www.datadoghq.com/blog/engineering/dirty-pipe-container-escape-poc/": {
+      "fetched_at": "2026-11-29T16:04:15.304037+00:00",
+      "path": "raw/articles/2022-03-25-using-the-dirty-pipe-vulnerability-to-break-out-from-containers.md",
+      "source": "Datadog Engineering",
+      "title": "Using the Dirty Pipe vulnerability to break out from containers",
+      "url": "https://www.datadoghq.com/blog/engineering/dirty-pipe-container-escape-poc/"
+    },
+    "https://www.datadoghq.com/blog/engineering/distributed-datafusion/": {
+      "fetched_at": "2026-11-29T16:04:08.347794+00:00",
+      "path": "raw/articles/2026-10-01-how-we-extended-apache-datafusion-to-execute-one-query-across-many-machines.md",
+      "source": "Datadog Engineering",
+      "title": "How we extended Apache DataFusion to execute one query across many machines",
+      "url": "https://www.datadoghq.com/blog/engineering/distributed-datafusion/"
+    },
+    "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-2/": {
+      "fetched_at": "2026-11-29T16:04:11.427946+00:00",
+      "path": "raw/articles/2024-02-13-net-continuous-profiler-cpu-and-wall-time-profiling.md",
+      "source": "Datadog Engineering",
+      "title": ".NET Continuous Profiler: CPU and wall time profiling",
+      "url": "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-2/"
+    },
+    "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-3/": {
+      "fetched_at": "2026-11-29T16:04:11.266335+00:00",
+      "path": "raw/articles/2024-04-04-net-continuous-profiler-exception-and-lock-contention.md",
+      "source": "Datadog Engineering",
+      "title": ".NET Continuous Profiler: Exception and lock contention",
+      "url": "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-3/"
+    },
+    "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-4/": {
+      "fetched_at": "2026-11-29T16:04:11.042414+00:00",
+      "path": "raw/articles/2024-05-20-net-continuous-profiler-memory-usage.md",
+      "source": "Datadog Engineering",
+      "title": ".NET Continuous Profiler: Memory usage",
+      "url": "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler-part-4/"
+    },
+    "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler/": {
+      "fetched_at": "2026-11-29T16:04:11.482201+00:00",
+      "path": "raw/articles/2024-01-09-net-continuous-profiler-under-the-hood.md",
+      "source": "Datadog Engineering",
+      "title": ".NET Continuous Profiler: Under the hood",
+      "url": "https://www.datadoghq.com/blog/engineering/dotnet-continuous-profiler/"
+    },
+    "https://www.datadoghq.com/blog/engineering/druids-the-design-system-that-powers-datadog/": {
+      "fetched_at": "2026-11-29T16:04:12.128005+00:00",
+      "path": "raw/articles/2022-09-29-druids-the-design-system-that-powers-datadog.md",
+      "source": "Datadog Engineering",
+      "title": "DRUIDS, the design system that powers Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/druids-the-design-system-that-powers-datadog/"
+    },
+    "https://www.datadoghq.com/blog/engineering/ebpf-workload-protection-lessons/": {
+      "fetched_at": "2026-11-29T16:04:09.438302+00:00",
+      "path": "raw/articles/2026-01-07-hardening-ebpf-for-runtime-security-lessons-from-datadog-workload-protection.md",
+      "source": "Datadog Engineering",
+      "title": "Hardening eBPF for runtime security: Lessons from Datadog Workload Protection",
+      "url": "https://www.datadoghq.com/blog/engineering/ebpf-workload-protection-lessons/"
+    },
+    "https://www.datadoghq.com/blog/engineering/effective-habits-remote-workers/": {
+      "fetched_at": "2026-11-29T16:04:10.616666+00:00",
+      "path": "raw/articles/2024-12-23-effective-habits-of-remote-workers.md",
+      "source": "Datadog Engineering",
+      "title": "Effective habits of remote workers",
+      "url": "https://www.datadoghq.com/blog/engineering/effective-habits-remote-workers/"
+    },
+    "https://www.datadoghq.com/blog/engineering/engineering-spotlight-jeromy-carriere/": {
+      "fetched_at": "2026-11-29T16:04:11.591006+00:00",
+      "path": "raw/articles/2023-10-27-engineering-spotlight-jeromy-carriere.md",
+      "source": "Datadog Engineering",
+      "title": "Engineering spotlight: Jeromy Carriere",
+      "url": "https://www.datadoghq.com/blog/engineering/engineering-spotlight-jeromy-carriere/"
+    },
+    "https://www.datadoghq.com/blog/engineering/engineering-spotlight-mael-nison/": {
+      "fetched_at": "2026-11-29T16:04:15.887682+00:00",
+      "path": "raw/articles/2021-02-10-engineering-spotlight-mael-nison.md",
+      "source": "Datadog Engineering",
+      "title": "Engineering spotlight: Maël Nison",
+      "url": "https://www.datadoghq.com/blog/engineering/engineering-spotlight-mael-nison/"
+    },
+    "https://www.datadoghq.com/blog/engineering/engineering-spotlight-marie-laure-bardonnet-part-2/": {
+      "fetched_at": "2026-11-29T16:04:11.316428+00:00",
+      "path": "raw/articles/2024-03-26-engineering-spotlight-marie-laure-bardonnet.md",
+      "source": "Datadog Engineering",
+      "title": "Engineering spotlight: Marie-Laure Bardonnet",
+      "url": "https://www.datadoghq.com/blog/engineering/engineering-spotlight-marie-laure-bardonnet-part-2/"
+    },
+    "https://www.datadoghq.com/blog/engineering/engineering-spotlight-tay-nishimura/": {
+      "fetched_at": "2026-11-29T16:04:12.176174+00:00",
+      "path": "raw/articles/2022-06-06-engineering-spotlight-tay-nishimura.md",
+      "source": "Datadog Engineering",
+      "title": "Engineering Spotlight: Tay Nishimura",
+      "url": "https://www.datadoghq.com/blog/engineering/engineering-spotlight-tay-nishimura/"
+    },
+    "https://www.datadoghq.com/blog/engineering/engineering-vp-spotlight-ivo-dimitrov/": {
+      "fetched_at": "2026-11-29T16:04:10.987986+00:00",
+      "path": "raw/articles/2024-05-21-engineering-vp-spotlight-ivo-dimitrov.md",
+      "source": "Datadog Engineering",
+      "title": "Engineering VP spotlight: Ivo Dimitrov",
+      "url": "https://www.datadoghq.com/blog/engineering/engineering-vp-spotlight-ivo-dimitrov/"
+    },
+    "https://www.datadoghq.com/blog/engineering/formal-modeling-and-simulation/": {
+      "fetched_at": "2026-11-29T16:04:10.685134+00:00",
+      "path": "raw/articles/2024-11-20-how-we-use-formal-modeling-lightweight-simulations-and-chaos-testing-to-design-r.md",
+      "source": "Datadog Engineering",
+      "title": "How we use formal modeling, lightweight simulations, and chaos testing to design reliable distributed systems",
+      "url": "https://www.datadoghq.com/blog/engineering/formal-modeling-and-simulation/"
+    },
+    "https://www.datadoghq.com/blog/engineering/gitretriever/": {
+      "fetched_at": "2026-11-29T16:04:08.548636+00:00",
+      "path": "raw/articles/2026-08-19-20-the-ci-traffic-without-getting-slower-how-we-rebuilt-git-serving-at-datadog.md",
+      "source": "Datadog Engineering",
+      "title": "20× the CI traffic without getting slower: How we rebuilt Git serving at Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/gitretriever/"
+    },
+    "https://www.datadoghq.com/blog/engineering/go-memory-regression/": {
+      "fetched_at": "2026-11-29T16:04:10.057942+00:00",
+      "path": "raw/articles/2025-07-17-how-we-tracked-down-a-go-1-24-memory-regression-across-hundreds-of-pods.md",
+      "source": "Datadog Engineering",
+      "title": "How we tracked down a Go 1.24 memory regression across hundreds of pods",
+      "url": "https://www.datadoghq.com/blog/engineering/go-memory-regression/"
+    },
+    "https://www.datadoghq.com/blog/engineering/go-swiss-tables/": {
+      "fetched_at": "2026-11-29T16:04:09.994274+00:00",
+      "path": "raw/articles/2025-07-17-how-go-1-24s-swiss-tables-saved-us-hundreds-of-gigabytes.md",
+      "source": "Datadog Engineering",
+      "title": "How Go 1.24’s Swiss Tables saved us hundreds of gigabytes",
+      "url": "https://www.datadoghq.com/blog/engineering/go-swiss-tables/"
+    },
+    "https://www.datadoghq.com/blog/engineering/grpc-dns-and-load-balancing-incident/": {
+      "fetched_at": "2026-11-29T16:04:12.352831+00:00",
+      "path": "raw/articles/2022-04-13-its-always-dns-except-when-its-not-a-deep-dive-through-grpc-kubernetes-and-aws-n.md",
+      "source": "Datadog Engineering",
+      "title": "It’s always DNS . . . except when it’s not: A deep dive through gRPC, Kubernetes, and AWS networking",
+      "url": "https://www.datadoghq.com/blog/engineering/grpc-dns-and-load-balancing-incident/"
+    },
+    "https://www.datadoghq.com/blog/engineering/hackathon-project-viewing-datadog-metrics-in-minecraft/": {
+      "fetched_at": "2026-11-29T16:04:17.765057+00:00",
+      "path": "raw/articles/2017-06-15-hackathon-project-viewing-datadog-metrics-in-minecraft.md",
+      "source": "Datadog Engineering",
+      "title": "Hackathon project: Viewing Datadog metrics in Minecraft",
+      "url": "https://www.datadoghq.com/blog/engineering/hackathon-project-viewing-datadog-metrics-in-minecraft/"
+    },
+    "https://www.datadoghq.com/blog/engineering/highly-reliable-data-pipelines/": {
+      "fetched_at": "2026-11-29T16:04:16.378720+00:00",
+      "path": "raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md",
+      "source": "Datadog Engineering",
+      "title": "Building highly reliable data pipelines at Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/highly-reliable-data-pipelines/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-datadog-uses-datadog-to-gain-visibility-into-the-datadog-user-experience/": {
+      "fetched_at": "2026-11-29T16:04:15.445287+00:00",
+      "path": "raw/articles/2022-02-22-how-datadog-uses-datadog-to-gain-visibility-into-the-datadog-user-experience.md",
+      "source": "Datadog Engineering",
+      "title": "How Datadog uses Datadog to gain visibility into the Datadog user experience",
+      "url": "https://www.datadoghq.com/blog/engineering/how-datadog-uses-datadog-to-gain-visibility-into-the-datadog-user-experience/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management/": {
+      "fetched_at": "2026-11-29T16:04:12.303583+00:00",
+      "path": "raw/articles/2022-05-12-how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management.md",
+      "source": "Datadog Engineering",
+      "title": "How Datadog’s IT team automated account inactivity and SaaS spend management",
+      "url": "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-monitoring-third-party-accounts/": {
+      "fetched_at": "2026-11-29T16:04:15.712592+00:00",
+      "path": "raw/articles/2021-04-30-how-datadogs-it-team-automated-monitoring-third-party-accounts.md",
+      "source": "Datadog Engineering",
+      "title": "How Datadog’s IT team automated monitoring third-party accounts",
+      "url": "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-monitoring-third-party-accounts/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-brought-datadog-data-visualization-to-ios-performance/": {
+      "fetched_at": "2026-11-29T16:04:11.181851+00:00",
+      "path": "raw/articles/2024-04-18-how-we-brought-datadogs-data-visualization-to-ios-a-focus-on-performance.md",
+      "source": "Datadog Engineering",
+      "title": "How we brought Datadog’s data visualization to iOS: A focus on performance",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-brought-datadog-data-visualization-to-ios-performance/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-built-the-datadog-heatmap-to-visualize-distributions-over-time-at-arbitrary-scale/": {
+      "fetched_at": "2026-11-29T16:04:11.110626+00:00",
+      "path": "raw/articles/2024-05-01-how-we-built-the-datadog-heatmap-to-visualize-distributions-over-time-at-arbitra.md",
+      "source": "Datadog Engineering",
+      "title": "How we built the Datadog heatmap to visualize distributions over time at arbitrary scale",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-built-the-datadog-heatmap-to-visualize-distributions-over-time-at-arbitrary-scale/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-migrated-our-static-analyzer-from-java-to-rust/": {
+      "fetched_at": "2026-11-29T16:04:10.932652+00:00",
+      "path": "raw/articles/2024-05-23-how-we-migrated-our-static-analyzer-from-java-to-rust.md",
+      "source": "Datadog Engineering",
+      "title": "How we migrated our static analyzer from Java to Rust",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-migrated-our-static-analyzer-from-java-to-rust/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-optimized-our-akka-application-using-datadogs-continuous-profiler/": {
+      "fetched_at": "2026-11-29T16:04:15.613669+00:00",
+      "path": "raw/articles/2021-09-30-how-we-optimized-our-akka-application-using-datadogs-continuous-profiler.md",
+      "source": "Datadog Engineering",
+      "title": "How we optimized our Akka application using Datadog’s Continuous Profiler",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-optimized-our-akka-application-using-datadogs-continuous-profiler/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-scaled-metrics-aggregation/": {
+      "fetched_at": "2026-11-29T16:04:08.145796+00:00",
+      "path": "raw/articles/2026-11-17-how-we-scaled-metrics-aggregation-by-moving-durable-state-into-storage.md",
+      "source": "Datadog Engineering",
+      "title": "How we scaled metrics aggregation by moving durable state into storage",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-scaled-metrics-aggregation/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-use-vale-to-improve-our-documentation-editing-process/": {
+      "fetched_at": "2026-11-29T16:04:11.372167+00:00",
+      "path": "raw/articles/2024-02-14-how-we-use-vale-to-improve-our-documentation-editing-process.md",
+      "source": "Datadog Engineering",
+      "title": "How we use Vale to improve our documentation editing process",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-use-vale-to-improve-our-documentation-editing-process/"
+    },
+    "https://www.datadoghq.com/blog/engineering/how-we-wrote-a-python-profiler/": {
+      "fetched_at": "2026-11-29T16:04:16.109890+00:00",
+      "path": "raw/articles/2020-10-07-how-we-wrote-a-python-profiler.md",
+      "source": "Datadog Engineering",
+      "title": "How we wrote a Python profiler",
+      "url": "https://www.datadoghq.com/blog/engineering/how-we-wrote-a-python-profiler/"
+    },
+    "https://www.datadoghq.com/blog/engineering/husky-deep-dive/": {
+      "fetched_at": "2026-11-29T16:04:12.022646+00:00",
+      "path": "raw/articles/2023-02-22-husky-exactly-once-ingestion-and-multi-tenancy-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "Husky: Exactly-once ingestion and multi-tenancy at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/husky-deep-dive/"
+    },
+    "https://www.datadoghq.com/blog/engineering/husky-query-architecture/": {
+      "fetched_at": "2026-11-29T16:04:09.749493+00:00",
+      "path": "raw/articles/2025-10-01-inside-huskys-query-engine-real-time-access-to-100-trillion-events.md",
+      "source": "Datadog Engineering",
+      "title": "Inside Husky’s query engine: Real-time access to 100 trillion events",
+      "url": "https://www.datadoghq.com/blog/engineering/husky-query-architecture/"
+    },
+    "https://www.datadoghq.com/blog/engineering/husky-storage-compaction/": {
+      "fetched_at": "2026-11-29T16:04:10.496563+00:00",
+      "path": "raw/articles/2025-01-29-husky-efficient-compaction-at-datadog-scale.md",
+      "source": "Datadog Engineering",
+      "title": "Husky: Efficient compaction at Datadog scale",
+      "url": "https://www.datadoghq.com/blog/engineering/husky-storage-compaction/"
+    },
+    "https://www.datadoghq.com/blog/engineering/improving-apm-java-startup-with-a-prefix-trie/": {
+      "fetched_at": "2026-11-29T16:04:08.605984+00:00",
+      "path": "raw/articles/2026-08-11-how-we-improved-apm-java-startup-by-encoding-a-prefix-trie-as-a-jvm-constant.md",
+      "source": "Datadog Engineering",
+      "title": "How we improved APM Java startup by encoding a prefix trie as a JVM constant",
+      "url": "https://www.datadoghq.com/blog/engineering/improving-apm-java-startup-with-a-prefix-trie/"
+    },
+    "https://www.datadoghq.com/blog/engineering/improving-cloud-security-with-chatops/": {
+      "fetched_at": "2026-11-29T16:04:17.542079+00:00",
+      "path": "raw/articles/2017-08-15-improving-cloud-security-visibility-with-chatops.md",
+      "source": "Datadog Engineering",
+      "title": "Improving cloud security visibility with ChatOps",
+      "url": "https://www.datadoghq.com/blog/engineering/improving-cloud-security-with-chatops/"
+    },
+    "https://www.datadoghq.com/blog/engineering/improving-trust-with-datadog-log-management/": {
+      "fetched_at": "2026-11-29T16:04:16.617216+00:00",
+      "path": "raw/articles/2018-11-01-improving-trust-with-datadog-log-management.md",
+      "source": "Datadog Engineering",
+      "title": "Improving trust with Datadog Log Management",
+      "url": "https://www.datadoghq.com/blog/engineering/improving-trust-with-datadog-log-management/"
+    },
+    "https://www.datadoghq.com/blog/engineering/introducing-glommio/": {
+      "fetched_at": "2026-11-29T16:04:16.047735+00:00",
+      "path": "raw/articles/2020-11-02-introducing-glommio-a-thread-per-core-crate-for-rust-and-linux.md",
+      "source": "Datadog Engineering",
+      "title": "Introducing Glommio, a thread-per-core crate for Rust and Linux",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-glommio/"
+    },
+    "https://www.datadoghq.com/blog/engineering/introducing-husky/": {
+      "fetched_at": "2026-11-29T16:04:12.239878+00:00",
+      "path": "raw/articles/2022-05-17-introducing-husky-datadogs-third-generation-event-store.md",
+      "source": "Datadog Engineering",
+      "title": "Introducing Husky, Datadog’s third-generation event store",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-husky/"
+    },
+    "https://www.datadoghq.com/blog/engineering/introducing-kafka-kit-tools-for-scaling-kafka/": {
+      "fetched_at": "2026-11-29T16:04:16.713490+00:00",
+      "path": "raw/articles/2018-08-13-introducing-kafka-kit-tools-for-scaling-kafka.md",
+      "source": "Datadog Engineering",
+      "title": "Introducing Kafka-Kit: Tools for scaling Kafka",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-kafka-kit-tools-for-scaling-kafka/"
+    },
+    "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/": {
+      "fetched_at": "2026-11-29T16:04:08.664271+00:00",
+      "path": "raw/articles/2026-07-22-unbiased-java-cpu-profiling-with-jfr-in-jdk-25.md",
+      "source": "Datadog Engineering",
+      "title": "Unbiased Java CPU profiling with JFR in JDK 25",
+      "url": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/"
+    },
+    "https://www.datadoghq.com/blog/engineering/llms-for-postmortems/": {
+      "fetched_at": "2026-11-29T16:04:10.804678+00:00",
+      "path": "raw/articles/2024-09-23-how-we-optimized-llm-use-for-cost-quality-and-safety-to-facilitate-writing-postm.md",
+      "source": "Datadog Engineering",
+      "title": "How we optimized LLM use for cost, quality, and safety to facilitate writing postmortems",
+      "url": "https://www.datadoghq.com/blog/engineering/llms-for-postmortems/"
+    },
+    "https://www.datadoghq.com/blog/engineering/making-fetch-happen-building-a-general-purpose-query-and-render-scheduler/": {
+      "fetched_at": "2026-11-29T16:04:11.952138+00:00",
+      "path": "raw/articles/2023-04-17-making-fetch-happen-building-a-general-purpose-query-and-render-scheduler.md",
+      "source": "Datadog Engineering",
+      "title": "Making fetch happen: Building a general-purpose query and render scheduler",
+      "url": "https://www.datadoghq.com/blog/engineering/making-fetch-happen-building-a-general-purpose-query-and-render-scheduler/"
+    },
+    "https://www.datadoghq.com/blog/engineering/malicious-pull-requests/": {
+      "fetched_at": "2026-11-29T16:04:09.602660+00:00",
+      "path": "raw/articles/2025-10-21-detecting-malicious-pull-requests-at-scale-with-llms.md",
+      "source": "Datadog Engineering",
+      "title": "Detecting malicious pull requests at scale with LLMs",
+      "url": "https://www.datadoghq.com/blog/engineering/malicious-pull-requests/"
+    },
+    "https://www.datadoghq.com/blog/engineering/mcp-server-agent-tools/": {
+      "fetched_at": "2026-11-29T16:04:09.286317+00:00",
+      "path": "raw/articles/2026-03-04-designing-mcp-tools-for-agents-lessons-from-building-datadogs-mcp-server.md",
+      "source": "Datadog Engineering",
+      "title": "Designing MCP tools for agents: Lessons from building Datadog’s MCP server",
+      "url": "https://www.datadoghq.com/blog/engineering/mcp-server-agent-tools/"
+    },
+    "https://www.datadoghq.com/blog/engineering/migrating-acceptance-tests-to-synthetic-monitoring/": {
+      "fetched_at": "2026-11-29T16:04:11.639925+00:00",
+      "path": "raw/articles/2023-06-30-how-we-migrated-our-acceptance-tests-to-use-synthetic-monitoring.md",
+      "source": "Datadog Engineering",
+      "title": "How we migrated our acceptance tests to use Synthetic Monitoring",
+      "url": "https://www.datadoghq.com/blog/engineering/migrating-acceptance-tests-to-synthetic-monitoring/"
+    },
+    "https://www.datadoghq.com/blog/engineering/moving-a-jobsystem-to-kubernetes/": {
+      "fetched_at": "2026-11-29T16:04:15.825331+00:00",
+      "path": "raw/articles/2021-02-22-how-we-minimized-the-overhead-of-kubernetes-in-our-job-system.md",
+      "source": "Datadog Engineering",
+      "title": "How we minimized the overhead of Kubernetes in our job system",
+      "url": "https://www.datadoghq.com/blog/engineering/moving-a-jobsystem-to-kubernetes/"
+    },
+    "https://www.datadoghq.com/blog/engineering/noise-suppression-library/": {
+      "fetched_at": "2026-11-29T16:04:10.115929+00:00",
+      "path": "raw/articles/2025-06-24-how-we-built-a-real-time-client-side-noise-suppression-library-without-server-de.md",
+      "source": "Datadog Engineering",
+      "title": "How we built a real-time, client-side noise suppression library without server dependencies",
+      "url": "https://www.datadoghq.com/blog/engineering/noise-suppression-library/"
+    },
+    "https://www.datadoghq.com/blog/engineering/not-just-another-network-latency-issue/": {
+      "fetched_at": "2026-11-29T16:04:11.804041+00:00",
+      "path": "raw/articles/2023-05-26-not-just-another-network-latency-issue-how-we-unraveled-a-series-of-hidden-bottl.md",
+      "source": "Datadog Engineering",
+      "title": "Not just another network latency issue: How we unraveled a series of hidden bottlenecks",
+      "url": "https://www.datadoghq.com/blog/engineering/not-just-another-network-latency-issue/"
+    },
+    "https://www.datadoghq.com/blog/engineering/our-journey-taking-kubernetes-state-metrics-to-the-next-level/": {
+      "fetched_at": "2026-11-29T16:04:15.538801+00:00",
+      "path": "raw/articles/2021-10-15-our-journey-taking-kubernetes-state-metrics-to-the-next-level.md",
+      "source": "Datadog Engineering",
+      "title": "Our journey taking Kubernetes state metrics to the next level",
+      "url": "https://www.datadoghq.com/blog/engineering/our-journey-taking-kubernetes-state-metrics-to-the-next-level/"
+    },
+    "https://www.datadoghq.com/blog/engineering/performance-improvements-in-the-datadog-agent-metrics-pipeline/": {
+      "fetched_at": "2026-11-29T16:04:12.084200+00:00",
+      "path": "raw/articles/2023-01-31-performance-improvements-in-the-datadog-agent-metrics-pipeline.md",
+      "source": "Datadog Engineering",
+      "title": "Performance improvements in the Datadog Agent metrics pipeline",
+      "url": "https://www.datadoghq.com/blog/engineering/performance-improvements-in-the-datadog-agent-metrics-pipeline/"
+    },
+    "https://www.datadoghq.com/blog/engineering/php-8-observability-baked-right-in/": {
+      "fetched_at": "2026-11-29T16:04:15.976835+00:00",
+      "path": "raw/articles/2021-02-02-php-8-observability-baked-right-in.md",
+      "source": "Datadog Engineering",
+      "title": "PHP 8: Observability baked right in",
+      "url": "https://www.datadoghq.com/blog/engineering/php-8-observability-baked-right-in/"
+    },
+    "https://www.datadoghq.com/blog/engineering/piecewise-regression/": {
+      "fetched_at": "2026-11-29T16:04:17.653450+00:00",
+      "path": "raw/articles/2017-07-11-piecewise-regression-when-one-line-simply-isnt-enough.md",
+      "source": "Datadog Engineering",
+      "title": "Piecewise regression: When one line simply isn’t enough",
+      "url": "https://www.datadoghq.com/blog/engineering/piecewise-regression/"
+    },
+    "https://www.datadoghq.com/blog/engineering/postgresql-ha-kubernetes/": {
+      "fetched_at": "2026-11-29T16:04:08.867018+00:00",
+      "path": "raw/articles/2026-06-04-when-failover-isnt-safe-building-high-availability-postgresql-on-kubernetes.md",
+      "source": "Datadog Engineering",
+      "title": "When failover isn’t safe: Building high-availability PostgreSQL on Kubernetes",
+      "url": "https://www.datadoghq.com/blog/engineering/postgresql-ha-kubernetes/"
+    },
+    "https://www.datadoghq.com/blog/engineering/profiling-improvements-in-go-1-18/": {
+      "fetched_at": "2026-11-29T16:04:15.376640+00:00",
+      "path": "raw/articles/2022-02-28-profiling-improvements-in-go-1-18.md",
+      "source": "Datadog Engineering",
+      "title": "Profiling improvements in Go 1.18",
+      "url": "https://www.datadoghq.com/blog/engineering/profiling-improvements-in-go-1-18/"
+    },
+    "https://www.datadoghq.com/blog/engineering/protobuf-parsing-in-python/": {
+      "fetched_at": "2026-11-29T16:04:17.877135+00:00",
+      "path": "raw/articles/2017-06-08-protobuf-parsing-in-python.md",
+      "source": "Datadog Engineering",
+      "title": "Protobuf parsing in Python",
+      "url": "https://www.datadoghq.com/blog/engineering/protobuf-parsing-in-python/"
+    },
+    "https://www.datadoghq.com/blog/engineering/reliable-log-delivery/": {
+      "fetched_at": "2026-11-29T16:04:10.154968+00:00",
+      "path": "raw/articles/2025-06-23-how-we-built-reliable-log-delivery-to-thousands-of-unpredictable-endpoints.md",
+      "source": "Datadog Engineering",
+      "title": "How we built reliable log delivery to thousands of unpredictable endpoints",
+      "url": "https://www.datadoghq.com/blog/engineering/reliable-log-delivery/"
+    },
+    "https://www.datadoghq.com/blog/engineering/rethinking-reliability/": {
+      "fetched_at": "2026-11-29T16:04:09.650269+00:00",
+      "path": "raw/articles/2025-10-15-failure-is-inevitable-learning-from-a-large-outage-and-building-for-reliability.md",
+      "source": "Datadog Engineering",
+      "title": "Failure is inevitable: Learning from a large outage, and building for reliability in depth at Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/rethinking-reliability/"
+    },
+    "https://www.datadoghq.com/blog/engineering/rethinking-ux-for-ai-driven-alerting/": {
+      "fetched_at": "2026-11-29T16:04:16.473661+00:00",
+      "path": "raw/articles/2019-01-22-rethinking-ux-for-ai-driven-alerting.md",
+      "source": "Datadog Engineering",
+      "title": "Rethinking UX for AI-driven alerting",
+      "url": "https://www.datadoghq.com/blog/engineering/rethinking-ux-for-ai-driven-alerting/"
+    },
+    "https://www.datadoghq.com/blog/engineering/robust-statistical-distances-for-machine-learning/": {
+      "fetched_at": "2026-11-29T16:04:17.382596+00:00",
+      "path": "raw/articles/2017-09-06-robust-statistical-distances-for-machine-learning.md",
+      "source": "Datadog Engineering",
+      "title": "Robust statistical distances for machine learning",
+      "url": "https://www.datadoghq.com/blog/engineering/robust-statistical-distances-for-machine-learning/"
+    },
+    "https://www.datadoghq.com/blog/engineering/ruby-test-impact-analysis/": {
+      "fetched_at": "2026-11-29T16:04:10.736610+00:00",
+      "path": "raw/articles/2024-11-01-how-we-built-a-ruby-library-that-saves-50-in-testing-time.md",
+      "source": "Datadog Engineering",
+      "title": "How we built a Ruby library that saves 50% in testing time",
+      "url": "https://www.datadoghq.com/blog/engineering/ruby-test-impact-analysis/"
+    },
+    "https://www.datadoghq.com/blog/engineering/rust-timeseries-engine/": {
+      "fetched_at": "2026-11-29T16:04:09.928346+00:00",
+      "path": "raw/articles/2025-08-04-evolving-our-real-time-timeseries-storage-again-built-in-rust-for-performance-at.md",
+      "source": "Datadog Engineering",
+      "title": "Evolving our real-time timeseries storage again: Built in Rust for performance at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/rust-timeseries-engine/"
+    },
+    "https://www.datadoghq.com/blog/engineering/rust-tracing-opentelemetry/": {
+      "fetched_at": "2026-11-29T16:04:08.483225+00:00",
+      "path": "raw/articles/2026-09-01-making-rust-observability-reliable-at-scale-with-opentelemetry.md",
+      "source": "Datadog Engineering",
+      "title": "Making Rust observability reliable at scale with OpenTelemetry",
+      "url": "https://www.datadoghq.com/blog/engineering/rust-tracing-opentelemetry/"
+    },
+    "https://www.datadoghq.com/blog/engineering/scaling-config-delivery-containers/": {
+      "fetched_at": "2026-11-29T16:04:10.207394+00:00",
+      "path": "raw/articles/2025-06-17-how-we-scaled-fast-reliable-configuration-distribution-to-thousands-of-workload.md",
+      "source": "Datadog Engineering",
+      "title": "How we scaled fast, reliable configuration distribution to thousands of workload containers",
+      "url": "https://www.datadoghq.com/blog/engineering/scaling-config-delivery-containers/"
+    },
+    "https://www.datadoghq.com/blog/engineering/scaling-malicious-code-detection/": {
+      "fetched_at": "2026-11-29T16:04:08.940845+00:00",
+      "path": "raw/articles/2026-06-02-from-single-pull-requests-to-full-software-packages-detecting-malicious-code-at.md",
+      "source": "Datadog Engineering",
+      "title": "From single pull requests to full software packages: Detecting malicious code at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/scaling-malicious-code-detection/"
+    },
+    "https://www.datadoghq.com/blog/engineering/scaling-process-pipeline-efficiency/": {
+      "fetched_at": "2026-11-29T16:04:09.864578+00:00",
+      "path": "raw/articles/2025-08-12-scaling-down-to-speed-up-how-we-improved-efficiency-of-live-process-metrics-by-1.md",
+      "source": "Datadog Engineering",
+      "title": "Scaling down to speed up: How we improved efficiency of live process metrics by 100x",
+      "url": "https://www.datadoghq.com/blog/engineering/scaling-process-pipeline-efficiency/"
+    },
+    "https://www.datadoghq.com/blog/engineering/scaling-support-with-vagrant-terraform/": {
+      "fetched_at": "2026-11-29T16:04:17.462063+00:00",
+      "path": "raw/articles/2017-08-23-scaling-support-with-vagrant-and-terraform.md",
+      "source": "Datadog Engineering",
+      "title": "Scaling support with Vagrant and Terraform",
+      "url": "https://www.datadoghq.com/blog/engineering/scaling-support-with-vagrant-terraform/"
+    },
+    "https://www.datadoghq.com/blog/engineering/secure-aws-account-iam-setup/": {
+      "fetched_at": "2026-11-29T16:04:17.239421+00:00",
+      "path": "raw/articles/2017-09-20-secure-and-usable-multi-aws-account-iam-setup.md",
+      "source": "Datadog Engineering",
+      "title": "Secure (and usable) multi-AWS account IAM setup",
+      "url": "https://www.datadoghq.com/blog/engineering/secure-aws-account-iam-setup/"
+    },
+    "https://www.datadoghq.com/blog/engineering/secure-publication-of-datadog-agent-integrations-with-tuf-and-in-toto/": {
+      "fetched_at": "2026-11-29T16:04:16.320344+00:00",
+      "path": "raw/articles/2019-06-03-secure-publication-of-datadog-agent-integrations-with-tuf-and-in-toto.md",
+      "source": "Datadog Engineering",
+      "title": "Secure publication of Datadog Agent integrations with TUF and in-toto",
+      "url": "https://www.datadoghq.com/blog/engineering/secure-publication-of-datadog-agent-integrations-with-tuf-and-in-toto/"
+    },
+    "https://www.datadoghq.com/blog/engineering/self-optimizing-system/": {
+      "fetched_at": "2026-11-29T16:04:09.795069+00:00",
+      "path": "raw/articles/2025-09-18-from-hand-tuned-go-to-self-optimizing-code-building-bitsevolve.md",
+      "source": "Datadog Engineering",
+      "title": "From hand-tuned Go to self-optimizing code: Building BitsEvolve",
+      "url": "https://www.datadoghq.com/blog/engineering/self-optimizing-system/"
+    },
+    "https://www.datadoghq.com/blog/engineering/semantic-translation-otel/": {
+      "fetched_at": "2026-11-29T16:04:08.070102+00:00",
+      "path": "raw/articles/2026-11-19-how-datadog-resolves-evolving-opentelemetry-semantics-at-query-time.md",
+      "source": "Datadog Engineering",
+      "title": "How Datadog resolves evolving OpenTelemetry semantics at query time",
+      "url": "https://www.datadoghq.com/blog/engineering/semantic-translation-otel/"
+    },
+    "https://www.datadoghq.com/blog/engineering/software-supply-chain-policy-enforcement/": {
+      "fetched_at": "2026-11-29T16:04:08.278405+00:00",
+      "path": "raw/articles/2026-10-20-beyond-container-image-signing-how-we-enforce-software-supply-chain-policies-at.md",
+      "source": "Datadog Engineering",
+      "title": "Beyond container image signing: How we enforce software supply chain policies at Datadog",
+      "url": "https://www.datadoghq.com/blog/engineering/software-supply-chain-policy-enforcement/"
+    },
+    "https://www.datadoghq.com/blog/engineering/steganography-at-scale/": {
+      "fetched_at": "2026-11-29T16:04:09.005367+00:00",
+      "path": "raw/articles/2026-04-21-steganography-at-scale-embedding-share-urls-in-datadog-widget-screenshots.md",
+      "source": "Datadog Engineering",
+      "title": "Steganography at scale: Embedding share URLs in Datadog widget screenshots",
+      "url": "https://www.datadoghq.com/blog/engineering/steganography-at-scale/"
+    },
+    "https://www.datadoghq.com/blog/engineering/stopping-hackerbot-claw-with-bewaire/": {
+      "fetched_at": "2026-11-29T16:04:09.219829+00:00",
+      "path": "raw/articles/2026-03-09-when-an-ai-agent-came-knocking-catching-malicious-contributions-in-datadogs-open.md",
+      "source": "Datadog Engineering",
+      "title": "When an AI agent came knocking: Catching malicious contributions in Datadog’s open source repos",
+      "url": "https://www.datadoghq.com/blog/engineering/stopping-hackerbot-claw-with-bewaire/"
+    },
+    "https://www.datadoghq.com/blog/engineering/streaming-platform-kafka-custom-abstractions/": {
+      "fetched_at": "2026-11-29T16:04:10.439167+00:00",
+      "path": "raw/articles/2025-02-19-achieving-relentless-kafka-reliability-at-scale-with-the-streaming-platform.md",
+      "source": "Datadog Engineering",
+      "title": "Achieving relentless Kafka reliability at scale with the Streaming Platform",
+      "url": "https://www.datadoghq.com/blog/engineering/streaming-platform-kafka-custom-abstractions/"
+    },
+    "https://www.datadoghq.com/blog/engineering/the-trouble-with-mounting/": {
+      "fetched_at": "2026-11-29T16:04:18.046833+00:00",
+      "path": "raw/articles/2017-01-23-the-trouble-with-mounting.md",
+      "source": "Datadog Engineering",
+      "title": "The trouble with mounting",
+      "url": "https://www.datadoghq.com/blog/engineering/the-trouble-with-mounting/"
+    },
+    "https://www.datadoghq.com/blog/engineering/timeseries-indexing-at-scale/": {
+      "fetched_at": "2026-11-29T16:04:10.869054+00:00",
+      "path": "raw/articles/2024-06-28-timeseries-indexing-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "Timeseries indexing at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/timeseries-indexing-at-scale/"
+    },
+    "https://www.datadoghq.com/blog/engineering/unraveling-a-postgres-segfault/": {
+      "fetched_at": "2026-11-29T16:04:10.568380+00:00",
+      "path": "raw/articles/2025-01-15-unraveling-a-postgres-segfault-that-uncovered-an-arm64-jit-compiler-bug.md",
+      "source": "Datadog Engineering",
+      "title": "Unraveling a Postgres segfault that uncovered an Arm64 JIT compiler bug",
+      "url": "https://www.datadoghq.com/blog/engineering/unraveling-a-postgres-segfault/"
+    },
+    "https://www.datadoghq.com/blog/engineering/unwinding-shared-database/": {
+      "fetched_at": "2026-11-29T16:04:10.275567+00:00",
+      "path": "raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md",
+      "source": "Datadog Engineering",
+      "title": "Breaking up a monolith: How we’re unwinding a shared database at scale",
+      "url": "https://www.datadoghq.com/blog/engineering/unwinding-shared-database/"
+    },
+    "https://www.datadoghq.com/blog/engineering/using-datadog-apm-to-find-bottlenecks-and-performance-benchmarking/": {
+      "fetched_at": "2026-11-29T16:04:16.856222+00:00",
+      "path": "raw/articles/2018-04-24-using-datadog-apm-to-improve-the-performance-of-homebrew.md",
+      "source": "Datadog Engineering",
+      "title": "Using Datadog APM to improve the performance of Homebrew",
+      "url": "https://www.datadoghq.com/blog/engineering/using-datadog-apm-to-find-bottlenecks-and-performance-benchmarking/"
+    },
+    "https://www.datadoghq.com/blog/engineering/using-datadog-to-monitor-my-sailboat/": {
+      "fetched_at": "2026-11-29T16:04:16.184520+00:00",
+      "path": "raw/articles/2020-09-23-the-old-datadog-and-the-sea.md",
+      "source": "Datadog Engineering",
+      "title": "The Old Datadog and the Sea",
+      "url": "https://www.datadoghq.com/blog/engineering/using-datadog-to-monitor-my-sailboat/"
+    },
+    "https://www.datadoghq.com/blog/engineering/what-product-designers-can-learn-from-explanatory-journalism/": {
+      "fetched_at": "2026-11-29T16:04:17.063792+00:00",
+      "path": "raw/articles/2018-03-23-what-product-designers-can-learn-from-explanatory-journalism.md",
+      "source": "Datadog Engineering",
+      "title": "What product designers can learn from explanatory journalism",
+      "url": "https://www.datadoghq.com/blog/engineering/what-product-designers-can-learn-from-explanatory-journalism/"
+    },
+    "https://www.datadoghq.com/blog/engineering/workload-protection-ebpf-fim/": {
+      "fetched_at": "2026-11-29T16:04:09.492063+00:00",
+      "path": "raw/articles/2025-11-18-scaling-real-time-file-monitoring-with-ebpf-how-we-filtered-billions-of-kernel-e.md",
+      "source": "Datadog Engineering",
+      "title": "Scaling real-time file monitoring with eBPF: How we filtered billions of kernel events per minute",
+      "url": "https://www.datadoghq.com/blog/engineering/workload-protection-ebpf-fim/"
+    },
+    "youtube:-NFMsM2y0Vk": {
+      "fetched_at": "2026-11-29T16:03:46.957217+00:00",
+      "path": "raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md",
+      "source": "AI Engineer",
+      "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
+      "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk"
+    },
+    "youtube:1S4hx3wgvBE": {
+      "fetched_at": "2026-11-29T16:03:27.769973+00:00",
+      "path": "raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md",
+      "source": "AI Engineer",
+      "title": "Stop Building Software Factories — Justin McCarthy, Diffusion",
+      "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE"
+    },
+    "youtube:438fSpJ-FjE": {
+      "fetched_at": "2026-11-29T16:02:56.773491+00:00",
+      "path": "raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md",
+      "source": "AI Engineer",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
+    },
+    "youtube:5hhlNHRVxB4": {
+      "fetched_at": "2026-11-29T16:03:01.460436+00:00",
+      "path": "raw/talks/2026-11-28-autocomplete-for-actions-system-one-from-the-ui-to-the-db-scott-roberts-workday.md",
+      "source": "AI Engineer",
+      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4"
+    },
+    "youtube:DQwcuXgAIA0": {
+      "fetched_at": "2026-11-29T16:03:04.271036+00:00",
+      "path": "raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md",
+      "source": "AI Engineer",
+      "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+      "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0"
+    },
+    "youtube:GKSQYbELDzw": {
+      "fetched_at": "2026-11-29T16:03:56.359885+00:00",
+      "path": "raw/talks/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic.md",
+      "source": "AI Engineer",
+      "title": "What Runs Where? Local AI in Production — Ahmad Osman, Osmantic",
+      "url": "https://www.youtube.com/watch?v=GKSQYbELDzw"
+    },
+    "youtube:JNexz3Tbiu8": {
+      "fetched_at": "2026-11-29T16:03:51.509662+00:00",
+      "path": "raw/talks/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronacher-earendil.md",
+      "source": "AI Engineer",
+      "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
+      "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8"
+    },
+    "youtube:K5_ST-kMrvY": {
+      "fetched_at": "2026-11-29T16:03:09.138292+00:00",
+      "path": "raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md",
+      "source": "AI Engineer",
+      "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+      "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY"
+    },
+    "youtube:MDI81OaZAD4": {
+      "fetched_at": "2026-11-29T16:03:59.754009+00:00",
+      "path": "raw/talks/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman-ramp.md",
+      "source": "AI Engineer",
+      "title": "How to build an agent that builds the culture — Zach Bruggeman, Ramp",
+      "url": "https://www.youtube.com/watch?v=MDI81OaZAD4"
+    },
+    "youtube:SRhXgeNluIk": {
+      "fetched_at": "2026-11-29T16:03:42.771005+00:00",
+      "path": "raw/talks/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-gas-town.md",
+      "source": "AI Engineer",
+      "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
+      "url": "https://www.youtube.com/watch?v=SRhXgeNluIk"
+    },
+    "youtube:TvsF67C2F54": {
+      "fetched_at": "2026-11-29T16:03:39.562477+00:00",
+      "path": "raw/talks/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-sumner-anthropic.md",
+      "source": "AI Engineer",
+      "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+      "url": "https://www.youtube.com/watch?v=TvsF67C2F54"
+    },
+    "youtube:Xyb1Bn_L2U4": {
+      "fetched_at": "2026-11-29T16:03:35.504786+00:00",
+      "path": "raw/talks/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp.md",
+      "source": "AI Engineer",
+      "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
+      "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4"
+    },
+    "youtube:bFcob2p6u3A": {
+      "fetched_at": "2026-11-29T16:03:23.918895+00:00",
+      "path": "raw/talks/2026-11-26-execution-is-free-how-ambitious-are-you-jason-liu-openai.md",
+      "source": "AI Engineer",
+      "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
+      "url": "https://www.youtube.com/watch?v=bFcob2p6u3A"
+    },
+    "youtube:cYcYfM9Mvwo": {
+      "fetched_at": "2026-11-29T16:03:19.529661+00:00",
+      "path": "raw/talks/2026-11-27-why-cloudflare-became-a-neolab-michelle-chen-cloudflare.md",
+      "source": "AI Engineer",
+      "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+      "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo"
+    },
+    "youtube:wrfbI5eyLAI": {
+      "fetched_at": "2026-11-29T16:03:31.058399+00:00",
+      "path": "raw/talks/2026-11-25-1-000-claude-agents-formalized-fermat-s-last-theorem-lance-martin-anthropic.md",
+      "source": "AI Engineer",
+      "title": "1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic",
+      "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI"
+    }
+  }
+}
