@@ -58,3 +58,9 @@ Signal rules:
 - Weave meaningful cross-links (`## Related Pages` using relative Markdown links `../guides/...`, `../concepts/...`, `../playbooks/...`) on any new or under-connected atomic pages so both human navigation and VitePress `Referenced By` backlinks stay dense and accurate.
 - Keep `wiki/index.md` in 1:1 parity, append a summary entry to `wiki/log.md`, and verify zero warnings or broken links across `uv run python scripts/lint_wiki.py`, `uv run ty check`, `uv run ruff check .`, `uv run pytest`, and `npm --prefix site run docs:build`.
 
+### 5. RESEARCH
+- Investigate a specific engineering topic or coverage gap from `wiki/pillars.md` (see `.agents/skills/research/SKILL.md` for the full procedure).
+- **Step 1 (Scout Primary Sources)**: Search for 5–10 high-signal primary engineering sources (engineering blog post-mortems, papers, conference talks, technical deep-dives). Explicitly reject SEO listicles, generic tutorials, and vendor fluff per the Signal Filter.
+- **Step 2 (Archive Verbatim via `fetch_url.py`)**: Run `uv run python scripts/fetch_url.py --tag <slug> <urls...>` so `raw/research/` always holds immutable, verbatim primary text—never LLM-written summaries.
+- **Step 3 (Compile & Connect)**: Run the standard `INGEST` workflow on the newly archived `raw/research/` files, update `wiki/pillars.md` coverage status, run `CONNECT` if new cross-domain links emerge, and validate with `uv run python scripts/lint_wiki.py` and `uv run pytest`.
+

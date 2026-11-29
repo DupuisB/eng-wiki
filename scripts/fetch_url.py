@@ -1,0 +1,334 @@
+"""Deterministic single-URL archiver into raw/research/."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import logging
+import re
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+import trafilatura
+import yaml
+import yt_dlp
+from youtube_transcript_api import YouTubeTranscriptApi
+
+from scripts.fetch_sources import (
+    DEFAULT_RSS_MIN_WORDS,
+    extract_youtube_video_id,
+    fetch_youtube_transcript,
+    is_processed,
+    load_state,
+    mark_filtered,
+    mark_processed,
+    parse_published_date,
+    save_state,
+    slugify,
+)
+
+logger = logging.getLogger(__name__)
+
+
+def _normalize_date(raw_date: str | None) -> str:
+    """Normalize a metadata date string to YYYY-MM-DD, defaulting to today's UTC date."""
+    if isinstance(raw_date, str):
+        match = re.search(r"\d{4}-\d{2}-\d{2}", raw_date.strip())
+        if match:
+            return match.group(0)
+    return datetime.now(UTC).strftime("%Y-%m-%d")
+
+
+def _fallback_title_from_url(url: str) -> str:
+    """Derive a readable fallback title from a URL when metadata has no title."""
+    parsed = urlparse(url)
+    tail = parsed.path.rstrip("/").split("/")[-1]
+    if tail:
+        return tail.replace("-", " ").replace("_", " ").strip() or parsed.netloc or "Untitled"
+    return parsed.netloc or "Untitled"
+
+
+def format_research_frontmatter(
+    title: str,
+    url: str,
+    published_at: str,
+    fetched_at: str,
+    tier: int,
+    research_tag: str | None,
+) -> str:
+    """Render YAML frontmatter block for a raw/research/ Markdown document."""
+    metadata: dict[str, Any] = {
+        "title": title,
+        "url": url,
+        "published_at": published_at,
+        "fetched_at": fetched_at,
+        "tier": tier,
+        "research_tag": research_tag,
+    }
+    dumped = yaml.safe_dump(metadata, sort_keys=False, allow_unicode=True, default_flow_style=False)
+    return f"---\n{dumped.strip()}\n---\n\n"
+
+
+def fetch_article_with_metadata(url: str) -> tuple[str, str, str] | None:
+    """Download an article/paper URL and return (title, published_at, markdown_body)."""
+    downloaded = trafilatura.fetch_url(url)
+    if not downloaded:
+        logger.warning("Failed to download URL: %s", url)
+        return None
+
+    extracted = trafilatura.extract(
+        downloaded,
+        output_format="markdown",
+        include_links=True,
+    )
+    if not extracted or not extracted.strip():
+        logger.warning("Failed to extract Markdown from URL: %s", url)
+        return None
+
+    meta = trafilatura.extract_metadata(downloaded, default_url=url)
+    raw_title = getattr(meta, "title", None) if meta is not None else None
+    raw_date = getattr(meta, "date", None) if meta is not None else None
+
+    title = (
+        str(raw_title).strip()
+        if raw_title and str(raw_title).strip()
+        else _fallback_title_from_url(url)
+    )
+    published_at = _normalize_date(str(raw_date) if raw_date else None)
+    return title, published_at, extracted.strip()
+
+
+def fetch_youtube_with_metadata(
+    url: str,
+    video_id: str,
+    yt_api: YouTubeTranscriptApi | None = None,
+) -> tuple[str, str, str] | None:
+    """Fetch YouTube metadata via yt-dlp and transcript via YouTubeTranscriptApi."""
+    ydl_opts = {
+        "skip_download": True,
+        "ignoreerrors": True,
+        "quiet": True,
+    }
+    info: dict[str, Any] = {}
+    with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+        extracted_info = ydl.extract_info(url, download=False)
+        if isinstance(extracted_info, dict):
+            info = extracted_info
+
+    body = fetch_youtube_transcript(video_id, api=yt_api)
+    if body is None:
+        return None
+
+    raw_title = info.get("title")
+    title = (
+        str(raw_title).strip()
+        if raw_title and str(raw_title).strip()
+        else f"YouTube Talk {video_id}"
+    )
+    published_at = parse_published_date(info)
+    return title, published_at, body
+
+
+def write_research_document(
+    output_dir: Path,
+    published_at: str,
+    fetched_at: str,
+    title: str,
+    url: str,
+    tier: int,
+    research_tag: str | None,
+    body: str,
+    item_id: str,
+) -> Path:
+    """Write a raw/research/<YYYY-MM-DD>-<slug>.md file without overwriting existing files."""
+    target_dir = output_dir / "research"
+    target_dir.mkdir(parents=True, exist_ok=True)
+
+    slug = slugify(title)
+    target_path = target_dir / f"{published_at}-{slug}.md"
+    if target_path.exists():
+        short_hash = hashlib.sha256(item_id.encode("utf-8")).hexdigest()[:6]
+        target_path = target_dir / f"{published_at}-{slug}-{short_hash}.md"
+
+    frontmatter = format_research_frontmatter(
+        title=title,
+        url=url,
+        published_at=published_at,
+        fetched_at=fetched_at,
+        tier=tier,
+        research_tag=research_tag,
+    )
+    target_path.write_text(f"{frontmatter}{body.rstrip()}\n", encoding="utf-8")
+    return target_path
+
+
+def fetch_urls(
+    urls: list[str],
+    state_path: Path,
+    output_dir: Path,
+    tag: str | None = None,
+    tier: int = 1,
+    min_words: int = DEFAULT_RSS_MIN_WORDS,
+) -> dict[str, int]:
+    """Fetch one or more URLs into raw/research/ and record them in state.json."""
+    state = load_state(state_path)
+    counts = {
+        "written": 0,
+        "skipped_existing": 0,
+        "skipped_filter": 0,
+        "skipped_unavailable": 0,
+        "errors": 0,
+    }
+    yt_api = YouTubeTranscriptApi()
+    source_label = f"research:{tag}" if tag else "research"
+
+    for raw_url in urls:
+        url = raw_url.strip()
+        if not url:
+            continue
+
+        video_id = extract_youtube_video_id({"link": url})
+        item_id = f"youtube:{video_id}" if video_id else url
+
+        if is_processed(state, item_id, url):
+            logger.info("Skipping already recorded URL: %s", url)
+            counts["skipped_existing"] += 1
+            continue
+
+        try:
+            if video_id:
+                result = fetch_youtube_with_metadata(url, video_id, yt_api=yt_api)
+            else:
+                result = fetch_article_with_metadata(url)
+        except Exception as exc:  # noqa: BLE001
+            logger.error("Error fetching %s: %s", url, exc)
+            counts["errors"] += 1
+            continue
+
+        if result is None:
+            counts["skipped_unavailable"] += 1
+            continue
+
+        title, published_at, body = result
+        word_count = len(body.split())
+        if min_words > 0 and word_count < min_words:
+            logger.info(
+                "Filtered (min_words=%d < %d): %s (%s)",
+                word_count,
+                min_words,
+                title,
+                url,
+            )
+            mark_filtered(
+                state=state,
+                item_id=item_id,
+                url=url,
+                title=title,
+                source=source_label,
+                reason=f"min_words:{word_count}<{min_words}",
+            )
+            save_state(state_path, state)
+            counts["skipped_filter"] += 1
+            continue
+
+        fetched_at = datetime.now(UTC).isoformat()
+        written_path = write_research_document(
+            output_dir=output_dir,
+            published_at=published_at,
+            fetched_at=fetched_at,
+            title=title,
+            url=url,
+            tier=tier,
+            research_tag=tag,
+            body=body,
+            item_id=item_id,
+        )
+        mark_processed(
+            state=state,
+            item_id=item_id,
+            url=url,
+            title=title,
+            source=source_label,
+            path=written_path,
+        )
+        save_state(state_path, state)
+        logger.info("Archived %s -> %s", url, written_path)
+        counts["written"] += 1
+
+    return counts
+
+
+def build_parser() -> argparse.ArgumentParser:
+    """Create CLI argument parser."""
+    parser = argparse.ArgumentParser(
+        description="Archive one or more primary source URLs into raw/research/."
+    )
+    parser.add_argument(
+        "urls",
+        nargs="+",
+        help="One or more article, paper, or YouTube URLs to archive.",
+    )
+    parser.add_argument(
+        "--tag",
+        type=str,
+        default=None,
+        help="Optional research topic tag recorded in frontmatter (research_tag).",
+    )
+    parser.add_argument(
+        "--tier",
+        type=int,
+        choices=(1, 2),
+        default=1,
+        help="Source tier recorded in frontmatter (default: 1).",
+    )
+    parser.add_argument(
+        "--min-words",
+        type=int,
+        default=DEFAULT_RSS_MIN_WORDS,
+        help=f"Minimum word count threshold (default: {DEFAULT_RSS_MIN_WORDS}).",
+    )
+    parser.add_argument(
+        "--state",
+        type=Path,
+        default=Path("state.json"),
+        help="Path to state.json (default: state.json).",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path("raw"),
+        help="Root output directory (default: raw).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI entrypoint."""
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(levelname)s %(message)s",
+    )
+    args = build_parser().parse_args(argv)
+    counts = fetch_urls(
+        urls=args.urls,
+        state_path=args.state,
+        output_dir=args.output_dir,
+        tag=args.tag,
+        tier=args.tier,
+        min_words=args.min_words,
+    )
+    logger.info(
+        "Done: written=%d skipped_existing=%d skipped_filter=%d skipped_unavailable=%d errors=%d",
+        counts["written"],
+        counts["skipped_existing"],
+        counts["skipped_filter"],
+        counts["skipped_unavailable"],
+        counts["errors"],
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
