@@ -5679,6 +5679,22 @@
     "https://developers.openai.com/codex/guides/agents-md": {
       "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md",
       "compilation_status": "ingested"
+    },
+    "https://aclanthology.org/2026.realm-1.5/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-29T22:11:55.606111+00:00",
+      "path": "raw/research/2026-10-29-do-context-files-help-coding-agents-a-two-agent-ablation-study-on-real-repositor.md",
+      "source": "research:agents-md-design",
+      "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "url": "https://aclanthology.org/2026.realm-1.5/"
+    },
+    "https://arxiv.org/html/2611.02383": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-29T22:11:56.411143+00:00",
+      "path": "raw/research/2026-01-31-toward-an-evidence-based-template-for-agent-instruction-files-an-empirical-study.md",
+      "source": "research:agents-md-design",
+      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
+      "url": "https://arxiv.org/html/2611.02383"
     }
   }
 }

@@ -49,3 +49,8 @@
 ## 2026-11-29 â€” RESEARCH Pass: Repository Context Files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`)
 - Scouted and archived 8 first-tier primary sources into `raw/research/` via `scripts/fetch_url.py --tag agents-md-design` (ETH Zurich `arXiv:2602.11988`, ICSE JAWs `arXiv:2601.20404`, HumanLayer, Vercel, Anthropic, Google Gemini CLI, `agents.md`, and OpenAI Codex).
 - Compiled `wiki/playbooks/repository-context-files-agents-md.md`, wove it into `wiki/guides/agentic-systems-and-ai-engineering.md`, and updated `state.json`, `wiki/index.md`, and `wiki/pillars.md` (Pillars 6 and 9).
+
+## 2026-11-29 — RESEARCH Update: Repository Context File Evidence
+- Added two primary studies: an ACL Anthology REALM 2026 controlled ablation across Claude Code and Codex, and an arXiv corpus study of instruction-file consistency and maintenance.
+- Updated `wiki/playbooks/repository-context-files-agents-md.md` with the newer mixed evidence, cross-format drift rates, and a recommendation to treat templates as audit aids and evaluate instructions on representative tasks.
+- Marked both newly archived sources ingested in `state.json`.
