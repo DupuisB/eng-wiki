@@ -14,7 +14,7 @@ from collections.abc import Iterable
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import feedparser
 import trafilatura
@@ -123,6 +123,7 @@ def mark_processed(
         "source": source,
         "path": str(path).replace("\\", "/"),
         "fetched_at": datetime.now(UTC).isoformat(),
+        "compilation_status": "pending",
     }
 
 
@@ -199,6 +200,10 @@ def parse_published_date(entry: Any) -> str:
     return datetime.now(UTC).strftime("%Y-%m-%d")
 
 
+YOUTUBE_HOSTS = frozenset({"youtube.com", "www.youtube.com", "m.youtube.com"})
+YOUTU_BE_HOSTS = frozenset({"youtu.be", "www.youtu.be"})
+
+
 def extract_youtube_video_id(entry: Any) -> str | None:
     """Extract a YouTube video ID from a feedparser or yt-dlp entry."""
     if isinstance(entry, dict):
@@ -218,9 +223,13 @@ def extract_youtube_video_id(entry: Any) -> str | None:
         return None
 
     parsed = urlparse(link)
-    if parsed.netloc in ("youtu.be", "www.youtu.be"):
+    host = parsed.netloc.lower().split(":")[0]
+    if host in YOUTU_BE_HOSTS:
         candidate = parsed.path.lstrip("/").split("/")[0]
         return candidate or None
+
+    if host not in YOUTUBE_HOSTS:
+        return None
 
     query_v = parse_qs(parsed.query).get("v")
     if query_v:
@@ -362,12 +371,36 @@ def fetch_rss_entries(source: dict[str, Any]) -> list[dict[str, Any]]:
     return [dict(entry) for entry in parsed.entries]
 
 
+def _resolve_jepsen_analysis_url(url: str, html: str) -> str | None:
+    """Extract the linked /analyses/... report URL from a Jepsen blog stub."""
+    parsed = urlparse(url)
+    host = parsed.netloc.lower().split(":")[0]
+    if host not in ("jepsen.io", "www.jepsen.io") or not parsed.path.startswith("/blog/"):
+        return None
+    match = re.search(
+        r'href=["\']((?:https?://(?:www\.)?jepsen\.io)?/analyses/[^"\'#\s>]+)',
+        html,
+    )
+    if not match:
+        return None
+    return urljoin("https://jepsen.io", match.group(1))
+
+
 def fetch_article_markdown(url: str) -> str | None:
     """Download an article URL and extract clean Markdown body text via trafilatura."""
     downloaded = trafilatura.fetch_url(url)
     if not downloaded:
         logger.warning("Failed to download article URL: %s", url)
         return None
+
+    analysis_url = _resolve_jepsen_analysis_url(url, downloaded)
+    if analysis_url:
+        logger.info("Following Jepsen analysis link %s -> %s", url, analysis_url)
+        analysis_html = trafilatura.fetch_url(analysis_url)
+        if analysis_html:
+            downloaded = analysis_html
+        else:
+            logger.warning("Failed to download Jepsen analysis URL: %s", analysis_url)
 
     extracted = trafilatura.extract(
         downloaded,
@@ -378,6 +411,41 @@ def fetch_article_markdown(url: str) -> str | None:
         logger.warning("Failed to extract Markdown from URL: %s", url)
         return None
     return extracted.strip()
+
+
+def write_exclusive_markdown(
+    target_dir: Path,
+    date_prefix: str,
+    title: str,
+    item_id: str,
+    content: str,
+) -> Path:
+    """Create a new Markdown file exclusively without ever overwriting an existing file."""
+    target_dir.mkdir(parents=True, exist_ok=True)
+    slug = slugify(title)
+    short_hash = hashlib.sha256(item_id.encode("utf-8")).hexdigest()[:6]
+
+    candidates: list[Path] = [
+        target_dir / f"{date_prefix}-{slug}.md",
+        target_dir / f"{date_prefix}-{slug}-{short_hash}.md",
+    ]
+    for candidate in candidates:
+        try:
+            with candidate.open("x", encoding="utf-8") as handle:
+                handle.write(content)
+            return candidate
+        except FileExistsError:
+            continue
+
+    counter = 2
+    while True:
+        candidate = target_dir / f"{date_prefix}-{slug}-{short_hash}-{counter}.md"
+        try:
+            with candidate.open("x", encoding="utf-8") as handle:
+                handle.write(content)
+            return candidate
+        except FileExistsError:
+            counter += 1
 
 
 def write_raw_document(
@@ -392,17 +460,6 @@ def write_raw_document(
     item_id: str,
 ) -> Path:
     """Write a raw Markdown document with YAML frontmatter without overwriting existing files."""
-    target_dir = output_dir / subdir
-    target_dir.mkdir(parents=True, exist_ok=True)
-
-    slug = slugify(title)
-    filename = f"{published}-{slug}.md"
-    target_path = target_dir / filename
-
-    if target_path.exists():
-        short_hash = hashlib.sha256(item_id.encode("utf-8")).hexdigest()[:6]
-        target_path = target_dir / f"{published}-{slug}-{short_hash}.md"
-
     frontmatter = format_frontmatter(
         title=title,
         url=url,
@@ -410,8 +467,13 @@ def write_raw_document(
         source=source_name,
         tier=tier,
     )
-    target_path.write_text(f"{frontmatter}{body.rstrip()}\n", encoding="utf-8")
-    return target_path
+    return write_exclusive_markdown(
+        target_dir=output_dir / subdir,
+        date_prefix=published,
+        title=title,
+        item_id=item_id,
+        content=f"{frontmatter}{body.rstrip()}\n",
+    )
 
 
 def run_ingest(

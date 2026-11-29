@@ -197,3 +197,43 @@ def test_fetch_url_archives_youtube_talk(tmp_path: Path, monkeypatch) -> None:
     assert meta["published_at"] == "2026-11-10"
     assert meta["research_tag"] == "sandboxing"
     assert body.strip() == long_transcript
+
+
+def test_fetch_url_rewrites_arxiv_pdf_to_html_and_falls_back_to_abs(
+    tmp_path: Path, monkeypatch
+) -> None:
+    state_path = tmp_path / "state.json"
+    output_dir = tmp_path / "raw"
+    pdf_url = "https://arxiv.org/pdf/2401.12345.pdf"
+    requested_urls: list[str] = []
+    long_body = " ".join(["verification"] * 420)
+
+    def fake_fetch(target: str) -> str | None:
+        requested_urls.append(target)
+        if target == "https://arxiv.org/html/2401.12345":
+            return None
+        if target == "https://arxiv.org/abs/2401.12345":
+            return "<html><body>abstract</body></html>"
+        return None
+
+    monkeypatch.setattr(fetch_url.trafilatura, "fetch_url", fake_fetch)
+    monkeypatch.setattr(fetch_url.trafilatura, "extract", lambda html, **kw: long_body)
+    monkeypatch.setattr(
+        fetch_url.trafilatura,
+        "extract_metadata",
+        lambda html, **kw: SimpleNamespace(title="Paper Title", date="2024-01-22"),
+    )
+
+    counts = fetch_url.fetch_urls(
+        urls=[pdf_url],
+        state_path=state_path,
+        output_dir=output_dir,
+        tag="formal",
+    )
+
+    assert counts["written"] == 1
+    assert requested_urls == [
+        "https://arxiv.org/html/2401.12345",
+        "https://arxiv.org/abs/2401.12345",
+    ]
+    assert (output_dir / "research" / "2024-01-22-paper-title.md").is_file()

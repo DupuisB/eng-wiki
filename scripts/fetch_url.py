@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import logging
 import re
 from datetime import UTC, datetime
@@ -26,7 +25,7 @@ from scripts.fetch_sources import (
     mark_processed,
     parse_published_date,
     save_state,
-    slugify,
+    write_exclusive_markdown,
 )
 
 logger = logging.getLogger(__name__)
@@ -71,33 +70,52 @@ def format_research_frontmatter(
     return f"---\n{dumped.strip()}\n---\n\n"
 
 
+def _rewrite_arxiv_candidates(url: str) -> list[str]:
+    """Return ordered candidate URLs for arXiv PDF links (html first, then abs)."""
+    parsed = urlparse(url)
+    host = parsed.netloc.lower().split(":")[0]
+    if host in ("arxiv.org", "www.arxiv.org") and parsed.path.startswith("/pdf/"):
+        paper_id = parsed.path.removeprefix("/pdf/").strip("/")
+        if paper_id.endswith(".pdf"):
+            paper_id = paper_id[:-4]
+        if paper_id:
+            return [
+                f"https://arxiv.org/html/{paper_id}",
+                f"https://arxiv.org/abs/{paper_id}",
+            ]
+    return [url]
+
+
 def fetch_article_with_metadata(url: str) -> tuple[str, str, str] | None:
     """Download an article/paper URL and return (title, published_at, markdown_body)."""
-    downloaded = trafilatura.fetch_url(url)
-    if not downloaded:
-        logger.warning("Failed to download URL: %s", url)
-        return None
+    for candidate_url in _rewrite_arxiv_candidates(url):
+        downloaded = trafilatura.fetch_url(candidate_url)
+        if not downloaded:
+            logger.warning("Failed to download URL: %s", candidate_url)
+            continue
 
-    extracted = trafilatura.extract(
-        downloaded,
-        output_format="markdown",
-        include_links=True,
-    )
-    if not extracted or not extracted.strip():
-        logger.warning("Failed to extract Markdown from URL: %s", url)
-        return None
+        extracted = trafilatura.extract(
+            downloaded,
+            output_format="markdown",
+            include_links=True,
+        )
+        if not extracted or not extracted.strip():
+            logger.warning("Failed to extract Markdown from URL: %s", candidate_url)
+            continue
 
-    meta = trafilatura.extract_metadata(downloaded, default_url=url)
-    raw_title = getattr(meta, "title", None) if meta is not None else None
-    raw_date = getattr(meta, "date", None) if meta is not None else None
+        meta = trafilatura.extract_metadata(downloaded, default_url=candidate_url)
+        raw_title = getattr(meta, "title", None) if meta is not None else None
+        raw_date = getattr(meta, "date", None) if meta is not None else None
 
-    title = (
-        str(raw_title).strip()
-        if raw_title and str(raw_title).strip()
-        else _fallback_title_from_url(url)
-    )
-    published_at = _normalize_date(str(raw_date) if raw_date else None)
-    return title, published_at, extracted.strip()
+        title = (
+            str(raw_title).strip()
+            if raw_title and str(raw_title).strip()
+            else _fallback_title_from_url(url)
+        )
+        published_at = _normalize_date(str(raw_date) if raw_date else None)
+        return title, published_at, extracted.strip()
+
+    return None
 
 
 def fetch_youtube_with_metadata(
@@ -143,15 +161,6 @@ def write_research_document(
     item_id: str,
 ) -> Path:
     """Write a raw/research/<YYYY-MM-DD>-<slug>.md file without overwriting existing files."""
-    target_dir = output_dir / "research"
-    target_dir.mkdir(parents=True, exist_ok=True)
-
-    slug = slugify(title)
-    target_path = target_dir / f"{published_at}-{slug}.md"
-    if target_path.exists():
-        short_hash = hashlib.sha256(item_id.encode("utf-8")).hexdigest()[:6]
-        target_path = target_dir / f"{published_at}-{slug}-{short_hash}.md"
-
     frontmatter = format_research_frontmatter(
         title=title,
         url=url,
@@ -160,8 +169,13 @@ def write_research_document(
         tier=tier,
         research_tag=research_tag,
     )
-    target_path.write_text(f"{frontmatter}{body.rstrip()}\n", encoding="utf-8")
-    return target_path
+    return write_exclusive_markdown(
+        target_dir=output_dir / "research",
+        date_prefix=published_at,
+        title=title,
+        item_id=item_id,
+        content=f"{frontmatter}{body.rstrip()}\n",
+    )
 
 
 def fetch_urls(

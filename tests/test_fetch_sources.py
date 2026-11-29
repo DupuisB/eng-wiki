@@ -467,3 +467,67 @@ def test_run_ingest_filters_by_include_and_exclude_patterns(tmp_path: Path, monk
         "errors": 0,
     }
     assert fetch_url_mock.call_count == 2
+
+
+def test_write_raw_document_never_overwrites_existing_files(tmp_path: Path) -> None:
+    first = fetch_sources.write_raw_document(
+        output_dir=tmp_path,
+        subdir="articles",
+        published="2026-11-29",
+        title="Same Title",
+        url="https://example.com/1",
+        source_name="Test",
+        tier=1,
+        body="First body",
+        item_id="same-id",
+    )
+    second = fetch_sources.write_raw_document(
+        output_dir=tmp_path,
+        subdir="articles",
+        published="2026-11-29",
+        title="Same Title",
+        url="https://example.com/2",
+        source_name="Test",
+        tier=1,
+        body="Second body",
+        item_id="same-id",
+    )
+    third = fetch_sources.write_raw_document(
+        output_dir=tmp_path,
+        subdir="articles",
+        published="2026-11-29",
+        title="Same Title",
+        url="https://example.com/3",
+        source_name="Test",
+        tier=1,
+        body="Third body",
+        item_id="same-id",
+    )
+
+    assert len({first, second, third}) == 3
+    assert "First body" in first.read_text(encoding="utf-8")
+    assert "Second body" in second.read_text(encoding="utf-8")
+    assert "Third body" in third.read_text(encoding="utf-8")
+
+
+def test_extract_youtube_video_id_rejects_non_youtube_hosts() -> None:
+    assert (
+        fetch_sources.extract_youtube_video_id({"link": "https://example.com/live/stream"})
+        is None
+    )
+    assert (
+        fetch_sources.extract_youtube_video_id({"link": "https://example.com/watch?v=abc123def45"})
+        is None
+    )
+    assert (
+        fetch_sources.extract_youtube_video_id({"link": "https://m.youtube.com/watch?v=abc123def45"})
+        == "abc123def45"
+    )
+    assert (
+        fetch_sources.extract_youtube_video_id({"link": "https://youtu.be/abc123def45"})
+        == "abc123def45"
+    )
+    assert (
+        fetch_sources.extract_youtube_video_id({"link": "https://www.youtube.com/live/xyz987"})
+        == "xyz987"
+    )
