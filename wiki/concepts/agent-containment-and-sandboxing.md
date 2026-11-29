@@ -43,3 +43,10 @@ Users approve **~93%** of interactive permission prompts due to approval fatigue
 - **Provenance vs. injection immunity (2026-03-25)**: Stripping tool outputs from the classifier prevents prompt injection, but leaves the classifier unable to tell if an ID was observed or hallucinated (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
 - **Hypervisor isolation vs. EDR visibility (2026-05-25)**: Full VMs blind host EDR tools (requiring OTLP pull telemetry) and complicate local MCPs (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
 - **Allowlist-as-capability (2026-05-25)**: Even allowlisting `api.anthropic.com` permitted file exfiltration via an attacker's API key until the MitM proxy enforced session-token pinning (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)
+- [Firecracker MicroVM Isolation and Snapshot Cloning](../concepts/firecracker-microvm-isolation-and-cloning.md)
+- [eBPF Runtime Security Monitoring and Kernel Hardening](../concepts/ebpf-runtime-security-monitoring.md)
+- [Agent Intermediation, Identity, Token Fraud, and Spend Caps](../concepts/agent-intermediation-and-identity.md)

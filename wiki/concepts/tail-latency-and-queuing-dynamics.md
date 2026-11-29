@@ -28,3 +28,10 @@ Tail latency dominates user experience in fan-out/chained architectures and cons
 ## Queue Scheduling Trade-offs
 - **Nudge Scheduling**: Swaps a small job ahead of a large job once (preventing starvation), beating FCFS across the entire tail in $M/G/1$ simulations under light-tailed/timeout-truncated workloads (`raw/articles/2022-10-21-give-your-tail-a-nudge.md`).
 - **Precommitment Breaks Single-Queue**: When jobs require specific worker types (non-fungible servers), a single shared queue suffers head-of-line blocking as $\rho \to 1$; dedicated per-type queues outperform (`raw/articles/2025-03-25-one-or-two-how-many-queues.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Metastable Failures in Distributed Systems](../concepts/metastable-failures-in-distributed-systems.md)
+- [Power-of-Two Random Choices & Stateless Load Balancing](../concepts/power-of-two-random-choices-load-balancing.md)
+- [Erasure Coding for Tail Latency](../concepts/erasure-coding-for-tail-latency.md)
+- [Quantile Sketches and Relative-Error Percentiles](../concepts/quantile-sketches.md)

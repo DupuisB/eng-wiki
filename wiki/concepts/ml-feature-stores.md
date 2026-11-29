@@ -19,3 +19,9 @@ Feature stores eliminate duplicate feature engineering (historically ~60% of pra
    - *Netflix Distributed Time-Travel*: Stratified Spark sampling + `Prana` sidecar snapshots into S3 Parquet, sharing identical feature-encoder classes across offline Spark and online serving (`raw/articles/2021-02-21-feature-stores-a-hierarchy-of-needs.md`).
    - *GoJek `Feast`*: Unified Apache Beam pipelines + symmetric `get_historical_features()` / `get_online_features()` SDKs (`raw/articles/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.md`, `raw/articles/2021-02-21-feature-stores-a-hierarchy-of-needs.md`).
 4. **Convenience & Autopilot**: Spark DSLs (`PaletteTransformer`), PCA-forecast anomaly alerts (Uber), and unused-table storage pruning (Netflix `Metacat`) (`raw/articles/2021-02-21-feature-stores-a-hierarchy-of-needs.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Production ML Maintenance, Drift, and Rollback](../playbooks/ml-production-maintenance.md)
+- [ML System Testing and Pipeline Verification](../playbooks/ml-system-testing.md)
+- [Two-Stage Recommendation, Sequential Ranking, and Push Volume Control](../concepts/recommendation-and-personalization-architectures.md)

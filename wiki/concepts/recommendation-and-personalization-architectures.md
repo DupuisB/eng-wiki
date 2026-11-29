@@ -28,3 +28,10 @@ Production discovery systems decouple **Retrieval** (narrowing millions $\to$ hu
 Push notifications have no query context, strict daily caps, and permanent channel loss (uninstalls/OS mute) (`raw/articles/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.md`):
 - **Survivorship Bias Fix**: Pinterest assigned randomized weekly caps $k_u$ (naive sent-count models falsely link fewer pushes to higher unsubscribes) + 4-week delayed XGBoost marginal-value allocation (**-6–24% volume, +11–31% CTR, +1–3% engagement**) (`raw/articles/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.md`).
 - **Delayed Utility**: Twitter 6-state HMM + 2-month delayed-label NN lifted DAU **+0.62% iOS / +0.39% Android** (`raw/articles/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Item-to-Item Recommender Embeddings and Beyond-Accuracy Evaluation](../concepts/item-to-item-recommender-embeddings.md)
+- [Search Query Matching, Semantic IDs, and LLM-Augmented Retrieval](../concepts/search-query-matching-and-retrieval.md)
+- [Contextual Bandits in Production Recommender Systems](../concepts/contextual-bandits-in-recsys.md)
+- [Counterfactual Evaluation (IPS/SNIPS) and Position-Bias Debiasing](../concepts/counterfactual-evaluation-ips.md)

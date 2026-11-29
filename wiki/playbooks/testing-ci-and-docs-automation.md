@@ -40,3 +40,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Big-bang vs. progressive CI migration (2023-06-30)**: Non-blocking PR comments took ~1 year but prevented developer revolt (`raw/articles/2023-06-30-how-we-migrated-our-acceptance-tests-to-use-synthetic-monitoring.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)
+- [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)
+- [DNS Control Planes, Synthetic Probing, and Git Serving at Scale](../concepts/dns-and-edge-control-planes.md)

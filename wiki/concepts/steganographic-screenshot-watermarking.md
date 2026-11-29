@@ -13,3 +13,8 @@ sources:
 
 ## Tensions & Trade-offs
 - **Watermark gamut resilience vs. width (2026-04-21)**: 2 bits/pixel (34 px) replaced brittle, visible 9 bits/pixel (10 px) encoding (`raw/articles/2026-04-21-steganography-at-scale-embedding-share-urls-in-datadog-widget-screenshots.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Browser UI Rendering and Task Scheduling](../concepts/browser-ui-rendering-and-scheduling.md)
+- [High-Scale Data Visualization (DDSketch Heatmaps and SwiftUI DogGraphs)](../concepts/high-scale-data-visualization.md)

@@ -28,3 +28,10 @@ Never assume $\epsilon = 0$; treat timestamps as intervals $[T_{\text{low}}, T_{
 - **Level 1–2 (TTLs & Leases)**: Absolute TTLs eliminate hop-by-hop decrement bugs.
 - **Level 3–4 (Consistent Reads & Snapshots)**: Clients pass $T\langle\text{start}\rangle$ to any replica ("wait until writes $\le T$ apply"), scaling reads horizontally without read-time coordination.
 - **Level 5 (LWW)**: $\epsilon < \text{client RTT}$ prevents client-visible LWW causality anomalies, though it cannot prevent split-brain invariant loss (`raw/articles/2023-11-27-it-s-about-time.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Distributed Consistency and Tradeoff Models](../concepts/distributed-consistency-and-tradeoff-models.md)
+- [Journal Composition and Leader Fencing](../concepts/journal-composition-and-fencing.md)
+- [Aurora DSQL Architecture](../concepts/aurora-dsql-architecture.md)
+- [Database Scalability, Coordination Avoidance, and Sharding](../concepts/database-scalability-and-sharding.md)

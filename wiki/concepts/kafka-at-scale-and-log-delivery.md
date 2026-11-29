@@ -30,3 +30,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Strict FIFO ordering vs. isolation/availability (2025-02-19, 2025-06-23)**: Dropping strict per-partition ordering in Kafka eliminates head-of-line blocking and enables multi-cluster failover + live-first log recovery, pushing ordering responsibility downstream (`raw/articles/2025-02-19-achieving-relentless-kafka-reliability-at-scale-with-the-streaming-platform.md`, `raw/articles/2025-06-23-how-we-built-reliable-log-delivery-to-thousands-of-unpredictable-endpoints.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Fault-Tolerant Batch Data Pipelines](../playbooks/fault-tolerant-batch-pipelines.md)
+- [Husky Columnar Event Store Architecture](../concepts/husky-columnar-event-store.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)

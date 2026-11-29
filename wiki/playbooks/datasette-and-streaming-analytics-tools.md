@@ -23,3 +23,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Agent-driven API ergonomics testing (2026-11-27)**: Having Claude Opus 5.5 build experimental plugins (`datasette-charts-pie`) against a new plugin hook before publishing docs surfaced API friction early (`raw/articles/2026-11-27-datasette-charts-0-4a0.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [SQLite LTX Replication and Object-Storage VFS](../concepts/sqlite-ltx-replication-and-pitr.md)
+- [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
+- [High-Scale Data Visualization (DDSketch Heatmaps and SwiftUI DogGraphs)](../concepts/high-scale-data-visualization.md)

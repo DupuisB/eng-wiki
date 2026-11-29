@@ -20,3 +20,8 @@ Modern web/KV cache eviction prioritizes low read-time synchronization overhead 
 ## Bélády's Anomaly in Practice
 - Non-stack policies (FIFO, LFU, ARC) can suffer worse hit rates when capacity grows from $N$ to $N+1$, unlike LRU (`raw/articles/2023-06-23-belady-s-anomaly-doesn-t-happen-often.md`).
 - Simulations at worst-case cardinality ($N+2$ unique pages) show Bélády's anomaly in **<0.175%** of uniform random sequences (and rarer under Zipf). LFU *does* exhibit it, and **ARC** exhibits a higher anomaly rate than FIFO (`raw/articles/2023-06-23-belady-s-anomaly-doesn-t-happen-often.md`). FIFO's low synchronization cost generally outweighs this rare anomaly in multi-tenant caches.
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Database Locality and Key Design](../concepts/database-locality-and-key-design.md)
+- [Metastable Failures in Distributed Systems](../concepts/metastable-failures-in-distributed-systems.md)

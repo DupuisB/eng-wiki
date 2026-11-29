@@ -34,3 +34,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Signal safety vs. syscall cost (2026-09-30)**: `try_memcpy` halves overhead vs. `process_vm_readv` but risks `SIGSEGV` handler collisions with extensions like `faulthandler` (`raw/articles/2026-09-30-how-we-built-an-async-aware-python-profiler.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [.NET Continuous Profiler Architecture and CLR Pitfalls](../concepts/dotnet-continuous-profiler.md)
+- [Go Runtime Memory, Hashing, CGO, and Binary Size Optimization](../concepts/go-runtime-and-binary-optimization.md)
+- [x86 Memory Barriers, Atomics, and Lock Contention](../concepts/x86-memory-barriers-and-cache-coherency.md)

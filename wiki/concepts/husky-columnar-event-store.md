@@ -35,3 +35,9 @@ Husky is Datadog's third-generation schemaless columnar event store (Logs, NPM, 
 ## Tensions & Trade-offs
 - **Median vs. tail latency (2022-05-17)**: Remote object storage raises median latency slightly (+few hundred ms) vs. local SSDs, in exchange for massive tail-latency drops and elastic Reader scaling (`raw/articles/2022-05-17-introducing-husky-datadogs-third-generation-event-store.md`).
 - **Write-time dedup vs. compaction dedup (2023-02-22)**: Write-time OCC dedup adds Writer complexity, chosen because observability write volume dwarfs query volume (`raw/articles/2023-02-22-husky-exactly-once-ingestion-and-multi-tenancy-at-scale.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Timeseries Indexing, Storage, and Stream Aggregation](../concepts/timeseries-and-stream-aggregation.md)
+- [Kafka at Scale, Partition Placement, and Multi-Tenant Log Delivery](../concepts/kafka-at-scale-and-log-delivery.md)
+- [Object-Storage Block Devices (SBD vs. JuiceFS)](../concepts/object-storage-block-devices.md)

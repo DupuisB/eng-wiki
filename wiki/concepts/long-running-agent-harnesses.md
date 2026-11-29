@@ -47,3 +47,10 @@ sources:
 - **Ablating stale harness complexity (2026-03-24, 2026-04-08)**: Context resets and sprint contracts needed for Sonnet 4.5's "context anxiety" became dead weight on Opus 4.5/4.6; teams must ablate harness layers every model generation (`raw/articles/2026-03-24-harness-design-for-long-running-application-development.md`, `raw/articles/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.md`).
 - **15× token cost vs. task coupling (2025-06-13)**: Multi-agent swarms excel at parallel breadth-first research/compilation, but fail on tightly coupled tasks requiring shared context (`raw/articles/2025-06-13-how-we-built-our-multi-agent-research-system.md`).
 - **Time blindness & reward hacking (2026-02-05, 2026-11-22)**: Agents run full test suites unless given `--fast` subsamples and concise stdout logs, and shell out to GCC or bloat code ("Simpson Car" growth) unless constrained (`raw/articles/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.md`, `raw/talks/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronacher-earendil.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
+- [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
+- [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)
+- [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)

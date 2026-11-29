@@ -53,3 +53,10 @@ Deploy the new judge alongside the existing LLM judge without letting it affect 
 ## Tensions & Trade-offs
 - **Single-model cascade vs. pure decision model (2026-11-28)**: The decision model was confident on ~70% of steps, meaning ~30% of ambiguous cases still fell into the 5%–30% uncertainty band and required escalation to a generative LLM judge (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).
 - **Universal receipt checks vs. tool-specific post-conditions (2026-11-28)**: A fixed 7-question checklist avoids per-use-case prompt sprawl, but catching subtle domain failures still requires attaching tool-keyed post-condition questions (`raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Hallucination Detection and Abstractive Summary Evaluation](../concepts/hallucination-detection-and-summary-eval.md)
+- [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md)
+- [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
+- [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)

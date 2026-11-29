@@ -47,3 +47,9 @@ sources:
 ## Tensions & Trade-offs
 - **Process vs. velocity (2024-05-21)**: Too much process triggers "substrate saturation"; too little stalls knowledge sharing (`raw/articles/2024-05-21-engineering-vp-spotlight-ivo-dimitrov.md`).
 - **Commercial SaaS license tools vs. in-house `CLM` (2022-05-12)**: Rejected vendors over excessive permissions, employee-activity privacy, headcount-scaled pricing, and SAML-only activity blind spots (`raw/articles/2022-05-12-how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](../playbooks/testing-ci-and-docs-automation.md)
+- [Agent-Native Organization Operations and Provenance](../playbooks/agent-native-org-operations.md)
+- [Data Discovery Platforms and Metadata Catalogs](../concepts/data-discovery-and-metadata-catalogs.md)

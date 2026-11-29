@@ -22,3 +22,9 @@ Global service discovery via SWIM gossip, QUIC reconciliation, and CRDT SQLite (
 ## Lazy VXLAN Netlink Routing vs. Eager eBPF Maps
 - **Eager eBPF Map Failure**: Syncing every migrated VM into an eBPF map on every host hit map limits at hundreds of thousands of entries, silently diverged, and prevented routing around bad links (`raw/articles/2026-11-13-throwing-out-the-phonebook.md`).
 - **Lazy Netlink Resolution**: `udp-xdp` validates org src/dst (fail-closed) and sets fwmark `0xfdaa`; `vxlan0` emits netlink "unknown address" events $\to$ `s6pnforwarderd` queries local Corrosion SQLite (<100 ms) and installs an on-demand `via` route (100–200 routes/host). First packet to a new peer drops (~1 s TCP SYN retry), rolled out zero-downtime via asymmetric VXLAN-out / WireGuard-in migration (`raw/articles/2026-11-13-throwing-out-the-phonebook.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)
+- [Kubernetes Job Overhead, KSM Scaling, and Network Latency Debugging](../playbooks/kubernetes-scaling-and-networking.md)

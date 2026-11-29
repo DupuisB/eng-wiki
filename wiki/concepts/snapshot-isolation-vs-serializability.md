@@ -28,3 +28,9 @@ Because OLTP read sets vastly exceed write sets ($|R| \gg |W|$), Pat Helland's C
 ## Tensions & Trade-offs
 - **OCC Backward Validation Advantage**: Checking $W_2 \cap W_1$ requires only already-committed transaction records, allowing stateless OCC adjudicators to reconstruct state from a commit log without false aborts (`raw/articles/2024-12-17-snapshot-isolation-vs-serializability.md`).
 - **Dropping Below SI**: In MVCC + precision-clock architectures like [[concepts/aurora-dsql-architecture]], relaxing SI to `READ COMMITTED` saves zero distributed coordination (`raw/articles/2024-12-17-snapshot-isolation-vs-serializability.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Aurora DSQL Architecture](../concepts/aurora-dsql-architecture.md)
+- [Database Scalability, Coordination Avoidance, and Sharding](../concepts/database-scalability-and-sharding.md)
+- [Distributed Consistency and Tradeoff Models](../concepts/distributed-consistency-and-tradeoff-models.md)

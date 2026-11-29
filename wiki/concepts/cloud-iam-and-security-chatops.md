@@ -25,3 +25,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **2-minute ChatOps batching vs. sub-second alerting (2017-08-15)**: Batching prevents Terraform burst alert fatigue at a 2-minute detection delay (`raw/articles/2017-08-15-improving-cloud-security-visibility-with-chatops.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Agent Intermediation, Identity, Token Fraud, and Spend Caps](../concepts/agent-intermediation-and-identity.md)
+- [Software Supply Chain Security, Attestations, and AI PR Defense](../concepts/software-supply-chain-security.md)
+- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)

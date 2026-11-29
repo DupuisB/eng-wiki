@@ -51,3 +51,9 @@ When pre-aggregation pipelines miss a deadline, route queries to raw underlying 
 ## Tensions & Trade-offs
 - **Performance vs. fault tolerance (2019-04-02)**: Splitting jobs and checkpointing intermediate Parquet data to S3 incurs job startup latency and object-store I/O overhead compared to caching intermediates locally on a single cluster (`raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md`).
 - **Cost vs. availability (2019-04-02)**: Spot instances deliver up to 80% savings but act like chaos monkeys; pipelines must be decomposed to survive preemption, with operational runbooks to fall back to on-demand clusters or scale up cluster size when spot capacity tightens (`raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Kafka at Scale, Partition Placement, and Multi-Tenant Log Delivery](../concepts/kafka-at-scale-and-log-delivery.md)
+- [Data Completeness Monitoring and Continuous Formal Verification](../concepts/data-completeness-and-formal-verification.md)
+- [ML Feature Stores and Point-in-Time Correctness](../concepts/ml-feature-stores.md)

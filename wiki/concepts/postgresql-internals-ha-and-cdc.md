@@ -40,3 +40,9 @@ sources:
 ## Tensions & Trade-offs
 - **Lock-free CTE race vs. WAL IOPS (2026-03-23)**: The CTE upsert drops a row update silently if a concurrent `DELETE` lands between `INSERT` and `UPDATE`—safe for TTL tracking, unsafe for financial invariants (`raw/articles/2026-03-23-when-upserts-dont-update-but-still-write-debugging-postgres-performance-at-scale.md`).
 - **Durability vs. write availability (2026-06-04)**: Strict sync replication trades write stalls on total standby loss for zero-data-loss failover (`raw/articles/2026-06-04-when-failover-isnt-safe-building-high-availability-postgresql-on-kubernetes.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Splitting Shared Monolith Databases at Scale](../playbooks/splitting-shared-databases.md)
+- [Snapshot Isolation vs. Serializability](../concepts/snapshot-isolation-vs-serializability.md)
+- [Aurora DSQL Architecture](../concepts/aurora-dsql-architecture.md)

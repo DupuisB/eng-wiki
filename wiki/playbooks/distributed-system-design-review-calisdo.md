@@ -27,3 +27,10 @@ Hardware redundancy alone fails when software bugs or shared state correlate acr
 1. **Infrastructure**: Multiple machines, racks, AZs, regions.
 2. **Software**: Canary deployments isolating buggy releases.
 3. **Logical / State**: Prevent identical state/configs/requests from reaching every host simultaneously—especially **poison pills** in deterministic replicated logs/RSMs, which force every replica to choose between data loss (skip) and write unavailability (halt) (`raw/articles/2021-04-14-redundant-against-what.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)
+- [System Safety, Operations Gradients, and Kind Environments](../concepts/system-safety-and-operations-gradients.md)
+- [Incremental Deployments, Crash-vs-Continue, and Blast-Radius Control](../playbooks/incremental-deployments-and-blast-radius.md)

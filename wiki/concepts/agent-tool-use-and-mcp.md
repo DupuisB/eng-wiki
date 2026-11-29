@@ -48,3 +48,10 @@ Stuffing dozens of 1:1 REST-wrapped MCP tools into context consumes **55K–134K
 ## Tensions & Trade-offs
 - **Code Mode sandboxing vs. direct tool calls (2025-11-04, 2025-11-24)**: PTC requires OS sandboxes and hurts single-lookup latency; reserve for $\ge 3$ dependent calls or large data aggregation (`raw/articles/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.md`).
 - **One-click `.mcpb` vs. enterprise risk (2025-06-26)**: Easy local server installation widens local execution attack surfaces, requiring keychain isolation and MDM blocklists (`raw/articles/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-desktop.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
+- [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
+- [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
+- [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](../playbooks/datasette-and-streaming-analytics-tools.md)

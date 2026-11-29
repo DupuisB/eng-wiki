@@ -33,3 +33,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Correctness vs. OOM on mega-zones (2026-11-02)**: "Never turn uncertainty into less work" holds everywhere except >20M-record zones that OOM on full builds, requiring a bounded targeted fallback (`raw/articles/2026-11-02-how-we-halved-dns-build-delay-and-cut-memory-use-by-85.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](../playbooks/waf-and-edge-cve-mitigation.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)
+- [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](../playbooks/testing-ci-and-docs-automation.md)

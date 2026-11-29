@@ -37,3 +37,10 @@ Mapping Alex Miller's 4-step transaction model (`raw/articles/2025-04-17-decompo
 
 ## Tensions & Trade-offs
 - **Snapshot Isolation vs. Eventual Consistency / Serializability**: DSQL enforces strong Snapshot Isolation (`REPEATABLE READ`) by default; dropping to `READ COMMITTED` saves no distributed coordination (`raw/articles/2024-12-17-snapshot-isolation-vs-serializability.md`). Applications must retry OCC commit conflicts and avoid hot write keys (`raw/articles/2024-12-05-dsql-vignette-transactions-and-durability.md`). See [[concepts/snapshot-isolation-vs-serializability]].
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Snapshot Isolation vs. Serializability](../concepts/snapshot-isolation-vs-serializability.md)
+- [Journal Composition and Leader Fencing](../concepts/journal-composition-and-fencing.md)
+- [Firecracker MicroVM Isolation and Snapshot Cloning](../concepts/firecracker-microvm-isolation-and-cloning.md)
+- [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)

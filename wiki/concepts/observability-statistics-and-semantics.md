@@ -35,3 +35,9 @@ sources:
 ## Tensions & Trade-offs
 - **Explainability vs. adaptability (2019-01-22)**: Static thresholds are transparent when they fire; algorithmic alerts adapt to growth/seasonality but fail adoption if black-box (`raw/articles/2019-01-22-rethinking-ux-for-ai-driven-alerting.md`).
 - **Bounded KS vs. tail-sensitive EMD (2017-09-06)**: Unbounded EMD captures tail mass shifts that KS misses completely (`raw/articles/2017-09-06-robust-statistical-distances-for-machine-learning.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Quantile Sketches and Relative-Error Percentiles](../concepts/quantile-sketches.md)
+- [High-Scale Data Visualization (DDSketch Heatmaps and SwiftUI DogGraphs)](../concepts/high-scale-data-visualization.md)
+- [Timeseries Indexing, Storage, and Stream Aggregation](../concepts/timeseries-and-stream-aggregation.md)

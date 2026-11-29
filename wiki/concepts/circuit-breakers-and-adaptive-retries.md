@@ -25,3 +25,9 @@ Discrete-event simulations (100 clients, 1 service) comparing retry-only policie
 
 ## Partial Failure & Circuit-Breaker Blast Radius
 Scale-out sharded DBs (`A–H`, `I–R`, `S–Z`) and cell architectures are built to fail *partially* (`raw/articles/2022-02-16-will-circuit-breakers-solve-my-problems.md`). A client-side circuit breaker aggregating errors across all keys either trips globally—turning a single hot-key shard outage into a **total outage**—or never trips. Per-shard client breakers break resharding encapsulation; server-returned per-prefix overload hints work but add protocol complexity (`raw/articles/2022-02-16-will-circuit-breakers-solve-my-problems.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Metastable Failures in Distributed Systems](../concepts/metastable-failures-in-distributed-systems.md)
+- [Tail Latency and Queuing Dynamics](../concepts/tail-latency-and-queuing-dynamics.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)

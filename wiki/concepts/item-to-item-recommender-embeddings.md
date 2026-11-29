@@ -25,3 +25,9 @@ Benchmarked on Amazon Electronics (419k items, 4M pairs, 99.99% sparse) and Book
 - **Offline Reproducibility Flaws**: Auditing 85 implicit-feedback papers (2017–2020) found target sampling and leave-one-last vs. temporal splits flip rankings, and **37% tuned hyperparameters on the test set** (`raw/articles/2020-09-27-recsys-2020-takeaways-and-notable-papers.md`).
 - **Serendipity & Offline-Online Inversion**: Pure accuracy concentrates 95% of revenue on 5% of sellers. Using interaction-based novelty and $\text{unexpectedness} \times \text{relevance}$ (Youku A/B: **+4.63% time spent, +9.74% unexpectedness**), Lazada found injecting cold-start items *hurt* offline relevance yet **improved online conversion** (`raw/articles/2020-04-26-serendipity-accuracys-unpopular-best-friend-in-recommenders.md`, `raw/articles/2020-09-27-recsys-2020-takeaways-and-notable-papers.md`).
 - **Side-Info Tension (2020 vs. Alibaba KDD '18)**: Averaging sparse brand/category/price embeddings (39% coverage) collapsed PyTorch word2vec AUC from 0.955 to **0.4–0.5**, contradicting Alibaba's reported 0.9327 $\to$ 0.9575 lift (`raw/articles/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Two-Stage Recommendation, Sequential Ranking, and Push Volume Control](../concepts/recommendation-and-personalization-architectures.md)
+- [Search Query Matching, Semantic IDs, and LLM-Augmented Retrieval](../concepts/search-query-matching-and-retrieval.md)
+- [Contextual Bandits in Production Recommender Systems](../concepts/contextual-bandits-in-recsys.md)

@@ -45,3 +45,10 @@ sources:
 - **Test-assertion weakening (2026-11-25)**: Letting agents port coupled tests alongside code silently weakened **>100 assertions** (`raw/articles/2026-11-25-migrating-our-messages-api-to-rust.md`).
 - **One-shot AI port staleness (2026-11-18)**: While AI agents converted **185k lines of `curl` C $\rightarrow$ 340k lines of Rust** in ~3 weeks, upstream `curl` merged **>300 commits** (>200 bugfixes + security patches) (`raw/articles/2026-11-18-quoting-daniel-stenberg.md`).
 - **Unchecked planning & slop (2026-11-24)**: Planning prompts generated ~1,500 unreviewable Markdown docs; pre-ship full rewrites (5 rewrites/month for Bun AOT) beat refactoring (`raw/talks/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-sumner-anthropic.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
+- [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
+- [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
+- [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](../playbooks/testing-ci-and-docs-automation.md)

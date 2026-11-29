@@ -41,3 +41,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Model sync cost vs. drift (2024-11-20, 2026-11-05)**: Updating TLA+/SimPy for every routine PR is prohibitive; update models only on architectural shifts and use `FETCh` to catch implementation drift in production (`raw/articles/2024-11-20-how-we-use-formal-modeling-lightweight-simulations-and-chaos-testing-to-design-r.md`, `raw/articles/2026-11-05-how-we-continuously-validate-formal-specifications-in-production.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Leaderless WAN Consensus, Distributed Query Execution, and Config Distribution](../concepts/distributed-consensus-and-query-engines.md)
+- [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)
+- [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)

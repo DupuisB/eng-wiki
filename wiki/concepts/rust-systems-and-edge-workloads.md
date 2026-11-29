@@ -30,3 +30,10 @@ sources:
 - **`unsafe` Action-at-a-Distance (2020-03-22)**: In low-level Rust systems (e.g., Firecracker), `unsafe` blocks can silently violate memory/lifecycle invariants of safe code thousands of lines away (`raw/articles/2020-03-22-two-years-with-rust.md`).
 - **Portability vs. `io_uring` / native acceleration (2020-11-02, 2025-06-24)**: `Glommio` trades Linux-only `io_uring` coupling for lock-free tail latency; `dtln-rs` trades native GPU acceleration for a single Wasm `AudioWorklet` artifact (`raw/articles/2020-11-02-introducing-glommio-a-thread-per-core-crate-for-rust-and-linux.md`, `raw/articles/2025-06-24-how-we-built-a-real-time-client-side-noise-suppression-library-without-server-de.md`).
 - **Zero-regression migration vs. binary size (2025-04-09)**: Bundling the legacy Go extension for 4 ms failover delayed shipping the 7 MB binary (`raw/articles/2025-04-09-squeezing-every-millisecond-how-we-rebuilt-the-datadog-lambda-extension-in-rust.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Timeseries Indexing, Storage, and Stream Aggregation](../concepts/timeseries-and-stream-aggregation.md)
+- [Storage Hardware Scaling, SSD Parallelism, and IO Sweet Spots](../concepts/storage-hardware-scaling-and-io.md)
+- [Go Runtime Memory, Hashing, CGO, and Binary Size Optimization](../concepts/go-runtime-and-binary-optimization.md)
+- [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)

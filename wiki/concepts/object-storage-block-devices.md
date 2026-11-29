@@ -20,3 +20,9 @@ Fly.io's v1 Sprites storage used modified JuiceFS (SQLite + Litestream metadata 
 - **Single Source of Truth**: `sbd serve` exposes an object-storage bucket to Linux as an NBD block device formatted as standard `ext4`, storing block metadata *inside* the bucket alongside the blocks (`raw/articles/2026-10-22-sbd-we-have-a-filesystem-at-home.md`).
 - **Checkpoints & Integrity**: Checkpoints are versioned volume block snapshots; restore unmounts, rewinds the volume version in place, and remounts. SBD checksum-verifies every block read back from object storage and fails-stop (restarts the Sprite) if `sbd` dies (`raw/articles/2026-10-22-sbd-we-have-a-filesystem-at-home.md`).
 - **Trade-off**: Object-storage disks lack the IOPS/latency for hot production OLTP databases, making them suited to interactive/agentic VMs rather than high-throughput DBs (`raw/articles/2026-01-14-the-design-implementation-of-sprites.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)
+- [SQLite LTX Replication and Object-Storage VFS](../concepts/sqlite-ltx-replication-and-pitr.md)
+- [Husky Columnar Event Store Architecture](../concepts/husky-columnar-event-store.md)

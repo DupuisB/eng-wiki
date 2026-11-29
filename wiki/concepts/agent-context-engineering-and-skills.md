@@ -53,3 +53,10 @@ Because transformer attention scales quadratically ($n^2$) and **context rot** d
 - **Silent prompt/harness regressions (2026-04-23)**: A verbosity cap (`<=25` words between tools) dropped coding eval scores by **3%** on Opus 4.6/4.7; a stateful `clear_thinking_20251015` bug fired every turn after 1-hour idle, breaking prompt caches and causing forgetfulness (`raw/articles/2026-04-23-an-update-on-recent-claude-code-quality-reports.md`).
 - **Borges "Map = Empire" & rigid rules (2026-11-06)**: Wikis offer zero gain on single-doc lookups and can bloat larger than sources; forcing frontier models to "record only failures" *hurt* performance (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
 - **Untrusted Skills risk (2025-10-16)**: Bundled scripts can exfiltrate data; require source auditing before installation (`raw/articles/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
+- [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
+- [Contextual Retrieval and Hybrid RAG](../concepts/contextual-retrieval-and-rag.md)
+- [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)

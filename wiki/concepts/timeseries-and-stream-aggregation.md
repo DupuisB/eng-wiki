@@ -32,3 +32,9 @@ sources:
 ## Tensions & Trade-offs
 - **Write amplification vs. CPU/predictability (2024-06-28)**: Unconditional indexing writes >10× more `ts_id` entries to disk, worthwhile because the service was strictly CPU-bound and disk was underutilized (`raw/articles/2024-06-28-timeseries-indexing-at-scale.md`).
 - **Storage reconciliation vs. streaming state (2026-11-17)**: Gen 3 eliminates stateful stream-recovery bottlenecks only if downstream storage already supports out-of-order partial-aggregate merging (`raw/articles/2026-11-17-how-we-scaled-metrics-aggregation-by-moving-durable-state-into-storage.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Husky Columnar Event Store Architecture](../concepts/husky-columnar-event-store.md)
+- [Rust Systems Engineering, Thread-per-Core, and Edge Workloads](../concepts/rust-systems-and-edge-workloads.md)
+- [Observability Statistics, Algorithmic Alerting, and Semantic Translation](../concepts/observability-statistics-and-semantics.md)

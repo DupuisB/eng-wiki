@@ -31,3 +31,10 @@ The true root cause of a metastable outage is the *sustaining loop*, not the tra
 ## Tensions & Trade-offs
 - **Modal Overload Policies (2021)**: Bronson et al. (HotOS '21) advocate switching system policies during overload, whereas Brooker warns *"modes are bad"* because unexercised fallback modes fail unpredictably under stress (`raw/articles/2021-05-24-metastability-and-distributed-systems.md`).
 - **Mitigations**: Bound in-flight **concurrency** (arrival-rate limiting alone fails when latency spikes increase $L$), enforce fast error paths, and use adaptive retries ([[concepts/circuit-breakers-and-adaptive-retries]]) (`raw/articles/2024-08-14-garbage-collection-and-metastability.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Circuit Breakers and Adaptive Retries](../concepts/circuit-breakers-and-adaptive-retries.md)
+- [Tail Latency and Queuing Dynamics](../concepts/tail-latency-and-queuing-dynamics.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)

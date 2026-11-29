@@ -26,3 +26,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Filter recall vs. escalation cost (2026-06-02)**: Stage 1 must bias toward high recall (false negatives exit uninspected, while 5% escalation is cheap) (`raw/articles/2026-06-02-from-single-pull-requests-to-full-software-packages-detecting-malicious-code-at.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](../playbooks/agentic-vulnerability-scanning-and-patching.md)
+- [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](../playbooks/waf-and-edge-cve-mitigation.md)
+- [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)

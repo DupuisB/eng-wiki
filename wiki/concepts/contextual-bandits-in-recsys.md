@@ -19,3 +19,9 @@ Contextual bandits balance explore/exploit under cold start and non-stationarity
 ## Priors, Dimensionality, and Metric Divergence
 - **Pessimistic Priors & Semi-Personalization**: Deezer found `Beta(1, 99)` beat `Beta(1, 1)` (matching real CTRs) and **100 k-means user clusters** beat full 97-dim MF personalization due to denser feedback per bandit (`raw/articles/2022-05-08-bandits-for-recommender-systems.md`).
 - **Offline-Online Divergence**: Twitter observed greedy policies winning on PR-AUC while losing on online CTR against UCB/Thompson Sampling (`raw/articles/2022-05-08-bandits-for-recommender-systems.md`). Booking.com preferred off-policy IPW bandits over on-policy TS to avoid exploration UX drops (`raw/articles/2022-10-02-recsys-2022-recap-favorite-papers-and-lessons.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Counterfactual Evaluation (IPS/SNIPS) and Position-Bias Debiasing](../concepts/counterfactual-evaluation-ips.md)
+- [Two-Stage Recommendation, Sequential Ranking, and Push Volume Control](../concepts/recommendation-and-personalization-architectures.md)
+- [Item-to-Item Recommender Embeddings and Beyond-Accuracy Evaluation](../concepts/item-to-item-recommender-embeddings.md)

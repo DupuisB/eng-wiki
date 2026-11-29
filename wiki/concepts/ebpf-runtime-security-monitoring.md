@@ -27,3 +27,9 @@ sources:
 ## Tensions & Trade-offs
 - **Preallocated eBPF maps vs. dynamic allocation (2026-01-07)**: Preallocation reserves fixed RAM upfront to prevent K8s sidecar OOM kills during syscall bursts (`raw/articles/2026-01-07-hardening-ebpf-for-runtime-security-lessons-from-datadog-workload-protection.md`).
 - **Page-cache sharing vs. binary cloning (2022-03-25)**: Cloning `runC` costs memory per container but prevents host-binary page-cache exploits (`raw/articles/2022-03-25-using-the-dirty-pipe-vulnerability-to-break-out-from-containers.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
+- [Kubernetes Job Overhead, KSM Scaling, and Network Latency Debugging](../playbooks/kubernetes-scaling-and-networking.md)
+- [Firecracker MicroVM Isolation and Snapshot Cloning](../concepts/firecracker-microvm-isolation-and-cloning.md)

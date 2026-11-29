@@ -26,3 +26,9 @@ Tested on a Samsung 840 EVO SSD with 4 kB random `fio` reads (`raw/articles/2014
 
 ## Cloud Database IO Sweet Spots (2025)
 NVMe SSDs are IOPS-limited below **32 kB** and throughput-limited above 32 kB (larger pages also worsen false sharing), while network transfers peak around **~8 kB** (`raw/articles/2025-12-15-what-does-a-database-for-ssds-look-like.md`). Pay cross-AZ latency (1–2 ms) once at `COMMIT` to a distributed log rather than per-write to obsolete local disk WALs (`raw/articles/2025-12-15-what-does-a-database-for-ssds-look-like.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Linux Block IO Tail-Latency Tracing with blktrace](../playbooks/linux-block-io-tracing-blktrace.md)
+- [Database Locality and Key Design](../concepts/database-locality-and-key-design.md)
+- [Rust Systems Engineering, Thread-per-Core, and Edge Workloads](../concepts/rust-systems-and-edge-workloads.md)

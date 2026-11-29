@@ -27,3 +27,9 @@ Formal impossibility results (CAP, FLP) apply strictly to their exact mathematic
 
 ## Tensions & Evolution (2007 vs. 2025)
 - **Eventual vs. Strong Consistency**: Dynamo (2007) traded consistency for `N/R/W` availability; by 2025, NVMe SSDs, fast DC networks, and multi-AZ Paxos/Journal logs let DynamoDB and [[concepts/aurora-dsql-architecture]] deliver *lower* latency and high availability with strong consistency (`raw/articles/2025-08-15-dynamo-dynamodb-and-aurora-dsql.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)
+- [Aurora DSQL Architecture](../concepts/aurora-dsql-architecture.md)
+- [Snapshot Isolation vs. Serializability](../concepts/snapshot-isolation-vs-serializability.md)

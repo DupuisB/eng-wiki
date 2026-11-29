@@ -33,3 +33,10 @@ Cloud-hosted personal AI agents act as intermediaries between Users and Sites, s
 ## Tensions & Trade-offs
 - **Blanket blocking vs. commerce (2026-11-05)**: Blocking all agent intermediaries works only while agent traffic is small; once agentic browsing eclipses human visits, sites need per-user/per-agent policies (`Allow`, `Block on pages with ads`, `Block`) (`raw/articles/2026-11-04-see-the-agents-set-the-terms-new-visibility-and-control-for-personal-agents.md`, `raw/articles/2026-11-05-agents-arent-humans-but-they-kinda-are.md`).
 - **Hot-path latency vs. exact hard caps (2026-11-13)**: Keeping the Rating Engine out of the request hot path preserves zero-latency invocations at the cost of a <10-minute overspend window (`raw/articles/2026-11-13-introducing-spend-management-spending-limits-and-alerts-for-cloudflare.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
+- [Post-Quantum Anonymous Credentials (MOLE and VOLEitH)](../concepts/post-quantum-anonymous-credentials.md)
+- [Cloud IAM Delegation and Security ChatOps](../concepts/cloud-iam-and-security-chatops.md)
+- [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](../playbooks/waf-and-edge-cve-mitigation.md)

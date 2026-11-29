@@ -33,3 +33,10 @@ sources:
 ## Tensions & Trade-offs
 - **Correctness vs. partial availability (2025-10-15)**: Waiting for 100% tag completeness prevents false alerts in normal operation, but causes total blackouts during partial outages (`raw/articles/2025-10-15-failure-is-inevitable-learning-from-a-large-outage-and-building-for-reliability.md`).
 - **50% burst testing vs. 100% cold-start (2023-06-16)**: Designing for 50% scale headroom left hidden cloud quotas and rate-limiter bugs unexposed until mass replacement (`raw/articles/2023-06-16-2023-03-08-incident-a-deep-dive-into-the-platform-level-recovery.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [System Safety, Operations Gradients, and Kind Environments](../concepts/system-safety-and-operations-gradients.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)
+- [Incremental Deployments, Crash-vs-Continue, and Blast-Radius Control](../playbooks/incremental-deployments-and-blast-radius.md)
+- [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)

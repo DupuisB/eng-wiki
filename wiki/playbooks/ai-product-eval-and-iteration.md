@@ -33,3 +33,10 @@ Teaching 5,000+ engineers/PMs, Husain & Shankar report spending **60–80%** of 
 ## Anti-Patterns & Verification-First UX
 - **"Hard to Eval" = Product Smell**: Refactor end-to-end generators into verification-first UIs (exposed SQL + `"What I could not verify"`, scoped diffs, page-linked fact extraction) (`raw/articles/2026-06-29-its-hard-to-eval-is-a-product-smell.md`).
 - **Tooling Traps**: Avoid rubric-stacking ("Loop" AI scorers) (`raw/articles/2025-10-01-selecting-the-right-ai-evals-tool.md`) and auto-eval plugins that push evaluator selection before raw trace review (`raw/articles/2026-09-30-claudes-new-auto-eval-tool.md`); prefer structured skills (`evals-skills`) that enforce trace review first (`raw/articles/2026-03-02-evals-skills-for-coding-agents.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
+- [Hallucination Detection and Abstractive Summary Evaluation](../concepts/hallucination-detection-and-summary-eval.md)
+- [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)
+- [AI Trust Calibration and Defensive UX](../concepts/ai-trust-calibration-ux.md)

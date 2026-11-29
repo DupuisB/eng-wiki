@@ -25,3 +25,9 @@ Prerequisites: an opinionated service framework (`Rapid`), managed DB platform (
 
 ## Tensions & Trade-offs
 - **Architectural purity vs. adoption (2025-06-17)**: Allowing teams to add new tables to restricted schemas and migrate table-by-table (or via table-level ACLs for Auth) avoided a feature freeze; upfront platform cost (`Rapid` + `OrgStore` + `PG Proxy`) is only justified once shared-DB pain is severe (`raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Database Scalability, Coordination Avoidance, and Sharding](../concepts/database-scalability-and-sharding.md)
+- [PostgreSQL Internals, High Availability, Replication, and CDC](../concepts/postgresql-internals-ha-and-cdc.md)
+- [Static Stability, Constant Work, and Control/Data Plane Separation](../concepts/static-stability-and-constant-work.md)

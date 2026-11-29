@@ -21,3 +21,9 @@ Complex socio-technical systems fail when economic and effort pressures erode sa
 ## Kind vs. Wicked Learning Environments
 - **Chernobyl (1986) & Ignalina (1983)**: Operators were blamed in hindsight despite undisclosed reactor design flaws (positive void coefficient, reactivity-spiking `AZ-5` rod tips known since Ignalina 1983) (`raw/articles/2019-06-17-is-anatoly-dyatlov-to-blame.md`).
 - **Kind vs. Wicked Environments**: In *wicked* environments, learning feedback `L` mismatches target reality `T`, causing even flawless operators to fail. System builders must engineer **kind environments** for operators and automation—eliminating hidden traps and lowering the "cost of lies" (`raw/articles/2019-08-12-kindness-wickedness-and-safety.md`, `raw/articles/2019-06-17-is-anatoly-dyatlov-to-blame.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)
+- [Incremental Deployments, Crash-vs-Continue, and Blast-Radius Control](../playbooks/incremental-deployments-and-blast-radius.md)
+- [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)

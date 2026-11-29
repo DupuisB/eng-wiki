@@ -20,3 +20,9 @@ While modern LLMs rarely fail on fluency/coherence (~1 in 10k errors), factual c
 ## Tensions & Production Reality
 - **`SummaC_Conv` vs. `SummaC_ZS` (2021–2023)**: The SummaC paper reported `SummaC_Conv` > `SummaC_ZS`, whereas `QAFactEval` (2021) and `TrueTeacher` (2023) found `SummaC_ZS` and plain MNLI/ANLI RoBERTa-large/T5-11B outperformed `SummaC_Conv` (`raw/articles/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.md`).
 - **SOTA Ceiling**: Balanced inconsistency-detection accuracy on CNN/DM and XSum across SOTA methods sits at **60–75%** (`raw/articles/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
+- [Contextual Retrieval and Hybrid RAG](../concepts/contextual-retrieval-and-rag.md)
+- [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)

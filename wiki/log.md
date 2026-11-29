@@ -24,3 +24,9 @@
 - Partitioned 409 unindexed `raw/articles/` files into 20 parallel map batches (`.tmp/batch-1.md`..`.tmp/batch-20.md`), extracting 243 high-signal sources and filtering 166 low-signal/career/tutorial files.
 - Reduced into 33 new atomic single-mechanism pages and 18 updated existing pages across `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` (total: 63 concepts, 20 playbooks, 1 watchlist = 84 pages covering 438 high-signal `raw/` sources).
 - Updated `wiki/index.md` and `wiki/log.md`, removed `.tmp/`, and verified green `lint_wiki.py` and `pytest`.
+
+## 2026-11-29 — CONNECT + SYNTHESIZE (6 Domain Guides & Full Cross-Link Graph)
+- Created 6 human entry-point synthesis guides in `wiki/guides/` covering 100% (84/84) of atomic pages across Agentic Systems, Distributed Systems & Resilience, Databases & Data Pipelines, Applied ML & Evaluation, Runtimes & Observability, and Security & Engineering Leverage.
+- Executed a full CONNECT pass weaving curated `## Related Pages` cross-links across all 84 atomic pages in `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/`.
+- Extended `scripts/lint_wiki.py` and `tests/test_wiki_lint.py` to enforce `wiki/guides/` 1:1 index parity and validate all internal relative links and `[[...]]` wikilinks.
+- Upgraded the VitePress portal (`site/`) with Synthesis Guides navigation, landing-page guide cards, article metadata badges, and auto-computed `Referenced By` backlinks.

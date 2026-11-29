@@ -45,3 +45,10 @@ sources:
 ## Tensions & Trade-offs
 - **Clean-room vs. noisy evals (2026-04-07)**: Noisy snapshots lower headline pass rates (-11%) and drop expired legacy labels (-35%), but are required for production predictiveness (`raw/articles/2026-04-07-how-we-built-a-real-world-evaluation-platform-for-autonomous-sre-agents-at-scale.md`).
 - **Realism vs. AI-resistance in hiring (2026-01-21)**: Out-of-distribution puzzles resist LLMs at the cost of job realism (`raw/articles/2026-01-21-designing-ai-resistant-technical-evaluations.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
+- [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
+- [Watchlist — Eval Contamination, Contested AI Proofs, CA Trust, and Early Agentic Runtimes](../watchlist/ai-eval-and-model-risks.md)
+- [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)

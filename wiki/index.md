@@ -1,5 +1,15 @@
 # Engineering Knowledge Index
 
+Start with the **6 Domain Synthesis Guides** below for overarching mental models, recurring invariants, and curated reading paths across all 84 atomic pages, or jump directly into **Playbooks**, **Concepts**, and the **Watchlist**.
+
+## Synthesis Guides
+- [Guide: Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md): Brain/session/hands decoupling, external verification oracles, OS/VM containment, bounded decision models, software factories, and agent evals.
+- [Guide: Distributed Systems & Operational Resilience](guides/distributed-systems-and-resilience.md): Control/data plane separation, static stability, concurrency bounds against metastability, coordination limits, queuing dynamics, and CALISDO reviews.
+- [Guide: Databases, Storage Engines, & Data Pipelines](guides/databases-storage-and-data-pipelines.md): Disaggregated journals and object-storage virtualization, Snapshot Isolation vs. Serializability, key locality, SSD IO tracing, and fault-tolerant pipelines.
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](guides/applied-ml-recsys-and-evaluation.md): Heuristics-first baselines, point-in-time feature stores, IPS/SNIPS counterfactuals, bandits, hybrid RAG, and decomposed verification.
+- [Guide: Runtimes, Hardware Performance, & Observability](guides/systems-performance-and-observability.md): x86 MESI/locks, Rust `io_uring`, Go/Firecracker optimizations, runtime-native continuous profiling, DDSketch quantiles, and high-scale telemetry UIs.
+- [Guide: Security, Edge Defense, & Engineering Leverage](guides/security-edge-and-engineering-ops.md): eBPF kernel hardening, TUF/in-toto supply-chain attestations, WAF/edge control planes, IAM/ChatOps, CI acceleration, and engineering org design.
+
 ## Concepts
 - [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](concepts/agent-containment-and-sandboxing.md): Dual-boundary OS/VM sandboxes, two-stage transcript classifiers, Cedar gateway policies, zero-at-rest credentials, and ontology hooks.
 - [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md): Attention budgets, progressive `SKILL.md` loading, offline dreaming, Prompt Debt (`DSPy`/`GEPA`), `drskill` audits, and Context Inertia forgetting.

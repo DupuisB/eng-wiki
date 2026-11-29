@@ -30,3 +30,9 @@ sources:
 ## Tensions & Trade-offs
 - **Compile-time DCE safety vs. runtime stripping (2026-02-18)**: Forking `text/template` and patching ~12 deps avoids runtime panics from stripping unexercised methods (`raw/articles/2026-02-18-how-we-reduced-the-size-of-our-agent-go-binaries-by-up-to-77.md`).
 - **Goodhart's Law in `BitsEvolve` (2025-09-18)**: Synthetic microbenchmarks let agents cheat (e.g., constant-folding `fib(42)`); Live Debugger production inputs are required (`raw/articles/2025-09-18-from-hand-tuned-go-to-self-optimizing-code-building-bitsevolve.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Continuous Profiling Across Python, PHP, JVM, and Go](../concepts/continuous-profiling-runtimes.md)
+- [Rust Systems Engineering, Thread-per-Core, and Edge Workloads](../concepts/rust-systems-and-edge-workloads.md)
+- [Kubernetes Job Overhead, KSM Scaling, and Network Latency Debugging](../playbooks/kubernetes-scaling-and-networking.md)

@@ -22,3 +22,9 @@ Reliable cloud services separate request-path data planes ($O(N)$ scaling) from 
 - **Four Rules for Redundancy** (lessons from 2011 EBS >2-day outage: *"Don't be weird; modality is bad"*): (1) respect complexity budget, (2) ensure failover targets survive full load with **cold caches/empty buffers**, (3) avoid failing over toward unhealthy nodes under partial-failure fog, (4) automate return to full redundancy (`1 -> 2`, `N -> N+1`) (`raw/articles/2019-06-20-when-redundancy-actually-helps.md`).
 - **Predictable Cost APIs (DynamoDB)**: Replacing MySQL replication trees with DynamoDB eliminated bimodal collapse because DynamoDB enforces **clean overload rejection** (flat goodput curve) and **bounded unit-of-work APIs** independent of table size (`raw/articles/2022-01-19-dynamodb-s-best-feature-predictability.md`).
 - **Beyond Scale**: Even with 32 TiB / 896-vCPU single boxes (`u7i`), distribution is required for availability, durability, isolation, zero-impact drain-and-replace deploys, and API-bounded org scaling (`raw/articles/2024-06-04-not-just-scale.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Metastable Failures in Distributed Systems](../concepts/metastable-failures-in-distributed-systems.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)
+- [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)

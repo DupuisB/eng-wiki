@@ -19,3 +19,9 @@ Static observational logs measure $P(\text{view}_3 \mid \text{view}_1, \text{vie
 ## Measuring & Mitigating Position Bias
 - **Measurement**: *RandN* (UX cost), *Inherent randomness* (multiple rankers/widgets), *Expectation Maximization* ($\text{Click} = \text{Examined}(\text{pos}) \times \text{Relevant}(q, i)$), and *Bounded perturbations* (FairPairs, RandPair, **Boltzmann exploration** softmax sampling without replacement) (`raw/articles/2022-04-17-how-to-measure-and-mitigate-position-bias.md`).
 - **Mitigation**: Train with inverse-propensity-weighted precision, or include `position` as a training feature and set `position=1` for all candidates at serving time (Google Rules of ML #36) (`raw/articles/2022-04-17-how-to-measure-and-mitigate-position-bias.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Contextual Bandits in Production Recommender Systems](../concepts/contextual-bandits-in-recsys.md)
+- [Two-Stage Recommendation, Sequential Ranking, and Push Volume Control](../concepts/recommendation-and-personalization-architectures.md)
+- [Production ML Maintenance, Drift, and Rollback](../playbooks/ml-production-maintenance.md)

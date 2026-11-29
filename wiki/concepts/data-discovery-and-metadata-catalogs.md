@@ -20,3 +20,9 @@ Data discovery is a major bottleneck: Lyft measured **25%** of data science time
 - **Netflix `Metacat`**: Physical storage/cost metrics and push schema/partition notifications for infra cleanup.
 - **WeWork `Marquez`**: Dataset+job lineage and Great Expectations data quality.
 - **Apache `Atlas`**: Push-based governance, downstream PII tag propagation, and metadata access security. ING paired **Atlas** (lineage/governance) with **Amundsen** (usage-ranked search) (`raw/articles/2020-10-25-data-discovery-platforms-and-their-open-source-solutions.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)
+- [Fault-Tolerant Batch Data Pipelines](../playbooks/fault-tolerant-batch-pipelines.md)
+- [ML Feature Stores and Point-in-Time Correctness](../concepts/ml-feature-stores.md)

@@ -27,3 +27,8 @@ sources:
 - **Uninitialized `AllocationTick` crash (2024-05-20)**: `AllocationTick` fires *before* the `MethodTable` pointer is written; calling `CreateHandle` crashes unless the profiler patches the target address with `ClassID` first (`raw/articles/2024-05-20-net-continuous-profiler-memory-usage.md`).
 - **Fixed-100 KB upscaling distortion (2024-05-20)**: Upscaling fixed 100 KB ticks distorts type rankings by orders of magnitude (fixed via Poisson randomized thresholds in .NET 9); allocation/live-heap profiles are therefore **not upscaled** (`raw/articles/2024-05-20-net-continuous-profiler-memory-usage.md`).
 - **Reverse P/Invoke thread leak (2024-02-13)**: Early C# `.pprof` export registered profiler worker threads as managed threads in CLR until moved to Rust (`raw/articles/2024-02-13-net-continuous-profiler-cpu-and-wall-time-profiling.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Continuous Profiling Across Python, PHP, JVM, and Go](../concepts/continuous-profiling-runtimes.md)
+- [x86 Memory Barriers, Atomics, and Lock Contention](../concepts/x86-memory-barriers-and-cache-coherency.md)

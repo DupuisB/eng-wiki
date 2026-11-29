@@ -22,3 +22,10 @@ From `raw/articles/2026-01-14-the-design-implementation-of-sprites.md`:
 ## Orchestrator-Spawns-Worker & Speculative Execution
 - **Self-Provisioning Patterns**: An API-authorized orchestrator Sprite spawns isolated worker Sprites for zero-shared-state CI (one VM per test file, registry-only network policy), per-PR webhook preview environments, and a dedicated Auth Proxy Sprite (`raw/articles/2026-01-28-make-computers-make-computers.md`).
 - **"One Agent, One Sprite" Swarms**: Avoids shared-host runtime collisions (Node 23 vs. 20), file overwrites, and supply-chain taint; ~3 s full-environment checkpoints enable **speculative execution** (spawn 3 workers, checkpoint each, try 3 approaches, keep the winner, destroy the rest) (`raw/articles/2026-02-09-agent-swarms-on-sprites.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Firecracker MicroVM Isolation and Snapshot Cloning](../concepts/firecracker-microvm-isolation-and-cloning.md)
+- [Object-Storage Block Devices (SBD vs. JuiceFS)](../concepts/object-storage-block-devices.md)
+- [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
+- [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)

@@ -25,3 +25,9 @@ Mocking ML models hides silent label-mapping bugs—e.g., Google `t5_11b_truetea
 
 ## Additive vs. Retroactive Pipeline Tests
 Adding valid `impressions_visible` filtering broke **4 of 6** column/table/exact-value integration tests (`raw/articles/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.md`). Push logic into **additive** row-level unit tests + schema checks (`Pandera`/`Hypothesis`) and use coarse-grained counts in integration tests (`raw/articles/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Production ML Maintenance, Drift, and Rollback](../playbooks/ml-production-maintenance.md)
+- [Applied ML System Design Patterns and Heuristics-First Baselines](../playbooks/ml-system-design-patterns.md)
+- [ML Feature Stores and Point-in-Time Correctness](../concepts/ml-feature-stores.md)

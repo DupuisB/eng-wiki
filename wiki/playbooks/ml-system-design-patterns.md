@@ -28,3 +28,9 @@ Production ML teams consistently ship deterministic heuristics first, bootstrap 
 - **Cascades**: Cloudflare runs ~20 ms heuristics (filtering 15–30% traffic) before ~50 ms ML; Stack Exchange gates with 429 + regex before ML auto-flags (`raw/articles/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.md`).
 - **Multiple Binary Classifiers (MBC) > Single Multi-Class**: DoorDash, Airbnb, Meta, and LinkedIn prefer MBCs for skewed class calibration and modular additions ($N\times$ inference cost trade-off) (`raw/articles/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.md`).
 - **Hard Negative Mining**: Meta EBR search found *hardest* negatives hurt recall; sampling rank **101–500** at **100:1 easy:hard** worked best (`raw/articles/2023-04-23-more-design-patterns-for-machine-learning-systems.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [ML System Testing and Pipeline Verification](../playbooks/ml-system-testing.md)
+- [Production LLM Ops, Weak Supervision, and Serving Postmortems](../playbooks/production-llm-and-ml-ops.md)
+- [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md)

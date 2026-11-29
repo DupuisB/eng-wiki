@@ -42,3 +42,9 @@ sources:
 ## Tensions & Trade-offs
 - **Hedge timeout vs. bandwidth (2026-11-11)**: Aggressive 5 ms hedge timeouts eliminate WAN stalls at higher broadcast traffic (`raw/articles/2026-11-11-choosing-quepaxa-an-unusual-consensus-algorithm.md`).
 - **Always-exercised dual paths vs. bimodal fallbacks (2025-06-17)**: Untested "fall back to central DB" paths DDoS the DB during outages; S3 + Kafka dual paths stay continuously tested (`raw/articles/2025-06-17-how-we-scaled-fast-reliable-configuration-distribution-to-thousands-of-workload.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Distributed Consistency and Tradeoff Models](../concepts/distributed-consistency-and-tradeoff-models.md)
+- [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)
+- [Journal Composition and Leader Fencing](../concepts/journal-composition-and-fencing.md)

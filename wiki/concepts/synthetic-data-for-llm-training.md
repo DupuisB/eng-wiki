@@ -20,3 +20,9 @@ Synthetic data scales instruction tuning, preference alignment, and pretraining 
 ## Tensions & Eval Synthetic Data
 - **SPIN Retraction (2024-03-16)**: Despite paper claims of GAN self-play gains on `zephyr-7b`, practitioners found SPIN underperforms in practice and isn't worth the complexity (`raw/articles/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.md`).
 - **Zero-User Eval Inputs**: For product evals, generate *user inputs* (never expected outputs) across `Features × Scenarios × Personas` grounded in a test DB, and assert that queries actually trigger intended scenarios (`raw/articles/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Hallucination Detection and Abstractive Summary Evaluation](../concepts/hallucination-detection-and-summary-eval.md)
+- [Applied ML System Design Patterns and Heuristics-First Baselines](../playbooks/ml-system-design-patterns.md)
+- [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)

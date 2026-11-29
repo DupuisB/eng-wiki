@@ -37,3 +37,10 @@ sources:
 ## Tensions & Trade-offs
 - **Privacy vs. debugging speed (2025-09-17)**: Strict privacy controls barring prompt inspection delayed root-causing overlapping serving bugs (`raw/articles/2025-09-17-a-postmortem-of-three-recent-issues.md`).
 - **Detection speed vs. recall (2025-06-03)**: 10m/20m models only catch obvious failures, trading early recall for 45% faster detection (`raw/articles/2025-06-03-detecting-faulty-deployments-our-journey-from-unlabeled-data-to-supervised-learn.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Production ML Maintenance, Drift, and Rollback](../playbooks/ml-production-maintenance.md)
+- [Local AI Inference, Model Economics, and Architectures](../concepts/local-ai-and-frontier-model-economics.md)
+- [AI Trust Calibration and Defensive UX](../concepts/ai-trust-calibration-ux.md)
+- [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)

@@ -27,3 +27,10 @@ Production ML failures stem primarily from silent upstream data drift, training-
 - **Pre-Deploy Gating & Rollback**: Gate retraining on the latest $\ge 7$ days against a naive baseline + rank/probability deltas vs. the prior model; keep **$\ge 7$ previous Docker images** for instant rollback; audit 1–5% of predictions periodically (`raw/articles/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.md`).
 - **DRY Experimentation**: Parameterize notebooks via `papermill` (`parameters` cell tag) and log params, metrics, ROC/PR PNGs, and artifacts to `mlflow` (`raw/articles/2020-03-15-simpler-experimentation-with-jupyter-papermill-and-mlflow.md`).
 - **Team-Sized Simplicity**: Match component count to team size (e.g., 3 components for 3 engineers) and reframe requests with 5 Whys before modeling (`raw/articles/2021-05-02-the-metagame-of-applying-machine-learning.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [ML Feature Stores and Point-in-Time Correctness](../concepts/ml-feature-stores.md)
+- [ML System Testing and Pipeline Verification](../playbooks/ml-system-testing.md)
+- [Production LLM Ops, Weak Supervision, and Serving Postmortems](../playbooks/production-llm-and-ml-ops.md)
+- [Observability Statistics, Algorithmic Alerting, and Semantic Translation](../concepts/observability-statistics-and-semantics.md)

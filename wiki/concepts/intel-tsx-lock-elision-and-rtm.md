@@ -19,3 +19,8 @@ Intel Haswell Transactional Synchronization Extensions (TSX) speculatively execu
 - **Restricted Transactional Memory (RTM, `xbegin`/`xend`/`xabort` + spinlock fallback)** on 1M inserts into a 100k-bucket hash table (`raw/articles/2013-12-16-restricted-transactional-memory-on-haswell.md`):
   - **1 thread**: RTM is only **~0.2% slower** than spinlock (vs. **18% slower** for HLE).
   - **2–4 threads**: RTM scales cleanly (63% of spinlock time at 2 threads), whereas plain spinlocks suffer parallel slowdown; HLE still wins from 2–8 threads under heavy contention (`raw/articles/2013-12-16-restricted-transactional-memory-on-haswell.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [x86 Memory Barriers, Atomics, and Lock Contention](../concepts/x86-memory-barriers-and-cache-coherency.md)
+- [Rust Systems Engineering, Thread-per-Core, and Edge Workloads](../concepts/rust-systems-and-edge-workloads.md)

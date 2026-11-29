@@ -32,3 +32,10 @@ Database scalability is bounded by **coordination** (cross-shard, reader-writer)
 ## Multi-Tenancy & DynamoDB Lessons
 - **Multi-Tenancy**: Mixing $N$ uncorrelated workloads reduces peak-to-average provisioning by **$\sim\sqrt{N}$** (`raw/articles/2023-03-23-surprising-scalability-of-multitenancy.md`).
 - **DynamoDB (Prime Day 2021: 89.2M req/s)**: Static partition-split throughput allocation throttled hot sub-partitions; cold router caches (normally 99.75% hit rate) caused **400× metadata amplification**, fixed via distributed `MemDS` constant-work caching (`raw/articles/2022-07-12-the-dynamodb-paper.md`).
+
+## Related Pages
+- [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
+- [Database Locality and Key Design](../concepts/database-locality-and-key-design.md)
+- [Snapshot Isolation vs. Serializability](../concepts/snapshot-isolation-vs-serializability.md)
+- [Splitting Shared Monolith Databases at Scale](../playbooks/splitting-shared-databases.md)
+- [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)

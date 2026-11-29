@@ -45,3 +45,9 @@ sources:
 ## Failure Modes & Tensions
 - **Amdahl's Law in local serving (2026-11-21)**: A 100× faster Rust/asm tokenizer yielded only **1.1%** end-to-end speedup (`raw/talks/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic.md`).
 - **Cheap API bait-and-switch & agent blocking (2026-11-17, 2026-11-21)**: Unverified $0.30/MTok APIs silently route to smaller MoEs (`raw/talks/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic.md`); `gpt-6.2-astra` blocked 2 hours into a task asking an unanswerable internal filename (`raw/articles/2026-11-17-gpt6-2-astra-and-gpt6-2-sol.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md)
+- [Contextual Retrieval and Hybrid RAG](../concepts/contextual-retrieval-and-rag.md)
+- [Production LLM Ops, Weak Supervision, and Serving Postmortems](../playbooks/production-llm-and-ml-ops.md)

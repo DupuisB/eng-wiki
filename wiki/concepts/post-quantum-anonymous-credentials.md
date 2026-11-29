@@ -13,3 +13,8 @@ sources:
 
 ## Tensions & Trade-offs
 - **Post-quantum adaptability vs. proof size (2026-11-06)**: VOLEitH+UOV decouples parameter tuning from protocol design at the cost of multi-KB proofs and 46.6 KB cached public keys (`raw/articles/2026-11-06-the-post-quantum-future-of-web-privacy.md`).
+
+## Related Pages
+- [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
+- [Agent Intermediation, Identity, Token Fraud, and Spend Caps](../concepts/agent-intermediation-and-identity.md)
+- [Cloud IAM Delegation and Security ChatOps](../concepts/cloud-iam-and-security-chatops.md)

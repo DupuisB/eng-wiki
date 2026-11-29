@@ -23,3 +23,9 @@ Benchmarked on Intel Core2 Q6600 (`raw/articles/2012-09-10-are-volatile-reads-re
 ## Fair vs. Unfair Locking & Hidden `glibc` Locks
 - **Java `ReentrantLock`**: Unfair locks starve threads (~1 in 5 runs execute completely serially) at **~545 ns/op**. Fair AQS/CLH locks eliminate starvation but jump **~60×** to **32 µs/op** (**~200×** slower than `volatile`)—reserve fair locks for long critical sections (`raw/articles/2012-09-10-highly-contended-and-fair-locking-in-java.md`).
 - **`glibc` `random()` Parallel Slowdown**: POSIX.1c wraps `random()` in `__libc_lock_lock` (`futex`). On 4 cores, `random()` triggered **16M context switches** and **46.8M futex syscalls** (`< 7 s` on 1 thread $\to$ massive slowdown on 4); switching to per-thread `random_r()` cut context switches to **572** (`raw/articles/2014-12-06-make-your-program-slower-with-threads.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Intel TSX Hardware Lock Elision and RTM](../concepts/intel-tsx-lock-elision-and-rtm.md)
+- [Continuous Profiling Across Python, PHP, JVM, and Go](../concepts/continuous-profiling-runtimes.md)
+- [Rust Systems Engineering, Thread-per-Core, and Edge Workloads](../concepts/rust-systems-and-edge-workloads.md)

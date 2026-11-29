@@ -32,3 +32,9 @@ Standard chunking destroys local context (e.g., *"revenue grew by 3%"* without c
 
 ## Tensions & Trade-offs
 - **Reranking depth vs. runtime latency (2024-09-19)**: Reranking 150 candidates and passing top-20 (outperforming top-10/top-5) maximizes recall at higher runtime API cost and latency; generic document summaries prepended to chunks yielded minimal gains (`raw/articles/2024-09-19-introducing-contextual-retrieval.md`).
+
+## Related Pages
+- [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](../guides/applied-ml-recsys-and-evaluation.md)
+- [Search Query Matching, Semantic IDs, and LLM-Augmented Retrieval](../concepts/search-query-matching-and-retrieval.md)
+- [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
+- [Hallucination Detection and Abstractive Summary Evaluation](../concepts/hallucination-detection-and-summary-eval.md)

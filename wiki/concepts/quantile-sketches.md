@@ -30,3 +30,9 @@ To achieve **scale-invariant relative-error guarantees** ($\alpha$) with lossles
 ## Tensions & Trade-offs
 - **Rank-error vs. relative-error guarantees (2019-09-23)**: Rank-error sketches waste memory maintaining excessive precision in dense, low-latency regions while failing on sparse tails. Relative-error sketches (DDSketch, HDR Histogram) adapt error to output scale, but memory scales with $\log(\text{max}/\text{min})$ rather than strictly with $1/\varepsilon$, requiring bounded or dynamically indexed bucket ranges (`raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md`).
 - **Accuracy vs. memory footprint (2019-09-23)**: Tightening $\alpha$ shrinks bucket width and increases bucket count linearly with $1/\alpha$; tuning GK to match DDSketch's $p_{99}$ accuracy requires a memory footprint too large for distributed agent pre-aggregation (`raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md`).
+
+## Related Pages
+- [Guide: Runtimes, Hardware Performance, & Observability](../guides/systems-performance-and-observability.md)
+- [Observability Statistics, Algorithmic Alerting, and Semantic Translation](../concepts/observability-statistics-and-semantics.md)
+- [High-Scale Data Visualization (DDSketch Heatmaps and SwiftUI DogGraphs)](../concepts/high-scale-data-visualization.md)
+- [Tail Latency and Queuing Dynamics](../concepts/tail-latency-and-queuing-dynamics.md)

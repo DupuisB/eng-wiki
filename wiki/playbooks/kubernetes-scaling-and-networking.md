@@ -29,3 +29,9 @@ sources:
 
 ## Tensions & Trade-offs
 - **Standalone HTTP KSM vs. embedded Go library (2021-10-15)**: Embedding eliminates serialization bottlenecks at scale, requiring the Agent runner to support long-running stateful threads (`raw/articles/2021-10-15-our-journey-taking-kubernetes-state-metrics-to-the-next-level.md`).
+
+## Related Pages
+- [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
+- [Gossip/CRDT State Synchronization and Lazy Overlay Routing](../concepts/gossip-crdt-state-synchronization.md)
+- [Tail Latency and Queuing Dynamics](../concepts/tail-latency-and-queuing-dynamics.md)
+- [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)

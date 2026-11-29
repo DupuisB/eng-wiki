@@ -52,3 +52,10 @@ Glean applies a two-step selection rule (`raw/talks/2026-11-27-stop-paying-llm-p
 ## Tensions & Trade-offs
 - **Architectural simplicity vs. latency (2026-11-27)**: Integrating a specialized decision model into expert routing added significant infrastructure complexity, which Glean accepted only because the ~8× latency win was critical to user experience (`raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md`).
 - **Peak accuracy vs. taxonomy agility (2026-11-27)**: Fine-tuned open models (e.g., fine-tuned Llama) still hold a ~10% quality edge over zero-training decision models on static classification tasks, but lose whenever label definitions change frequently (`raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md`).
+
+## Related Pages
+- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
+- [Local AI Inference, Model Economics, and Architectures](../concepts/local-ai-and-frontier-model-economics.md)
+- [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
+- [Applied ML System Design Patterns and Heuristics-First Baselines](../playbooks/ml-system-design-patterns.md)
