@@ -14,6 +14,50 @@ sources:
     type: rss
     url: https://simonwillison.net/atom/everything/
     tier: 1
+    min_words: 400
+    exclude_patterns:
+      - '(?i)\bweeknotes\b'
+      - '(?i)^quoting\b'
+      - '(?i)^(?:datasette|llm|sqlite-utils)-[a-z0-9-]+\s+\d+\.\d+'
+      - '(?i)\b(release notes|released)\b'
+
+  - name: Eugene Yan
+    type: rss
+    url: https://eugeneyan.com/rss/
+    tier: 1
+    min_words: 400
+
+  - name: Hamel Husain
+    type: rss
+    url: https://hamel.dev/index.xml
+    tier: 1
+    min_words: 400
+
+  - name: Drew Breunig
+    type: rss
+    url: https://www.dbreunig.com/feed.xml
+    tier: 1
+    min_words: 400
+
+  - name: Marc Brooker
+    type: rss
+    url: https://brooker.co.za/blog/atom.xml
+    tier: 1
+    min_words: 400
+
+  - name: Jepsen
+    type: rss
+    url: https://jepsen.io/blog.rss
+    tier: 1
+    min_words: 400
+    exclude_patterns:
+      - '^Jepsen \d+\.\d+'
+
+  - name: Fly.io Blog
+    type: rss
+    url: https://fly.io/blog/feed.xml
+    tier: 2
+    min_words: 400
 
   - name: Cloudflare Blog
     type: rss

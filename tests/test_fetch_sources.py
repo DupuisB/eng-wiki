@@ -29,16 +29,28 @@ def test_seeded_sources_yaml_is_valid() -> None:
     sources_path = Path(__file__).resolve().parent.parent / "sources.yaml"
     sources = fetch_sources.load_sources(sources_path)
     names = {s["name"] for s in sources}
-    assert len(sources) == 5
-    assert "AI Engineer" in names
-    assert "Anthropic Engineering" in names
-    assert "Cloudflare Blog" in names
-    assert "Datadog Engineering" in names
-    assert "Simon Willison" in names
+    assert len(sources) == 11
+    expected_names = {
+        "AI Engineer",
+        "Anthropic Engineering",
+        "Cloudflare Blog",
+        "Datadog Engineering",
+        "Drew Breunig",
+        "Eugene Yan",
+        "Fly.io Blog",
+        "Hamel Husain",
+        "Jepsen",
+        "Marc Brooker",
+        "Simon Willison",
+    }
+    assert names == expected_names
     yt_sources = [s for s in sources if s["type"] == "youtube_channel"]
     assert len(yt_sources) == 1
     assert yt_sources[0]["channel_id"] == "UCLKPca3kwwd-B59HNr-_lvA"
     assert yt_sources[0]["handle"] == "@aiDotEngineer"
+    by_name = {s["name"]: s for s in sources}
+    assert by_name["Simon Willison"]["exclude_patterns"]
+    assert by_name["Jepsen"]["exclude_patterns"]
 
 
 def test_format_frontmatter_handles_special_chars() -> None:
@@ -100,9 +112,10 @@ def test_run_ingest_deduplicates_via_state_json(tmp_path: Path, monkeypatch) -> 
         ]
     )
 
+    long_markdown = " ".join(["queue"] * 420)
     monkeypatch.setattr(fetch_sources.feedparser, "parse", lambda url: fake_feed)
     fetch_url_mock = MagicMock(return_value="<html><body><p>Queue details.</p></body></html>")
-    extract_mock = MagicMock(return_value="Queue details in Markdown.")
+    extract_mock = MagicMock(return_value=long_markdown)
     monkeypatch.setattr(fetch_sources.trafilatura, "fetch_url", fetch_url_mock)
     monkeypatch.setattr(fetch_sources.trafilatura, "extract", extract_mock)
 
@@ -115,6 +128,7 @@ def test_run_ingest_deduplicates_via_state_json(tmp_path: Path, monkeypatch) -> 
     assert first == {
         "written": 1,
         "skipped_existing": 0,
+        "skipped_filter": 0,
         "skipped_unavailable": 0,
         "errors": 0,
     }
@@ -129,7 +143,7 @@ def test_run_ingest_deduplicates_via_state_json(tmp_path: Path, monkeypatch) -> 
         "source": "Example Blog",
         "tier": 2,
     }
-    assert body.strip() == "Queue details in Markdown."
+    assert body.strip() == long_markdown
 
     state = json.loads(state_path.read_text(encoding="utf-8"))
     assert "post-1" in state["processed"]
@@ -144,6 +158,7 @@ def test_run_ingest_deduplicates_via_state_json(tmp_path: Path, monkeypatch) -> 
     assert second == {
         "written": 0,
         "skipped_existing": 1,
+        "skipped_filter": 0,
         "skipped_unavailable": 0,
         "errors": 0,
     }
@@ -205,6 +220,7 @@ def test_run_ingest_handles_missing_youtube_transcript_gracefully(
     assert counts == {
         "written": 1,
         "skipped_existing": 0,
+        "skipped_filter": 0,
         "skipped_unavailable": 1,
         "errors": 0,
     }
@@ -277,3 +293,177 @@ def test_backfill_uses_yt_dlp_flat_extraction(tmp_path: Path, monkeypatch) -> No
     assert captured_opts["skip_download"] is True
     assert counts["written"] == 1
     assert (output_dir / "talks" / "2025-05-01-backfilled-keynote.md").exists()
+
+
+def test_run_ingest_filters_by_min_words_and_records_state(tmp_path: Path, monkeypatch) -> None:
+    sources_path = _write_sources(
+        tmp_path / "sources.yaml",
+        [
+            {
+                "name": "Example Blog",
+                "type": "rss",
+                "url": "https://example.com/rss.xml",
+                "tier": 1,
+                "min_words": 10,
+            }
+        ],
+    )
+    state_path = tmp_path / "state.json"
+    output_dir = tmp_path / "raw"
+
+    fake_feed = SimpleNamespace(
+        entries=[
+            {
+                "id": "short-1",
+                "title": "Too Short Post",
+                "link": "https://example.com/short",
+                "published_parsed": time.strptime("2026-11-01", "%Y-%m-%d"),
+            },
+            {
+                "id": "long-1",
+                "title": "Deep Dive Post",
+                "link": "https://example.com/deep-dive",
+                "published_parsed": time.strptime("2026-11-02", "%Y-%m-%d"),
+            },
+        ]
+    )
+    monkeypatch.setattr(fetch_sources.feedparser, "parse", lambda url: fake_feed)
+    fetch_url_mock = MagicMock(return_value="<html></html>")
+    extract_mock = MagicMock(
+        side_effect=[
+            "Just five words here total.",
+            "This article has more than ten words so it should pass the filter cleanly.",
+        ]
+    )
+    monkeypatch.setattr(fetch_sources.trafilatura, "fetch_url", fetch_url_mock)
+    monkeypatch.setattr(fetch_sources.trafilatura, "extract", extract_mock)
+
+    first = fetch_sources.run_ingest(
+        sources_path=sources_path,
+        state_path=state_path,
+        output_dir=output_dir,
+        delay_range=(0.0, 0.0),
+    )
+    assert first == {
+        "written": 1,
+        "skipped_existing": 0,
+        "skipped_filter": 1,
+        "skipped_unavailable": 0,
+        "errors": 0,
+    }
+    assert not (output_dir / "articles" / "2026-11-01-too-short-post.md").exists()
+    assert (output_dir / "articles" / "2026-11-02-deep-dive-post.md").exists()
+
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    assert state["processed"]["short-1"]["status"] == "skipped_filter"
+    assert state["processed"]["short-1"]["url"] == "https://example.com/short"
+
+    # Second run skips both without re-fetching
+    second = fetch_sources.run_ingest(
+        sources_path=sources_path,
+        state_path=state_path,
+        output_dir=output_dir,
+        delay_range=(0.0, 0.0),
+    )
+    assert second == {
+        "written": 0,
+        "skipped_existing": 2,
+        "skipped_filter": 0,
+        "skipped_unavailable": 0,
+        "errors": 0,
+    }
+    assert fetch_url_mock.call_count == 2
+
+
+def test_run_ingest_filters_by_include_and_exclude_patterns(tmp_path: Path, monkeypatch) -> None:
+    sources_path = _write_sources(
+        tmp_path / "sources.yaml",
+        [
+            {
+                "name": "Filtered Blog",
+                "type": "rss",
+                "url": "https://example.com/rss.xml",
+                "tier": 1,
+                "min_words": 0,
+                "include_patterns": [r"(?i)eval|consensus", r"/deep/"],
+                "exclude_patterns": [r"(?i)weeknotes", r"release-\d+"],
+            }
+        ],
+    )
+    state_path = tmp_path / "state.json"
+    output_dir = tmp_path / "raw"
+
+    fake_feed = SimpleNamespace(
+        entries=[
+            {
+                "id": "keep-title",
+                "title": "Production Eval Pipelines",
+                "link": "https://example.com/prod-evals",
+                "published_parsed": time.strptime("2026-11-01", "%Y-%m-%d"),
+            },
+            {
+                "id": "keep-url",
+                "title": "Raft Notes",
+                "link": "https://example.com/deep/raft",
+                "published_parsed": time.strptime("2026-11-02", "%Y-%m-%d"),
+            },
+            {
+                "id": "drop-include",
+                "title": "Random Thoughts",
+                "link": "https://example.com/random",
+                "published_parsed": time.strptime("2026-11-03", "%Y-%m-%d"),
+            },
+            {
+                "id": "drop-exclude-title",
+                "title": "Weeknotes on Eval Tooling",
+                "link": "https://example.com/weeknotes",
+                "published_parsed": time.strptime("2026-11-04", "%Y-%m-%d"),
+            },
+            {
+                "id": "drop-exclude-url",
+                "title": "Consensus Engine",
+                "link": "https://example.com/release-12",
+                "published_parsed": time.strptime("2026-11-05", "%Y-%m-%d"),
+            },
+        ]
+    )
+    monkeypatch.setattr(fetch_sources.feedparser, "parse", lambda url: fake_feed)
+    fetch_url_mock = MagicMock(return_value="<html></html>")
+    extract_mock = MagicMock(return_value="Valid body.")
+    monkeypatch.setattr(fetch_sources.trafilatura, "fetch_url", fetch_url_mock)
+    monkeypatch.setattr(fetch_sources.trafilatura, "extract", extract_mock)
+
+    counts = fetch_sources.run_ingest(
+        sources_path=sources_path,
+        state_path=state_path,
+        output_dir=output_dir,
+        delay_range=(0.0, 0.0),
+    )
+    assert counts == {
+        "written": 2,
+        "skipped_existing": 0,
+        "skipped_filter": 3,
+        "skipped_unavailable": 0,
+        "errors": 0,
+    }
+    assert fetch_url_mock.call_count == 2
+
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    for filtered_id in ("drop-include", "drop-exclude-title", "drop-exclude-url"):
+        assert state["processed"][filtered_id]["status"] == "skipped_filter"
+
+    # Re-running does not re-fetch filtered or written items
+    second = fetch_sources.run_ingest(
+        sources_path=sources_path,
+        state_path=state_path,
+        output_dir=output_dir,
+        delay_range=(0.0, 0.0),
+    )
+    assert second == {
+        "written": 0,
+        "skipped_existing": 5,
+        "skipped_filter": 0,
+        "skipped_unavailable": 0,
+        "errors": 0,
+    }
+    assert fetch_url_mock.call_count == 2

@@ -27,6 +27,7 @@ logger = logging.getLogger(__name__)
 
 YOUTUBE_ATOM_URL = "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
 DEFAULT_DELAY_RANGE = (1.5, 4.0)
+DEFAULT_RSS_MIN_WORDS = 400
 
 
 def slugify(text: str, max_length: int = 80) -> str:
@@ -55,6 +56,27 @@ def load_sources(sources_path: Path) -> list[dict[str, Any]]:
             raise ValueError(f"Unsupported source type {src_type!r} for {src.get('name')!r}")
         if tier not in (1, 2):
             raise ValueError(f"Tier must be 1 or 2 for {src.get('name')!r}, got {tier!r}")
+        min_words = src.get("min_words")
+        if min_words is not None and (
+            isinstance(min_words, bool) or not isinstance(min_words, int) or min_words < 0
+        ):
+            raise ValueError(
+                f"min_words must be a non-negative integer for {src.get('name')!r}, "
+                f"got {min_words!r}"
+            )
+        for key in ("include_patterns", "exclude_patterns"):
+            patterns = src.get(key)
+            if patterns is None:
+                continue
+            if not isinstance(patterns, list) or not all(isinstance(p, str) for p in patterns):
+                raise ValueError(f"{key} must be a list of regex strings for {src.get('name')!r}")
+            for pat in patterns:
+                try:
+                    re.compile(pat)
+                except re.error as exc:
+                    raise ValueError(
+                        f"Invalid regex {pat!r} in {key} for {src.get('name')!r}: {exc}"
+                    ) from exc
         validated.append(src)
     return validated
 
@@ -102,6 +124,42 @@ def mark_processed(
         "path": str(path).replace("\\", "/"),
         "fetched_at": datetime.now(UTC).isoformat(),
     }
+
+
+def mark_filtered(
+    state: dict[str, Any],
+    item_id: str,
+    url: str,
+    title: str,
+    source: str,
+    reason: str,
+) -> None:
+    """Record a pre-ingestion filtered item in state so it is not re-fetched."""
+    state.setdefault("processed", {})[item_id] = {
+        "url": url,
+        "title": title,
+        "source": source,
+        "status": "skipped_filter",
+        "reason": reason,
+        "filtered_at": datetime.now(UTC).isoformat(),
+    }
+
+
+def passes_pattern_filters(
+    title: str,
+    url: str,
+    include_patterns: list[str] | None = None,
+    exclude_patterns: list[str] | None = None,
+) -> tuple[bool, str | None]:
+    """Check whether title + URL satisfy optional include and exclude regex filters."""
+    target = f"{title} {url}"
+    if include_patterns and not any(re.search(pat, target) for pat in include_patterns):
+        return False, "include_patterns"
+    if exclude_patterns:
+        for pat in exclude_patterns:
+            if re.search(pat, target):
+                return False, f"exclude_patterns:{pat}"
+    return True, None
 
 
 def format_frontmatter(
@@ -371,6 +429,7 @@ def run_ingest(
     counts = {
         "written": 0,
         "skipped_existing": 0,
+        "skipped_filter": 0,
         "skipped_unavailable": 0,
         "errors": 0,
     }
@@ -381,6 +440,15 @@ def run_ingest(
         source_name = source["name"]
         source_type = source["type"]
         tier = int(source["tier"])
+        include_patterns: list[str] = source.get("include_patterns") or []
+        exclude_patterns: list[str] = source.get("exclude_patterns") or []
+        raw_min_words = source.get("min_words")
+        if raw_min_words is not None:
+            min_words = int(raw_min_words)
+        elif source_type == "rss":
+            min_words = DEFAULT_RSS_MIN_WORDS
+        else:
+            min_words = 0
 
         try:
             if source_type == "youtube_channel":
@@ -421,6 +489,27 @@ def run_ingest(
                 counts["skipped_existing"] += 1
                 continue
 
+            passes, filter_reason = passes_pattern_filters(
+                title=title,
+                url=url,
+                include_patterns=include_patterns,
+                exclude_patterns=exclude_patterns,
+            )
+            if not passes:
+                logger.info("Filtered (%s): %s (%s)", filter_reason, title, url)
+                if not dry_run:
+                    mark_filtered(
+                        state=state,
+                        item_id=item_id,
+                        url=url,
+                        title=title,
+                        source=source_name,
+                        reason=filter_reason or "pattern_filter",
+                    )
+                    save_state(state_path, state)
+                counts["skipped_filter"] += 1
+                continue
+
             if dry_run:
                 logger.info("[dry-run] Would ingest %s (%s)", title, url)
                 counts["written"] += 1
@@ -442,6 +531,27 @@ def run_ingest(
 
             if body is None:
                 counts["skipped_unavailable"] += 1
+                continue
+
+            word_count = len(body.split())
+            if min_words > 0 and word_count < min_words:
+                logger.info(
+                    "Filtered (min_words=%d < %d): %s (%s)",
+                    word_count,
+                    min_words,
+                    title,
+                    url,
+                )
+                mark_filtered(
+                    state=state,
+                    item_id=item_id,
+                    url=url,
+                    title=title,
+                    source=source_name,
+                    reason=f"min_words:{word_count}<{min_words}",
+                )
+                save_state(state_path, state)
+                counts["skipped_filter"] += 1
                 continue
 
             written_path = write_raw_document(
@@ -527,9 +637,10 @@ def main(argv: list[str] | None = None) -> int:
         dry_run=args.dry_run,
     )
     logger.info(
-        "Done: written=%d skipped_existing=%d skipped_unavailable=%d errors=%d",
+        "Done: written=%d skipped_existing=%d skipped_filter=%d skipped_unavailable=%d errors=%d",
         counts["written"],
         counts["skipped_existing"],
+        counts["skipped_filter"],
         counts["skipped_unavailable"],
         counts["errors"],
     )
