@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import type { DefaultTheme } from 'vitepress'
+import { parse as parseYaml } from 'yaml'
 
 export type Confidence = 'high' | 'medium' | 'low'
 export type Category = 'guides' | 'playbooks' | 'concepts' | 'watchlist'
@@ -46,50 +47,45 @@ export function parseFrontmatter(content: string): {
   lastVerified: string
   sources: string[]
 } {
-  const match = content.match(/^---\r?\n([\s\S]*?)\r?\n---/)
+  const fallback = {
+    topic: 'Untitled',
+    confidence: 'low' as Confidence,
+    lastVerified: '',
+    sources: [] as string[],
+  }
+  const match = content.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)
   if (!match) {
-    return {
-      topic: 'Untitled',
-      confidence: 'low',
-      lastVerified: '',
-      sources: [],
-    }
+    return fallback
   }
 
-  const raw = match[1]
-  let topic = 'Untitled'
-  let confidence: Confidence = 'low'
+  let parsed: unknown
+  try {
+    parsed = parseYaml(match[1])
+  } catch {
+    return fallback
+  }
+
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    return fallback
+  }
+
+  const record = parsed as Record<string, unknown>
+  const topic =
+    typeof record.topic === 'string' && record.topic.trim() ? record.topic.trim() : 'Untitled'
+  const rawConf = record.confidence
+  const confidence: Confidence =
+    rawConf === 'high' || rawConf === 'medium' || rawConf === 'low' ? rawConf : 'low'
+
   let lastVerified = ''
-  const sources: string[] = []
-  let inSources = false
-
-  for (const line of raw.split(/\r?\n/)) {
-    if (inSources) {
-      const itemMatch = line.match(/^\s+-\s+(.+)$/)
-      if (itemMatch) {
-        sources.push(itemMatch[1].trim().replace(/^['"]|['"]$/g, ''))
-        continue
-      }
-      if (/^\S/.test(line)) {
-        inSources = false
-      }
-    }
-
-    const kvMatch = line.match(/^([a-zA-Z_][a-zA-Z0-9_]*):\s*(.*)$/)
-    if (!kvMatch) continue
-
-    const [, key, rawVal] = kvMatch
-    const val = rawVal.trim().replace(/^['"]|['"]$/g, '')
-
-    if (key === 'topic') topic = val
-    else if (key === 'confidence' && (val === 'high' || val === 'medium' || val === 'low')) {
-      confidence = val
-    } else if (key === 'last_verified') {
-      lastVerified = val
-    } else if (key === 'sources') {
-      inSources = true
-    }
+  if (typeof record.last_verified === 'string') {
+    lastVerified = record.last_verified.trim()
+  } else if (record.last_verified instanceof Date) {
+    lastVerified = record.last_verified.toISOString().slice(0, 10)
   }
+
+  const sources = Array.isArray(record.sources)
+    ? record.sources.filter((s): s is string => typeof s === 'string').map((s) => s.trim())
+    : []
 
   return { topic, confidence, lastVerified, sources }
 }

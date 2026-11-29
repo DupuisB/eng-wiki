@@ -14,6 +14,8 @@ const meta = computed(() => frontmatter.value?._wikiMeta as
     }
   | undefined)
 
+const GITHUB_RAW_BASE = 'https://github.com/DupuisB/eng-wiki/blob/main/'
+
 const categoryLabel: Record<string, string> = {
   guides: 'Synthesis Guide',
   playbooks: 'Playbook',
@@ -39,7 +41,11 @@ const categoryLabel: Record<string, string> = {
       </summary>
       <ul class="wiki-sources-list">
         <li v-for="src in meta.sources" :key="src">
-          <code>{{ src }}</code>
+          <a
+            :href="`${GITHUB_RAW_BASE}${src}`"
+            target="_blank"
+            rel="noopener noreferrer"
+          ><code>{{ src }}</code></a>
         </li>
       </ul>
     </details>
