@@ -53,7 +53,7 @@ Because agents are stochastic and interact with messy environments, evaluating t
 
 For rigorous agent and safety testing—including multi-turn degradation and infrastructure noise—start with [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md). For day-to-day AI product iteration, nothing beats reading real traces, categorizing failure modes by hand before automating judges, and checking judge accuracy on both true positives and true negatives; that workflow is laid out in [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md). *(Source: `raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md`.)*
 
-Finally, because this field moves fast and not every bold claim holds up under scrutiny, we keep fast-moving signals—such as models noticing they are inside an eval (`BrowseComp`), early AI-built browser/server runtimes, and contested capability limits—quarantined in [Watchlist: Open Signals & Contested Claims](../watchlist/ai-eval-and-model-risks.md) on a 60-day verification clock.
+Finally, because this field moves fast and not every bold claim holds up under scrutiny, we keep fast-moving signals quarantined on a 60-day verification clock: [Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md), [Contested AI Math Proofs](../watchlist/contested-ai-math-proofs.md), and [Early AI-Built Runtimes & Capability Limiting](../watchlist/early-ai-built-runtimes.md).
 
 ## Where This Track Connects Next
 

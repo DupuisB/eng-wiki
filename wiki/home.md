@@ -11,7 +11,7 @@ Everything we ingest and synthesize is anchored on our **[16 Focus Pillars](pill
 Because humans and AI agents read very differently, this site is intentionally built in **two layers**:
 
 - **Start here with the six Synthesis Guides** below. They are written as readable narratives—focused on intuition, real-world failure stories, and how ideas fit together—so you can get oriented over a cup of coffee before diving into the weeds.
-- **Drop into the Reference Layer** whenever you need exact numbers, formulas, or runbooks. Every [Playbook](playbooks/agentic-coding-and-migrations.md), [Concept](concepts/metastable-failures-in-distributed-systems.md), and [Watchlist](watchlist/ai-eval-and-model-risks.md) page is deliberately tight and mechanism-dense, with verified citations back to the immutable primary sources in `raw/`.
+- **Drop into the Reference Layer** whenever you need exact numbers, formulas, or runbooks. Every [Playbook](playbooks/agentic-coding-and-migrations.md), [Concept](concepts/metastable-failures-in-distributed-systems.md), and [Watchlist](watchlist/eval-awareness-and-contamination.md) page is deliberately tight and mechanism-dense, with verified citations back to the immutable primary sources in `raw/`.
 
 ## Six Ways Into the Wiki
 
@@ -26,4 +26,4 @@ Not sure where to start? Pick the problem currently on your desk:
 
 ## Browse Deeper
 
-If you already know the exact topic you want, press **⌘K / Ctrl+K** to search locally across every page, inspect our [16 Focus Pillars & Coverage Map](pillars.md) to see where coverage is strong and where gaps remain, browse the [Full Catalog](index.md) for one-line summaries of all 90 pages, or check recent ingestion and synthesis passes in the [Knowledge Log](log.md).
+If you already know the exact topic you want, press **⌘K / Ctrl+K** to search locally across every page, inspect our [16 Focus Pillars & Coverage Map](pillars.md) to see where coverage is strong and where gaps remain, browse the [Full Catalog](index.md) for one-line summaries of every page, or check recent ingestion and synthesis passes in the [Knowledge Log](log.md).

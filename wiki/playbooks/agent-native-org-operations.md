@@ -31,5 +31,5 @@ sources:
 ## Related Pages
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
-- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)
+- [Engineering Org Scaling, Self-Serve Analytics, and DevEx](../playbooks/engineering-org-scaling-and-devex.md)
 - [AI Trust Calibration and Defensive UX](../concepts/ai-trust-calibration-ux.md)

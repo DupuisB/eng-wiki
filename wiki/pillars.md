@@ -51,7 +51,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Compaction-loss benchmarks across long-horizon coding sessions (>100k tokens).
 
 ### 5. Current agent capabilities & hard limitations — **Strong**
-- **Covered by**: [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md), [Hallucination Detection and Abstractive Summary Evaluation](concepts/hallucination-detection-and-summary-eval.md), [Watchlist: Open Signals & Contested Claims](watchlist/ai-eval-and-model-risks.md).
+- **Covered by**: [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md), [Hallucination Detection and Abstractive Summary Evaluation](concepts/hallucination-detection-and-summary-eval.md), [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md).
 - **Next to hunt**: Failure taxonomies on cross-repo refactoring, stateful concurrency bugs, and long-horizon planning decay.
 
 ### 6. Designing & writing effective Skills (`SKILL.md`) and MCPs — **Strong**
@@ -59,7 +59,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries and custom MCP servers.
 
 ### 7. High-leverage tools & MCPs worth adopting — **Thin (Gap)**
-- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist: Open Signals & Contested Claims](watchlist/ai-eval-and-model-risks.md).
+- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
 - **Gaps to hunt**: Practitioner field reports comparing high-leverage MCPs vs. thin CLI wrappers, browser/code-search tooling, and 60-day watchlist graduations.
 
 ### 8. Token & cost optimization (tool comparisons, trade-offs, and ROI) — **Partial**
@@ -67,7 +67,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Gaps to hunt**: Head-to-head coding-agent cost/quality ROI benchmarks, prompt-cache hit-rate engineering, and dynamic model-routing policies.
 
 ### 9. Repo structure for agent-assisted engineering — **Partial**
-- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](playbooks/testing-ci-and-docs-automation.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
+- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
 - **Gaps to hunt**: Monorepo vs. polyrepo agent navigation benchmarks, `AGENTS.md`/`CLAUDE.md` hierarchy patterns, and module-boundary conventions that cut search turns.
 
 ### 10. Deterministic verification loops & closing the feedback loop — **Strong**
@@ -95,5 +95,5 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Gaps to hunt**: Programmatic CAD workflows (`OpenSCAD`, `CadQuery`, `Build123d`), procedural Blender/USD/Three.js generation, multi-view visual/geometric verification loops, and spatial/tolerance constraints.
 
 ### 16. Preserving human skill retention & architectural ownership — **Thin (Gap)**
-- **Covered by**: [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [System Safety, Operations Gradients, and Kind Environments](concepts/system-safety-and-operations-gradients.md), [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](playbooks/engineering-org-and-developer-experience.md).
+- **Covered by**: [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [System Safety, Operations Gradients, and Kind Environments](concepts/system-safety-and-operations-gradients.md), [Engineering Org Scaling, Self-Serve Analytics, and DevEx](playbooks/engineering-org-scaling-and-devex.md).
 - **Gaps to hunt**: Empirical studies on developer skill atrophy, deliberate-practice rituals with coding agents, architectural ownership boundaries, and junior-engineer onboarding in AI-native teams.

@@ -30,4 +30,4 @@ sources:
 - [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
 - [Agent Intermediation, Identity, Token Fraud, and Spend Caps](../concepts/agent-intermediation-and-identity.md)
 - [Software Supply Chain Security, Attestations, and AI PR Defense](../concepts/software-supply-chain-security.md)
-- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)
+- [Automated SaaS Account Auditing and Spend Control](../playbooks/automated-saas-spend-auditing.md)

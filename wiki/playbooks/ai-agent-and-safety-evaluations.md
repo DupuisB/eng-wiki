@@ -50,5 +50,5 @@ sources:
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
 - [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
-- [Watchlist — Eval Contamination, Contested AI Proofs, CA Trust, and Early Agentic Runtimes](../watchlist/ai-eval-and-model-risks.md)
+- [Watchlist — Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)

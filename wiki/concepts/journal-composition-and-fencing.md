@@ -31,4 +31,4 @@ AWS Lambda's 2014 in-memory `worker manager` lost state on host failure; redesig
 - [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
 - [Aurora DSQL Architecture](../concepts/aurora-dsql-architecture.md)
 - [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)
-- [Leaderless WAN Consensus, Distributed Query Execution, and Config Distribution](../concepts/distributed-consensus-and-query-engines.md)
+- [Leaderless WAN Consensus and Classical Consensus Bounds](../concepts/leaderless-wan-consensus.md)

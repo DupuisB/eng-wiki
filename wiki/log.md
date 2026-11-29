@@ -34,3 +34,9 @@
 ## 2026-11-29 — Human Synthesis Voice Rewrite & `wiki/home.md`
 - Rewrote all 6 synthesis guides in `wiki/guides/` in readable, senior-engineer narrative prose with intuitive mental models, real-world failure stories, clean paragraph-end `raw/` citations, and 100% (84/84) coverage of atomic pages.
 - Added narrative landing page `wiki/home.md` (mapped to `/` via VitePress `rewrites`, with `wiki/index.md` mapped to `/catalog`), updated `scripts/lint_wiki.py` to validate `wiki/home.md`, and codified the Reference Layer vs. Human Synthesis Layer distinction in `AGENTS.md` and `.agents/skills/synthesize-site/SKILL.md`.
+
+## 2026-11-29 — Audit Remediation, Single-Mechanism Splits, & Compilation State
+- Hardened `scripts/fetch_sources.py` and `scripts/fetch_url.py` with exclusive file creation (`open(..., "x")`), strict YouTube host checks, arXiv PDF-to-HTML/abs rewriting, and Jepsen `/analyses/` link following.
+- Backfilled `compilation_status` (`ingested` / `rejected_signal`) in `state.json` across all 604 archived `raw/` files and hardened `scripts/lint_wiki.py` with duplicate-source rejection, CONNECT link/reachability enforcement, and hardcoded page-count checks.
+- Fixed DDSketch $p_{99}$ relative-error wording in `wiki/concepts/quantile-sketches.md` against `raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md`.
+- Split `wiki/watchlist/ai-eval-and-model-risks.md` into 4 independent watchlist entries and split 4 multi-topic grab-bag pages (`distributed-consensus-and-query-engines.md`, `dns-and-edge-control-planes.md`, `testing-ci-and-docs-automation.md`, `engineering-org-and-developer-experience.md`) into 12 focused single-mechanism pages.

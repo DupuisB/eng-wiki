@@ -51,4 +51,4 @@ sources:
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
 - [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
-- [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](../playbooks/testing-ci-and-docs-automation.md)
+- [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](../playbooks/ci-test-impact-and-synthetics.md)

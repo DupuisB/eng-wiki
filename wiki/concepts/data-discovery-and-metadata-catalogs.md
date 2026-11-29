@@ -23,6 +23,6 @@ Data discovery is a major bottleneck: Lyft measured **25%** of data science time
 
 ## Related Pages
 - [Guide: Databases, Storage Engines, & Data Pipelines](../guides/databases-storage-and-data-pipelines.md)
-- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](../playbooks/engineering-org-and-developer-experience.md)
+- [Engineering Org Scaling, Self-Serve Analytics, and DevEx](../playbooks/engineering-org-scaling-and-devex.md)
 - [Fault-Tolerant Batch Data Pipelines](../playbooks/fault-tolerant-batch-pipelines.md)
 - [ML Feature Stores and Point-in-Time Correctness](../concepts/ml-feature-stores.md)

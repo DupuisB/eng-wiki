@@ -44,6 +44,6 @@ sources:
 
 ## Related Pages
 - [Guide: Distributed Systems & Operational Resilience](../guides/distributed-systems-and-resilience.md)
-- [Leaderless WAN Consensus, Distributed Query Execution, and Config Distribution](../concepts/distributed-consensus-and-query-engines.md)
+- [Leaderless WAN Consensus and Classical Consensus Bounds](../concepts/leaderless-wan-consensus.md)
 - [Distributed Coordination Bounds and Physical Clocks](../concepts/distributed-coordination-bounds-and-leases.md)
 - [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)

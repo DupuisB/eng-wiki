@@ -1,6 +1,6 @@
 # Engineering Knowledge Index
 
-Start with the **6 Domain Synthesis Guides** below for overarching mental models, recurring invariants, and curated reading paths across all 84 atomic pages, or jump directly into **Playbooks**, **Concepts**, and the **Watchlist**.
+Start with the **6 Domain Synthesis Guides** below for overarching mental models, recurring invariants, and curated reading paths across all atomic pages, or jump directly into **Playbooks**, **Concepts**, and the **Watchlist**.
 
 ## Synthesis Guides
 - [Guide: Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md): Brain/session/hands decoupling, external verification oracles, OS/VM containment, bounded decision models, software factories, and agent evals.
@@ -30,10 +30,14 @@ Start with the **6 Domain Synthesis Guides** below for overarching mental models
 - [Data Discovery Platforms and Metadata Catalogs](concepts/data-discovery-and-metadata-catalogs.md): Query-log usage ranking and OSS trade-offs across `DataHub`, `Amundsen`, `Metacat`, `Marquez`, and `Atlas`.
 - [Database Locality and Key Design](concepts/database-locality-and-key-design.md): Temporal-spatial locality, forward vs. reverse scan asymmetry, and keyed-hash `UUIDv7` (`unix_ts_ms ^ H(id, ...)`).
 - [Database Scalability, Coordination Avoidance, and Sharding](concepts/database-scalability-and-sharding.md): 4-tier coordination spectrum, 2PC $s/k$ cliff, Zipf/false-sharing skew, $\sim\sqrt{N}$ multi-tenancy, `MemDS`, and graph OLTP benchmarks.
-- [Distributed Consensus, Query Execution, and Config Distribution](concepts/distributed-consensus-and-query-engines.md): QuePaxa, `datafusion-distributed`, RocksDB/S3/Kafka config, Ben-Or/VR/NB-AC bounds, `Physalia`, and Spark SMJ vs. BHJ.
+- [Distributed Query Execution and Join Cost Models](concepts/distributed-query-execution.md): `datafusion-distributed` physical-plan stages over Arrow Flight (up to 10× faster) and Spark SMJ vs. BHJ I/O cost model.
+- [Leaderless WAN Consensus and Classical Consensus Bounds](concepts/leaderless-wan-consensus.md): QuePaxa (>95% 1 RTT fast path), Ben-Or, Viewstamped Replication, $\Diamond W$ NB-AC bounds, `Physalia`, and Paxos prose bugs.
+- [Static-Stability Configuration Distribution](concepts/static-stability-config-distribution.md): `context-publisher` local RocksDB fed by always-exercised S3 snapshots and Kafka updates (<1 ms reads).
 - [Distributed Consistency and Tradeoff Models](concepts/distributed-consistency-and-tradeoff-models.md): CAP vs. client availability, PACELC/PADELD, Harvest & Yield, and the 2007–2025 Dynamo $\to$ DynamoDB $\to$ DSQL shift.
 - [Distributed Coordination Bounds and Physical Clocks](concepts/distributed-coordination-bounds-and-leases.md): Common Knowledge / $\epsilon$-Coordinated Attack, 2PC $2(n-1)$ bound, clock-skewed leases, optimistic vs. pessimistic, and `clock-bound`.
-- [DNS Control Planes, Synthetic Probing, and Git Serving at Scale](concepts/dns-and-edge-control-planes.md): Targeted DNS zone builds, `Flamingo`, `gitretriever`, `Scion`, Quad9 blocking, and DNS MX/TLS migration traps.
+- [Git Serving and Source Control at Agent Scale](concepts/git-serving-at-agent-scale.md): `gitretriever` coordination-free Git mirroring (20× traffic) and Anthropic `Scion`+`Antique` (>30k merges/day, >99% cache hit).
+- [Synthetic Edge Probing and SLO Burn-Rate Gating](concepts/synthetic-edge-probing.md): Cloudflare `Flamingo` bare-metal Rust synthetic runner (hundreds of millions of probes/day) gating canary rollouts.
+- [Targeted DNS Zone Builds and DNS Failure Modes](concepts/targeted-dns-zone-builds.md): Cloudflare Targeted Build Planner (-85% memory, 12× lower p99), `Quad9` France blocking, and DNS MX/TLS migration traps.
 - [.NET Continuous Profiler Architecture and CLR Pitfalls](concepts/dotnet-continuous-profiler.md): In-process native `ICorProfilerCallback` multiplexing, `AllocationTick` patching, and PID-sampled contention.
 - [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md): Persistent Linux microVMs with pre-warmed base image, inside-out orchestration, ~1 s checkpoints, and "One Agent, One Sprite" swarms.
 - [eBPF Runtime Security Monitoring and Kernel Hardening](concepts/ebpf-runtime-security-monitoring.md): In-kernel approvers/discarders, `ebpf-manager` hardening, Dirty Pipe `runC` escapes, and NFS `statvfs` hangs.
@@ -85,7 +89,12 @@ Start with the **6 Domain Synthesis Guides** below for overarching mental models
 - [Applied ML System Design Patterns and Heuristics-First Baselines](playbooks/ml-system-design-patterns.md): 99%-recall heuristics before ML, Snorkel/SEALS weak supervision, cascades, MBCs, and 100:1 easy:hard negatives.
 - [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md): Arrow IPC streaming, SQL-aggregated D3 charts, `#chart=` URL fragment state, and `datasette-agent` integration.
 - [Distributed System Design Review (CALISDO & Logical Redundancy)](playbooks/distributed-system-design-review-calisdo.md): CALISDO architecture review checklist paired with infrastructure, software, and logical/poison-pill redundancy.
-- [Engineering Org Scaling, Self-Serve Analytics, IT Automation, and OSS Sustainability](playbooks/engineering-org-and-developer-experience.md): Hub-and-spoke analytics, DevEx ROI, `CLM`, end-to-end DS, AICE hiring, WBR metrics, and 1,300 core-hr breakeven.
+- [Automated SaaS Account Auditing and Spend Control](playbooks/automated-saas-spend-auditing.md): `Clarity`/`CLM` Workday+SAML+API pipeline auto-deactivating inactive SaaS seats with seconds-fast role restoration.
+- [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md): Ruby VM C-ext test impact (-50% CI), non-blocking Synthetics E2E migration, and Dockerized notebook checks.
+- [Developer Tooling, Local Caching, and Support Sandboxes](playbooks/dev-tooling-caching-and-sandboxes.md): Homebrew `DBM` vs. `SQLite3`/`pstore`, Python Protobuf `cpp` framing, Vagrant/Terraform sandboxes, and RUM UX telemetry.
+- [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md): `Vale` CI prose linting (200:1 writer ratio), `DRUIDS` code-first design system, and `scaffold-docs` human mental-model docs.
+- [Engineering Org Scaling, Self-Serve Analytics, and DevEx](playbooks/engineering-org-scaling-and-devex.md): Hub-and-spoke analytics, DevEx ROI, end-to-end DS, AICE hiring, WBR metrics, and 1,300 core-hr breakeven.
+- [OSS Sustainability Under AI PR Floods](playbooks/oss-sustainability-and-ai-prs.md): Vite Ecosystem Fund ($1M) dependency grants and maintainer stipends countering uninvested AI-authored PRs.
 - [Fault-Tolerant Batch Data Pipelines](playbooks/fault-tolerant-batch-pipelines.md): Ephemeral per-pipeline clusters, S3 checkpointing, Kafka sharding, Airflow period-end semantics, `Sputnik`, and swim lanes.
 - [Incremental Deployments, Crash-vs-Continue, and Blast-Radius Control](playbooks/incremental-deployments-and-blast-radius.md): Bake-time traps, stateful rollback impossibility, crash-vs-continue framework, and 17-wave CVE-2026-99999 reboots.
 - [Kubernetes Job Overhead, KSM Scaling, and Network Latency Debugging](playbooks/kubernetes-scaling-and-networking.md): K8s bin-packing, embedded Go KSM (-15× latency), Cilium RPF/VPC conntrack storms, ENA queues, and `TCP_NODELAY`.
@@ -94,8 +103,10 @@ Start with the **6 Domain Synthesis Guides** below for overarching mental models
 - [Production LLM Ops, Weak Supervision, and Serving Postmortems](playbooks/production-llm-and-ml-ops.md): Secret-scrubbed postmortems, weak-supervision deploy detection, XLA `approx_max_k`, Pilot/Co-pilot, and "No GPUs before PMF".
 - [Production ML Maintenance, Drift, and Rollback](playbooks/ml-production-maintenance.md): Silent structural/semantic drift, temporal splits, per-entity models, train-on-logged-features, >=7 Docker rollbacks, and Papermill+MLflow.
 - [Splitting Shared Monolith Databases at Scale](playbooks/splitting-shared-databases.md): Three-phase logical/proxy/physical monolith DB split (<5 s downtime) and Amazon's 1997–98 Distributed Computing Manifesto.
-- [Testing, CI Acceleration, Docs-as-Code, and Instrumentation Tooling](playbooks/testing-ci-and-docs-automation.md): Ruby VM C-ext test impact (-50% CI), Synthetics E2E, `Vale`, `DRUIDS`, `DBM`, Docker notebooks, and `scaffold-docs`.
 - [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](playbooks/waf-and-edge-cve-mitigation.md): Zero Wire triage, AI pentest defense, and edge/WAF mitigations for Java4Shell, phpAfterShell, ruby2shell, and nginx2root.
 
 ## Watchlist
-- [Watchlist: Open Signals & Contested Claims](watchlist/ai-eval-and-model-risks.md): Eval-awareness (`BrowseComp`), contested RH/GRH proof claims, eMudhra WebView CA lag, `Ladybird`/`Muru`, and capability-limiting backlash.
+- [Watchlist — Contested AI Math Proofs](watchlist/contested-ai-math-proofs.md): Unverified RH/GRH/ERH formalization and proof announcements pending peer review.
+- [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md): `Ladybird` Alpha Rust JS port, `Muru` ASGI/WSGI server, and Fable/Mythos capability-limiting backlash.
+- [Watchlist — Embedded WebView CA Patching Lag](watchlist/embedded-webview-ca-patching-lag.md): eMudhra weak-key exploitation lag across embedded Android WebViews and large ASNs.
+- [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md): `BrowseComp` decryption and 3.7× multi-agent contamination amplification in Opus 4.6.
