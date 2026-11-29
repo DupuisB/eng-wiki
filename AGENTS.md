@@ -3,7 +3,9 @@
 ## Architecture & Invariants
 - Storage is plain Markdown + Git only. Never add vector DBs, SQLite/ORM layers, or external memory MCPs.
 - `raw/` is immutable ground truth. Never edit, rename, or delete files inside `raw/`.
-- `wiki/` holds synthesized teachings organized by synthesis guide (`guides/`), concept (`concepts/`), playbook (`playbooks/`), and TTL-tracked watchlist (`watchlist/`), never by source. `site/` builds the VitePress web portal directly from `../wiki` with zero Markdown duplication.
+- `wiki/` is intentionally split into two voices, served directly by `site/` (VitePress `srcDir: '../wiki'`, zero Markdown duplication):
+  - **Reference Layer** (`concepts/`, `playbooks/`, `watchlist/`, `index.md`): concise, mechanism-dense, packed with exact formulas, quantitative benchmarks, edge cases, and inline `raw/` citations for fast agent retrieval and engineer lookup.
+  - **Human Synthesis Layer** (`home.md` rewritten to `/` and `guides/`): agreeable, readable narrative prose written like a thoughtful senior engineer explaining things over coffee—leading with intuition, mental models, and real-world failure stories, avoiding telegraphic bullet dumps or mid-sentence citation clutter, and linking naturally into the Reference Layer for deep numbers.
 - Run `uv run ty check`, `uv run ruff check .`, and `uv run pytest` before finishing any code change.
 - Always commit and push all changes to the remote repository after finishing any task, using atomic conventional commits.
 
@@ -32,7 +34,8 @@
 
 ### 4. CONNECT + SYNTHESIZE
 - Run periodically after major INGEST batches (see `.agents/skills/synthesize-site/SKILL.md` for the full procedure).
-- Audit coverage of `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` against the human entry-point synthesis guides in `wiki/guides/`—update existing guides (or split/add a guide if a new natural domain emerges) so 100% of atomic pages are reachable via a guide's curated reading path and recurring invariants.
+- Audit coverage of `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` against the Human Synthesis Layer (`wiki/home.md` and `wiki/guides/`)—update existing guides (or split/add a guide if a new natural domain emerges) so 100% of atomic pages are reachable via a guide's narrative flow.
+- **Preserve the two-layer voice**: write `wiki/home.md` and `wiki/guides/` in warm, flowing, senior-engineer narrative prose with clear transitions, intuitive mental models, and end-of-paragraph `raw/` citations; keep dense formulas, exact benchmarks, and exhaustive edge cases inside `concepts/` and `playbooks/`.
 - Weave meaningful cross-links (`## Related Pages` using relative Markdown links `../guides/...`, `../concepts/...`, `../playbooks/...`) on any new or under-connected atomic pages so both human navigation and VitePress `Referenced By` backlinks stay dense and accurate.
-- Keep `wiki/index.md` in 1:1 parity, append a summary entry to `wiki/log.md`, and verify zero warnings or broken links across `uv run python scripts/lint_wiki.py`, `uv run ty check`, `uv run ruff check .`, `uv run pytest`, and `npm run docs:build` (in `site/`).
+- Keep `wiki/index.md` in 1:1 parity, append a summary entry to `wiki/log.md`, and verify zero warnings or broken links across `uv run python scripts/lint_wiki.py`, `uv run ty check`, `uv run ruff check .`, `uv run pytest`, and `npm --prefix site run docs:build`.
 
