@@ -14,12 +14,16 @@ import yaml
 
 VALID_CONFIDENCE = {"low", "medium", "high"}
 REQUIRED_FIELDS = ("topic", "confidence", "last_verified", "sources")
-WIKI_SUBDIRS = ("concepts", "playbooks", "watchlist")
+WIKI_SUBDIRS = ("guides", "concepts", "playbooks", "watchlist")
 MAX_LINES = 260
 WATCHLIST_TTL_DAYS = 60
 
 INLINE_RAW_RE = re.compile(r"raw/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+")
-INDEX_LINK_RE = re.compile(r"\[[^\]]+\]\(((?:concepts|playbooks|watchlist)/[^)\s]+\.md)\)")
+INDEX_LINK_RE = re.compile(
+    r"\[[^\]]+\]\(((?:guides|concepts|playbooks|watchlist)/[^)\s]+\.md)\)"
+)
+WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]")
+MD_LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)\s]+)\)")
 
 
 @dataclass(frozen=True)
@@ -77,13 +81,61 @@ def _parse_iso_date(value: Any) -> dt.date | None:
 
 
 def _collect_wiki_pages(wiki_dir: Path) -> list[Path]:
-    """Return sorted Markdown files in wiki/{concepts,playbooks,watchlist}/."""
+    """Return sorted Markdown files in wiki/{guides,concepts,playbooks,watchlist}/."""
     pages: list[Path] = []
     for subdir in WIKI_SUBDIRS:
         target = wiki_dir / subdir
         if target.is_dir():
             pages.extend(sorted(target.glob("*.md")))
     return pages
+
+
+def _check_internal_links(
+    page: Path, text: str, wiki_dir: Path, rel_to_repo: str
+) -> list[LintIssue]:
+    """Verify relative markdown links and [[...]] wikilinks resolve inside wiki/."""
+    issues: list[LintIssue] = []
+    wiki_resolved = wiki_dir.resolve()
+
+    # Strip fenced code blocks and inline code spans so code examples are not linted as links.
+    cleaned = re.sub(r"```[\s\S]*?```", "", text)
+    cleaned = re.sub(r"`[^`\n]+`", "", cleaned)
+
+    for raw_target in sorted(set(WIKILINK_RE.findall(cleaned))):
+        slug = raw_target.strip().lstrip("/")
+        if not slug.endswith(".md"):
+            slug = f"{slug}.md"
+        target_path = (wiki_dir / slug).resolve()
+        if not target_path.is_file() or not target_path.is_relative_to(wiki_resolved):
+            issues.append(
+                LintIssue(
+                    "BROKEN_WIKI_LINK",
+                    rel_to_repo,
+                    f"wikilink does not resolve to a file in wiki/: [[{raw_target}]]",
+                )
+            )
+
+    for raw_href in sorted(set(MD_LINK_RE.findall(cleaned))):
+        href = raw_href.split("#", 1)[0].strip()
+        if not href or href.startswith(("http://", "https://", "mailto:", "raw/")):
+            continue
+        if href.startswith("/"):
+            candidate = wiki_dir / href.lstrip("/")
+            if candidate.suffix != ".md":
+                candidate = candidate.with_suffix(".md")
+        else:
+            candidate = page.parent / href
+        resolved = candidate.resolve()
+        if not resolved.is_file() or not resolved.is_relative_to(wiki_resolved):
+            issues.append(
+                LintIssue(
+                    "BROKEN_WIKI_LINK",
+                    rel_to_repo,
+                    f"internal markdown link does not resolve in wiki/: {raw_href}",
+                )
+            )
+
+    return issues
 
 
 def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
@@ -207,6 +259,9 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                         f"inline citation does not exist on disk: {match}",
                     )
                 )
+
+        # Verify internal wiki cross-links (relative markdown links and [[...]] wikilinks).
+        issues.extend(_check_internal_links(page, text, wiki_dir, rel_to_repo))
 
         # Watchlist 60-day TTL check.
         if rel_to_wiki.startswith("watchlist/") and verified_date is not None:

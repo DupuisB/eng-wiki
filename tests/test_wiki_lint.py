@@ -17,7 +17,7 @@ def _setup_minimal_repo(tmp_path: Path) -> Path:
     (tmp_path / "raw" / "articles").mkdir(parents=True, exist_ok=True)
     (tmp_path / "raw" / "articles" / "a.md").write_text("# A\n", encoding="utf-8")
     (tmp_path / "raw" / "articles" / "b.md").write_text("# B\n", encoding="utf-8")
-    for sub in ("concepts", "playbooks", "watchlist"):
+    for sub in ("guides", "concepts", "playbooks", "watchlist"):
         (tmp_path / "wiki" / sub).mkdir(parents=True, exist_ok=True)
     (tmp_path / "wiki" / "index.md").write_text("# Index\n", encoding="utf-8")
     return tmp_path
@@ -84,6 +84,46 @@ sources:
     assert "ORPHAN_PAGE" in codes
     assert "DEAD_INDEX_LINK" in codes
     assert "TTL_EXPIRED" in codes
+
+
+def test_lint_wiki_validates_guides_and_internal_links(tmp_path: Path) -> None:
+    repo = _setup_minimal_repo(tmp_path)
+    _write_page(
+        repo / "wiki" / "concepts" / "sample.md",
+        """
+topic: Sample
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/a.md
+  - raw/articles/b.md
+""",
+        body="See `raw/articles/a.md`.\n",
+    )
+    _write_page(
+        repo / "wiki" / "guides" / "overview.md",
+        """
+topic: Overview Guide
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/a.md
+  - raw/articles/b.md
+""",
+        body=(
+            "Valid: [Sample](../concepts/sample.md) and [[concepts/sample]].\n"
+            "Broken: [Ghost](../concepts/missing.md) and [[playbooks/missing]].\n"
+        ),
+    )
+    (repo / "wiki" / "index.md").write_text(
+        "# Index\n"
+        "- [Overview Guide](guides/overview.md): entry point\n"
+        "- [Sample](concepts/sample.md): atomic concept\n",
+        encoding="utf-8",
+    )
+    issues = lint_wiki.lint_wiki(repo, today=dt.date(2026, 11, 29))
+    broken = [i for i in issues if i.code == "BROKEN_WIKI_LINK"]
+    assert len(broken) == 2
 
 
 def test_repo_wiki_passes_lint() -> None:
