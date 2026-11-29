@@ -1,0 +1,276 @@
+"""Structural linter for the eng-wiki knowledge base."""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import re
+import sys
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+VALID_CONFIDENCE = {"low", "medium", "high"}
+REQUIRED_FIELDS = ("topic", "confidence", "last_verified", "sources")
+WIKI_SUBDIRS = ("concepts", "playbooks", "watchlist")
+MAX_LINES = 260
+WATCHLIST_TTL_DAYS = 60
+
+INLINE_RAW_RE = re.compile(r"raw/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+")
+INDEX_LINK_RE = re.compile(r"\[[^\]]+\]\(((?:concepts|playbooks|watchlist)/[^)\s]+\.md)\)")
+
+
+@dataclass(frozen=True)
+class LintIssue:
+    """Single structural lint finding."""
+
+    code: str
+    path: str
+    message: str
+
+    def format(self) -> str:
+        """Render a human-readable diagnostic line."""
+        return f"[{self.code}] {self.path}: {self.message}"
+
+
+def parse_frontmatter(text: str) -> tuple[dict[str, Any] | None, str | None]:
+    """Extract and parse YAML frontmatter from a Markdown document."""
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return None, "missing opening '---' YAML frontmatter delimiter"
+
+    end_idx: int | None = None
+    for idx in range(1, len(lines)):
+        if lines[idx].strip() == "---":
+            end_idx = idx
+            break
+
+    if end_idx is None:
+        return None, "missing closing '---' YAML frontmatter delimiter"
+
+    fm_raw = "\n".join(lines[1:end_idx])
+    try:
+        parsed = yaml.safe_load(fm_raw)
+    except yaml.YAMLError as exc:
+        return None, f"invalid YAML frontmatter: {exc}"
+
+    if not isinstance(parsed, dict):
+        return None, "YAML frontmatter must be a mapping"
+
+    return parsed, None
+
+
+def _parse_iso_date(value: Any) -> dt.date | None:
+    """Parse YYYY-MM-DD from a string or datetime.date (PyYAML auto-parses ISO dates)."""
+    if isinstance(value, dt.datetime):
+        return None
+    if isinstance(value, dt.date):
+        return value
+    if isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        try:
+            return dt.date.fromisoformat(value)
+        except ValueError:
+            return None
+    return None
+
+
+def _collect_wiki_pages(wiki_dir: Path) -> list[Path]:
+    """Return sorted Markdown files in wiki/{concepts,playbooks,watchlist}/."""
+    pages: list[Path] = []
+    for subdir in WIKI_SUBDIRS:
+        target = wiki_dir / subdir
+        if target.is_dir():
+            pages.extend(sorted(target.glob("*.md")))
+    return pages
+
+
+def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
+    """Run all structural checks on wiki/ and return a sorted list of issues."""
+    issues: list[LintIssue] = []
+    wiki_dir = repo_root / "wiki"
+    check_date = today or dt.date.today()
+
+    if not wiki_dir.is_dir():
+        return [LintIssue("MISSING_WIKI", "wiki", "wiki/ directory does not exist")]
+
+    pages = _collect_wiki_pages(wiki_dir)
+    actual_rel_paths: set[str] = set()
+
+    for page in pages:
+        rel_to_wiki = page.relative_to(wiki_dir).as_posix()
+        rel_to_repo = page.relative_to(repo_root).as_posix()
+        actual_rel_paths.add(rel_to_wiki)
+
+        text = page.read_text(encoding="utf-8")
+        line_count = len(text.splitlines())
+        if line_count > MAX_LINES:
+            issues.append(
+                LintIssue(
+                    "PAGE_TOO_LONG",
+                    rel_to_repo,
+                    f"{line_count} lines exceeds limit of {MAX_LINES}",
+                )
+            )
+
+        meta, fm_err = parse_frontmatter(text)
+        if fm_err is not None or meta is None:
+            issues.append(
+                LintIssue("INVALID_FRONTMATTER", rel_to_repo, fm_err or "invalid frontmatter")
+            )
+            continue
+
+        for field in REQUIRED_FIELDS:
+            if field not in meta or meta[field] is None:
+                issues.append(
+                    LintIssue(
+                        "MISSING_FIELD",
+                        rel_to_repo,
+                        f"missing required frontmatter field '{field}'",
+                    )
+                )
+
+        topic = meta.get("topic")
+        if topic is not None and (not isinstance(topic, str) or not topic.strip()):
+            issues.append(
+                LintIssue("INVALID_TOPIC", rel_to_repo, "'topic' must be a non-empty string")
+            )
+
+        confidence = meta.get("confidence")
+        if confidence is not None and confidence not in VALID_CONFIDENCE:
+            issues.append(
+                LintIssue(
+                    "INVALID_CONFIDENCE",
+                    rel_to_repo,
+                    f"'confidence' must be one of {sorted(VALID_CONFIDENCE)}, got {confidence!r}",
+                )
+            )
+
+        verified_date: dt.date | None = None
+        if "last_verified" in meta and meta["last_verified"] is not None:
+            verified_date = _parse_iso_date(meta["last_verified"])
+            if verified_date is None:
+                issues.append(
+                    LintIssue(
+                        "INVALID_DATE",
+                        rel_to_repo,
+                        f"'last_verified' must be YYYY-MM-DD, got {meta['last_verified']!r}",
+                    )
+                )
+
+        sources = meta.get("sources")
+        if sources is not None:
+            if not isinstance(sources, list) or len(sources) == 0:
+                issues.append(
+                    LintIssue(
+                        "EMPTY_SOURCES",
+                        rel_to_repo,
+                        "'sources' must be a non-empty list of raw/... paths",
+                    )
+                )
+            else:
+                if confidence == "high" and len(sources) < 2:
+                    issues.append(
+                        LintIssue(
+                            "HIGH_CONFIDENCE_UNDER_SOURCED",
+                            rel_to_repo,
+                            f"confidence is 'high' but only {len(sources)} source(s) listed (< 2)",
+                        )
+                    )
+                for src in sources:
+                    if not isinstance(src, str) or not src.startswith("raw/"):
+                        issues.append(
+                            LintIssue(
+                                "INVALID_SOURCE_PATH",
+                                rel_to_repo,
+                                f"source entry must be a 'raw/...' path, got {src!r}",
+                            )
+                        )
+                        continue
+                    if not (repo_root / src).is_file():
+                        issues.append(
+                            LintIssue(
+                                "MISSING_SOURCE_FILE",
+                                rel_to_repo,
+                                f"source path does not exist on disk: {src}",
+                            )
+                        )
+
+        # Verify every inline raw/... citation exists on disk.
+        for match in sorted(set(INLINE_RAW_RE.findall(text))):
+            if not (repo_root / match).is_file():
+                issues.append(
+                    LintIssue(
+                        "BROKEN_RAW_CITATION",
+                        rel_to_repo,
+                        f"inline citation does not exist on disk: {match}",
+                    )
+                )
+
+        # Watchlist 60-day TTL check.
+        if rel_to_wiki.startswith("watchlist/") and verified_date is not None:
+            age_days = (check_date - verified_date).days
+            if age_days > WATCHLIST_TTL_DAYS:
+                issues.append(
+                    LintIssue(
+                        "TTL_EXPIRED",
+                        rel_to_repo,
+                        f"last_verified {verified_date.isoformat()} is {age_days} days old "
+                        f"(>{WATCHLIST_TTL_DAYS}d TTL)",
+                    )
+                )
+
+    # Check 1:1 parity with wiki/index.md.
+    index_path = wiki_dir / "index.md"
+    if not index_path.is_file():
+        issues.append(LintIssue("MISSING_INDEX", "wiki/index.md", "wiki/index.md does not exist"))
+    else:
+        index_text = index_path.read_text(encoding="utf-8")
+        indexed_paths = set(INDEX_LINK_RE.findall(index_text))
+
+        for orphan in sorted(actual_rel_paths - indexed_paths):
+            issues.append(
+                LintIssue(
+                    "ORPHAN_PAGE",
+                    f"wiki/{orphan}",
+                    "page exists on disk but is not linked in wiki/index.md",
+                )
+            )
+
+        for dead in sorted(indexed_paths - actual_rel_paths):
+            issues.append(
+                LintIssue(
+                    "DEAD_INDEX_LINK",
+                    "wiki/index.md",
+                    f"links to missing page: {dead}",
+                )
+            )
+
+    return issues
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI entrypoint for wiki structural linting."""
+    parser = argparse.ArgumentParser(description="Lint structural invariants in wiki/.")
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=Path(__file__).resolve().parent.parent,
+        help="Repository root directory (defaults to parent of scripts/).",
+    )
+    args = parser.parse_args(argv)
+
+    issues = lint_wiki(args.root.resolve())
+    if issues:
+        for issue in issues:
+            print(issue.format(), file=sys.stderr)
+        print(f"Found {len(issues)} wiki lint issue(s).", file=sys.stderr)
+        return 1
+
+    print("wiki lint passed: 0 issues.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
