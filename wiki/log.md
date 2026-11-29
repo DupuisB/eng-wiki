@@ -30,3 +30,7 @@
 - Executed a full CONNECT pass weaving curated `## Related Pages` cross-links across all 84 atomic pages in `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/`.
 - Extended `scripts/lint_wiki.py` and `tests/test_wiki_lint.py` to enforce `wiki/guides/` 1:1 index parity and validate all internal relative links and `[[...]]` wikilinks.
 - Upgraded the VitePress portal (`site/`) with Synthesis Guides navigation, landing-page guide cards, article metadata badges, and auto-computed `Referenced By` backlinks.
+
+## 2026-11-29 — Human Synthesis Voice Rewrite & `wiki/home.md`
+- Rewrote all 6 synthesis guides in `wiki/guides/` in readable, senior-engineer narrative prose with intuitive mental models, real-world failure stories, clean paragraph-end `raw/` citations, and 100% (84/84) coverage of atomic pages.
+- Added narrative landing page `wiki/home.md` (mapped to `/` via VitePress `rewrites`, with `wiki/index.md` mapped to `/catalog`), updated `scripts/lint_wiki.py` to validate `wiki/home.md`, and codified the Reference Layer vs. Human Synthesis Layer distinction in `AGENTS.md` and `.agents/skills/synthesize-site/SKILL.md`.
