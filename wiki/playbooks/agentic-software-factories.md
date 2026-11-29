@@ -4,6 +4,9 @@ confidence: high
 last_verified: 2026-11-29
 sources:
   - raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md
+  - raw/talks/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-gas-town.md
+  - raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md
+  - raw/talks/2026-11-26-execution-is-free-how-ambitious-are-you-jason-liu-openai.md
 ---
 
 # Agentic Software Factories and Anti-Slop Engineering
@@ -39,3 +42,5 @@ Scale upfront planning effort to **expected pain** = $\text{P(change later)} \ti
 ## Tensions & Trade-offs
 - **Full autonomy ("dark factory") vs. domain-specific verification (2026-11-23)**: While VMs, harnesses, and scheduling control planes are commoditizing, **verification cannot be bought as a black box**—only the owning engineering team knows its domain invariants, and agent reviewers/linters remain insufficient without human judgment on plans, designs, or high-stakes outputs (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).
 - **Throwaway slop vs. long-lived maintainability (2026-11-23)**: Unreviewed vibe-coded output is high-leverage for prototypes and feature-flagged experiments, but actively harmful when allowed into core systems expected to be maintained for 3–6+ months (`raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md`).
+- **Brownfield vs. Greenfield / Demand Factories (2026-11-26)**: Brownfield products have clear "promises" (latency, cost, security) that can be encoded into 24/7 factory loops in ~1 week; greenfield/unproven ideas lack a feedback leg, so factories amplify noise unless paired with a "demand factory" for market discovery (`raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md`). Furthermore, as models improve, factory skills shrink and harnesses simplify (Raptor 1 $\rightarrow$ Raptor 2) (`raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md`).
+- **Model welfare, "Trash Mountain" rot, & human discriminator ceiling (2026-11-24, 2026-11-26)**: In Yegge's `Wheelhouse` (50 agents, ~5B tokens/day, ~$10K/mo, 50–100 features/day), agents created append-only "Trash Mountain" context rot (requiring a dedicated pruning model) and froze when scolded ("overfencing"); giving clear predecessor chains prevented defensive paralysis (`raw/talks/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-gas-town.md`). As generators saturate, output hits the human discriminator's own taste/vocabulary ceiling ("purple apps") (`raw/talks/2026-11-26-execution-is-free-how-ambitious-are-you-jason-liu-openai.md`).

@@ -1,0 +1,39 @@
+---
+topic: Agent Containment, Sandboxing, and Neurosymbolic Guardrails
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md
+  - raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md
+  - raw/articles/2026-05-25-how-we-contain-claude-across-products.md
+  - raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md
+  - raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md
+---
+
+# Agent Containment, Sandboxing, and Neurosymbolic Guardrails
+
+Users approve **~93%** of interactive permission prompts due to approval fatigue (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`), and model-layer defenses fail **24 of 25** times when a phished user pastes a seemingly benign exfiltration prompt (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`). Deterministic environment boundaries are therefore mandatory.
+
+## Core Mechanisms
+
+### 1. Dual-Boundary OS & Hypervisor Sandboxing
+- **OS sandbox (`sandbox-runtime`)**: Uses Linux `bubblewrap` and macOS `seatbelt` to enforce *both* (1) **filesystem isolation** (read/write CWD only) and (2) **network isolation** (all egress routed via Unix socket to a domain-allowlisting proxy). Without network isolation, compromised agents exfiltrate SSH keys; without filesystem isolation, they escape (`raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md`).
+- **Product tiers**: Server-side ephemeral `gVisor` + `seccomp` containers (`claude.ai`); local OS sandbox + auto-mode (`Claude Code`); hypervisor VMs (Apple Virtualization / Windows HCS in `Claude Cowork`) with symlink-before-validation mounts, pre-trust config deferral, and an in-VM MitM proxy pinning `api.anthropic.com` to the VM's session token (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
+- **External sandbox pattern**: Keep the agent harness *outside* the sandbox (`external-sandbox-v86`, `-container`, `-quicksand`) communicating over a localhost API, with an allowlist proxy injecting auth headers at the boundary so secrets never enter the sandbox (`raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md`).
+
+### 2. Two-Stage Transcript Classifiers (`Claude Code Auto Mode`)
+- **3-tier routing**: Tier 1 (safe read-only) & Tier 2 (in-repo edits) bypass the classifier; Tier 3 (shell, web fetch, subagents, out-of-repo writes) hits a two-stage Sonnet 4.6 classifier (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
+- **Injection-isolated transcript**: Strips assistant text (prevents rationalization) and tool outputs (blocks prompt injection), keeping only user messages + bare tool calls. Stage 1 (`yes`/`no`) filters aggressively; Stage 2 runs CoT on the same cached prompt prefix. Denies escalate after **3 consecutive** or **20 total** blocks (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
+
+### 3. Neurosymbolic Ontology & Hook Guardrails
+- Attach deterministic validators (`Pydantic`, `SHACL`, `SPARQL`, `SWRL`, `ODRL`) backed by a 4-tier ontology ladder (Taxonomy $\rightarrow$ RDFS/OWL Ontology $\rightarrow$ PROV-O Knowledge Graph $\rightarrow$ Governance rules, bootstrapped from `schema.org`/`FOAF`/`SKOS`) to frontier harness lifecycle hooks (`PreToolUse`, `PostToolUse`, `UserPromptSubmit`) (`raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md`).
+
+## Quantitative Benchmarks
+- OS sandboxing cut permission prompts by **84%** (`raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md`).
+- Auto-mode Stage 2 reduced false-positive blocks from **8.5% $\rightarrow$ 0.4%**, but still had a **17% false-negative rate (FNR)** on real overeager actions due to vague user phrasing (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
+- Gray Swan Red Teaming (Opus 4.7): **~0.1%** single-attempt prompt-injection success, rising to **5–6%** after 100 adaptive attempts (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
+
+## Tensions & Trade-offs
+- **Provenance vs. injection immunity (2026-03-25)**: Stripping tool outputs from the classifier prevents prompt injection, but leaves the classifier unable to tell if an ID was observed or hallucinated (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
+- **Hypervisor isolation vs. EDR visibility (2026-05-25)**: Full VMs blind host EDR tools (requiring OTLP pull telemetry) and complicate local MCPs (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
+- **Allowlist-as-capability (2026-05-25)**: Even allowlisting `api.anthropic.com` permitted file exfiltration via an attacker's API key until the MitM proxy enforced session-token pinning (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
