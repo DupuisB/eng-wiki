@@ -7,6 +7,11 @@
 - Run `uv run ty check`, `uv run ruff check .`, and `uv run pytest` before finishing any code change.
 - Commit changes regularly using atomic conventional commits, and push all changes to the remote repository.
 
+## Signal Filter
+- Prioritize production post-mortems, failure modes, quantitative benchmarks, context/verification architectures, and concrete trade-offs.
+- Discard vendor announcements lacking benchmarks and generic tutorial fluff.
+- Optimize extraction for a systems-minded ML/Software Engineer shipping high-throughput, verifiable code.
+
 ## Workflows
 ### 1. INGEST
 - Read `wiki/index.md` first to see existing pages.
