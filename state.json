@@ -140,6 +140,3355 @@
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/"
     },
+    "http://brooker.co.za/blog/2012/01/10/drive-failure": {
+      "fetched_at": "2026-11-29T18:04:09.900512+00:00",
+      "path": "raw/articles/2012-01-10-the-benefits-of-having-data.md",
+      "source": "Marc Brooker",
+      "title": "The benefits of having data",
+      "url": "http://brooker.co.za/blog/2012/01/10/drive-failure.html"
+    },
+    "http://brooker.co.za/blog/2012/01/17/two-random": {
+      "fetched_at": "2026-11-29T18:04:09.845578+00:00",
+      "path": "raw/articles/2012-01-17-the-power-of-two-random-choices.md",
+      "source": "Marc Brooker",
+      "title": "The power of two random choices",
+      "url": "http://brooker.co.za/blog/2012/01/17/two-random.html"
+    },
+    "http://brooker.co.za/blog/2012/01/22/crash-only": {
+      "fetched_at": "2026-11-29T18:04:09.786410+00:00",
+      "path": "raw/articles/2012-01-22-the-properties-of-crash-only-software.md",
+      "source": "Marc Brooker",
+      "title": "The properties of crash-only software",
+      "url": "http://brooker.co.za/blog/2012/01/22/crash-only.html"
+    },
+    "http://brooker.co.za/blog/2012/02/11/latency-lags-bandwidth": {
+      "fetched_at": "2026-11-29T18:04:09.724453+00:00",
+      "path": "raw/articles/2012-02-11-latency-lags-bandwidth.md",
+      "source": "Marc Brooker",
+      "title": "Latency lags bandwidth",
+      "url": "http://brooker.co.za/blog/2012/02/11/latency-lags-bandwidth.html"
+    },
+    "http://brooker.co.za/blog/2012/09/02/expect-less": {
+      "fetched_at": "2026-11-29T18:04:09.661383+00:00",
+      "path": "raw/articles/2012-09-02-expect-less-get-more.md",
+      "source": "Marc Brooker",
+      "title": "Expect Less, Get More?",
+      "url": "http://brooker.co.za/blog/2012/09/02/expect-less.html"
+    },
+    "http://brooker.co.za/blog/2012/09/10/locking": {
+      "fetched_at": "2026-11-29T18:04:09.603283+00:00",
+      "path": "raw/articles/2012-09-10-highly-contended-and-fair-locking-in-java.md",
+      "source": "Marc Brooker",
+      "title": "Highly contended and fair locking in Java",
+      "url": "http://brooker.co.za/blog/2012/09/10/locking.html"
+    },
+    "http://brooker.co.za/blog/2012/09/10/volatile": {
+      "fetched_at": "2026-11-29T18:04:09.532287+00:00",
+      "path": "raw/articles/2012-09-10-are-volatile-reads-really-free.md",
+      "source": "Marc Brooker",
+      "title": "Are volatile reads really free?",
+      "url": "http://brooker.co.za/blog/2012/09/10/volatile.html"
+    },
+    "http://brooker.co.za/blog/2012/11/13/increment": {
+      "fetched_at": "2026-11-29T18:04:09.463330+00:00",
+      "path": "raw/articles/2012-11-13-java-s-atomic-and-volatile-under-the-hood-on-x86.md",
+      "source": "Marc Brooker",
+      "title": "Java's Atomic and volatile, under the hood on x86",
+      "url": "http://brooker.co.za/blog/2012/11/13/increment.html"
+    },
+    "http://brooker.co.za/blog/2013/01/06/volatile": {
+      "fetched_at": "2026-11-29T18:04:09.391886+00:00",
+      "path": "raw/articles/2013-01-06-c-11-s-atomic-and-volatile-under-the-hood-on-x86.md",
+      "source": "Marc Brooker",
+      "title": "C++11's atomic and volatile, under the hood on x86",
+      "url": "http://brooker.co.za/blog/2013/01/06/volatile.html"
+    },
+    "http://brooker.co.za/blog/2013/01/20/two-phase": {
+      "fetched_at": "2026-11-29T18:04:09.314502+00:00",
+      "path": "raw/articles/2013-01-20-exploring-tla-with-two-phase-commit.md",
+      "source": "Marc Brooker",
+      "title": "Exploring TLA+ with two-phase commit",
+      "url": "http://brooker.co.za/blog/2013/01/20/two-phase.html"
+    },
+    "http://brooker.co.za/blog/2013/05/25/patterns-of-design": {
+      "fetched_at": "2026-11-29T18:04:09.245925+00:00",
+      "path": "raw/articles/2013-05-25-some-patterns-of-engineering-design-meetings.md",
+      "source": "Marc Brooker",
+      "title": "Some Patterns of Engineering Design Meetings",
+      "url": "http://brooker.co.za/blog/2013/05/25/patterns-of-design.html"
+    },
+    "http://brooker.co.za/blog/2013/07/14/io-performance": {
+      "fetched_at": "2026-11-29T18:04:09.173391+00:00",
+      "path": "raw/articles/2013-07-14-beyond-iostat-storage-performance-analysis-with-blktrace.md",
+      "source": "Marc Brooker",
+      "title": "Beyond iostat: Storage performance analysis with blktrace",
+      "url": "http://brooker.co.za/blog/2013/07/14/io-performance.html"
+    },
+    "http://brooker.co.za/blog/2013/12/14/intel-hle": {
+      "fetched_at": "2026-11-29T18:04:09.104155+00:00",
+      "path": "raw/articles/2013-12-14-hardware-lock-elision-on-haswell.md",
+      "source": "Marc Brooker",
+      "title": "Hardware Lock Elision on Haswell",
+      "url": "http://brooker.co.za/blog/2013/12/14/intel-hle.html"
+    },
+    "http://brooker.co.za/blog/2013/12/16/intel-rtm": {
+      "fetched_at": "2026-11-29T18:04:09.027744+00:00",
+      "path": "raw/articles/2013-12-16-restricted-transactional-memory-on-haswell.md",
+      "source": "Marc Brooker",
+      "title": "Restricted Transactional Memory on Haswell",
+      "url": "http://brooker.co.za/blog/2013/12/16/intel-rtm.html"
+    },
+    "http://brooker.co.za/blog/2014/01/12/ben-or": {
+      "fetched_at": "2026-11-29T18:04:08.959437+00:00",
+      "path": "raw/articles/2014-01-12-distributed-consensus-beating-impossibility-with-probability-one.md",
+      "source": "Marc Brooker",
+      "title": "Distributed Consensus: Beating Impossibility with Probability One",
+      "url": "http://brooker.co.za/blog/2014/01/12/ben-or.html"
+    },
+    "http://brooker.co.za/blog/2014/03/08/model-checking": {
+      "fetched_at": "2026-11-29T18:04:08.888444+00:00",
+      "path": "raw/articles/2014-03-08-snark-chord-and-trust-in-algorithms.md",
+      "source": "Marc Brooker",
+      "title": "Snark, Chord, and Trust in Algorithms",
+      "url": "http://brooker.co.za/blog/2014/03/08/model-checking.html"
+    },
+    "http://brooker.co.za/blog/2014/03/30/lamport-pub": {
+      "fetched_at": "2026-11-29T18:04:08.829515+00:00",
+      "path": "raw/articles/2014-03-30-the-essential-leslie-lamport.md",
+      "source": "Marc Brooker",
+      "title": "The Essential Leslie Lamport",
+      "url": "http://brooker.co.za/blog/2014/03/30/lamport-pub.html"
+    },
+    "http://brooker.co.za/blog/2014/04/14/failure-detectors": {
+      "fetched_at": "2026-11-29T18:04:08.768712+00:00",
+      "path": "raw/articles/2014-04-14-failure-detectors-and-non-blocking-atomic-commit.md",
+      "source": "Marc Brooker",
+      "title": "Failure Detectors, and Non-Blocking Atomic Commit",
+      "url": "http://brooker.co.za/blog/2014/04/14/failure-detectors.html"
+    },
+    "http://brooker.co.za/blog/2014/05/10/lynch-pub": {
+      "fetched_at": "2026-11-29T18:04:08.697785+00:00",
+      "path": "raw/articles/2014-05-10-the-essential-nancy-lynch.md",
+      "source": "Marc Brooker",
+      "title": "The Essential Nancy Lynch",
+      "url": "http://brooker.co.za/blog/2014/05/10/lynch-pub.html"
+    },
+    "http://brooker.co.za/blog/2014/05/19/vr": {
+      "fetched_at": "2026-11-29T18:04:08.626051+00:00",
+      "path": "raw/articles/2014-05-19-viewstamped-replication-the-less-famous-consensus-protocol.md",
+      "source": "Marc Brooker",
+      "title": "Viewstamped Replication: The Less-Famous Consensus Protocol",
+      "url": "http://brooker.co.za/blog/2014/05/19/vr.html"
+    },
+    "http://brooker.co.za/blog/2014/06/29/rasmussen": {
+      "fetched_at": "2026-11-29T18:04:08.557530+00:00",
+      "path": "raw/articles/2014-06-29-the-operations-gradient-improving-safety-in-complex-systems.md",
+      "source": "Marc Brooker",
+      "title": "The Operations Gradient: Improving Safety in Complex Systems",
+      "url": "http://brooker.co.za/blog/2014/06/29/rasmussen.html"
+    },
+    "http://brooker.co.za/blog/2014/07/04/iostat-pct": {
+      "fetched_at": "2026-11-29T18:04:08.486912+00:00",
+      "path": "raw/articles/2014-07-04-two-traps-in-iostat-util-and-svctm.md",
+      "source": "Marc Brooker",
+      "title": "Two traps in iostat: %util and svctm",
+      "url": "http://brooker.co.za/blog/2014/07/04/iostat-pct.html"
+    },
+    "http://brooker.co.za/blog/2014/07/16/pacelc": {
+      "fetched_at": "2026-11-29T18:04:08.420671+00:00",
+      "path": "raw/articles/2014-07-16-cap-and-pacelc-thinking-more-clearly-about-consistency.md",
+      "source": "Marc Brooker",
+      "title": "CAP and PACELC: Thinking More Clearly About Consistency",
+      "url": "http://brooker.co.za/blog/2014/07/16/pacelc.html"
+    },
+    "http://brooker.co.za/blog/2014/08/09/formal-methods": {
+      "filtered_at": "2026-11-29T18:04:08.358561+00:00",
+      "reason": "min_words:240<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Use of Formal Methods at Amazon Web Services",
+      "url": "http://brooker.co.za/blog/2014/08/09/formal-methods.html"
+    },
+    "http://brooker.co.za/blog/2014/08/10/the-space-between": {
+      "fetched_at": "2026-11-29T18:04:08.294659+00:00",
+      "path": "raw/articles/2014-08-10-the-space-between-theory-and-practice-in-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "The Space Between Theory and Practice in Distributed Systems",
+      "url": "http://brooker.co.za/blog/2014/08/10/the-space-between.html"
+    },
+    "http://brooker.co.za/blog/2014/09/21/liskov-pub": {
+      "fetched_at": "2026-11-29T18:04:08.237350+00:00",
+      "path": "raw/articles/2014-09-21-the-essential-barbara-liskov.md",
+      "source": "Marc Brooker",
+      "title": "The Essential Barbara Liskov",
+      "url": "http://brooker.co.za/blog/2014/09/21/liskov-pub.html"
+    },
+    "http://brooker.co.za/blog/2014/10/12/harvest-yield": {
+      "fetched_at": "2026-11-29T18:04:08.173268+00:00",
+      "path": "raw/articles/2014-10-12-harvest-and-yield-not-a-natural-cure-for-tradeoff-confusion.md",
+      "source": "Marc Brooker",
+      "title": "Harvest and Yield: Not A Natural Cure for Tradeoff Confusion",
+      "url": "http://brooker.co.za/blog/2014/10/12/harvest-yield.html"
+    },
+    "http://brooker.co.za/blog/2014/10/25/ice-cream": {
+      "fetched_at": "2026-11-29T18:04:08.116225+00:00",
+      "path": "raw/articles/2014-10-25-ice-cream-and-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Ice Cream and Distributed Systems",
+      "url": "http://brooker.co.za/blog/2014/10/25/ice-cream.html"
+    },
+    "http://brooker.co.za/blog/2014/11/15/exactly-once": {
+      "fetched_at": "2026-11-29T18:04:08.050826+00:00",
+      "path": "raw/articles/2014-11-15-exactly-once-delivery-may-not-be-what-you-want.md",
+      "source": "Marc Brooker",
+      "title": "Exactly-Once Delivery May Not Be What You Want",
+      "url": "http://brooker.co.za/blog/2014/11/15/exactly-once.html"
+    },
+    "http://brooker.co.za/blog/2014/11/30/two-farmers": {
+      "fetched_at": "2026-11-29T18:04:07.981876+00:00",
+      "path": "raw/articles/2014-11-30-two-farmers-and-common-knowledge.md",
+      "source": "Marc Brooker",
+      "title": "Two Farmers and Common Knowledge",
+      "url": "http://brooker.co.za/blog/2014/11/30/two-farmers.html"
+    },
+    "http://brooker.co.za/blog/2014/12/06/random": {
+      "fetched_at": "2026-11-29T18:04:07.917692+00:00",
+      "path": "raw/articles/2014-12-06-make-your-program-slower-with-threads.md",
+      "source": "Marc Brooker",
+      "title": "Make Your Program Slower With Threads",
+      "url": "http://brooker.co.za/blog/2014/12/06/random.html"
+    },
+    "http://brooker.co.za/blog/2015/01/25/patterns": {
+      "fetched_at": "2026-11-29T18:04:07.841635+00:00",
+      "path": "raw/articles/2015-01-25-a-quiet-defense-of-patterns.md",
+      "source": "Marc Brooker",
+      "title": "A Quiet Defense of Patterns",
+      "url": "http://brooker.co.za/blog/2015/01/25/patterns.html"
+    },
+    "http://brooker.co.za/blog/2015/02/28/bitcoin": {
+      "fetched_at": "2026-11-29T18:04:07.777377+00:00",
+      "path": "raw/articles/2015-02-28-does-bitcoin-solve-byzantine-consensus.md",
+      "source": "Marc Brooker",
+      "title": "Does Bitcoin Solve Byzantine Consensus?",
+      "url": "http://brooker.co.za/blog/2015/02/28/bitcoin.html"
+    },
+    "http://brooker.co.za/blog/2015/03/03/sybil": {
+      "fetched_at": "2026-11-29T18:04:07.717994+00:00",
+      "path": "raw/articles/2015-03-03-electoral-trouble-in-sybilania.md",
+      "source": "Marc Brooker",
+      "title": "Electoral Trouble in Sybilania",
+      "url": "http://brooker.co.za/blog/2015/03/03/sybil.html"
+    },
+    "http://brooker.co.za/blog/2015/03/21/backoff": {
+      "fetched_at": "2026-11-29T18:04:07.646335+00:00",
+      "path": "raw/articles/2015-03-21-jitter-making-things-better-with-randomness.md",
+      "source": "Marc Brooker",
+      "title": "Jitter: Making Things Better With Randomness",
+      "url": "http://brooker.co.za/blog/2015/03/21/backoff.html"
+    },
+    "http://brooker.co.za/blog/2015/03/29/formal": {
+      "filtered_at": "2026-11-29T18:04:07.580047+00:00",
+      "reason": "min_words:327<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "How Amazon Web Services Uses Formal Methods",
+      "url": "http://brooker.co.za/blog/2015/03/29/formal.html"
+    },
+    "http://brooker.co.za/blog/2015/04/11/zero-one": {
+      "fetched_at": "2026-11-29T18:04:07.519369+00:00",
+      "path": "raw/articles/2015-04-11-the-zero-one-infinity-disease.md",
+      "source": "Marc Brooker",
+      "title": "The Zero, One, Infinity Disease",
+      "url": "http://brooker.co.za/blog/2015/04/11/zero-one.html"
+    },
+    "http://brooker.co.za/blog/2015/05/24/sodium-carbonate": {
+      "fetched_at": "2026-11-29T18:04:07.448889+00:00",
+      "path": "raw/articles/2015-05-24-sodium-carbonate-and-ramenized-pasta.md",
+      "source": "Marc Brooker",
+      "title": "Sodium Carbonate, and Ramenized Pasta",
+      "url": "http://brooker.co.za/blog/2015/05/24/sodium-carbonate.html"
+    },
+    "http://brooker.co.za/blog/2015/06/20/calisto": {
+      "fetched_at": "2026-11-29T18:04:07.381877+00:00",
+      "path": "raw/articles/2015-06-20-calisdo-threat-modeling-for-distributed-designs.md",
+      "source": "Marc Brooker",
+      "title": "CALISDO: Threat Modeling for Distributed Designs",
+      "url": "http://brooker.co.za/blog/2015/06/20/calisto.html"
+    },
+    "http://brooker.co.za/blog/2015/09/26/cap-durability": {
+      "fetched_at": "2026-11-29T18:04:07.314398+00:00",
+      "path": "raw/articles/2015-09-26-is-there-a-cap-theorem-for-durability.md",
+      "source": "Marc Brooker",
+      "title": "Is there a CAP theorem for Durability?",
+      "url": "http://brooker.co.za/blog/2015/09/26/cap-durability.html"
+    },
+    "http://brooker.co.za/blog/2015/11/05/heuristics": {
+      "fetched_at": "2026-11-29T18:04:07.251614+00:00",
+      "path": "raw/articles/2015-11-05-heuristic-traps-for-systems-operators.md",
+      "source": "Marc Brooker",
+      "title": "Heuristic Traps for Systems Operators",
+      "url": "http://brooker.co.za/blog/2015/11/05/heuristics.html"
+    },
+    "http://brooker.co.za/blog/2016/01/03/correlation": {
+      "fetched_at": "2026-11-29T18:04:07.188339+00:00",
+      "path": "raw/articles/2016-01-03-why-must-systems-be-operated.md",
+      "source": "Marc Brooker",
+      "title": "Why Must Systems Be Operated?",
+      "url": "http://brooker.co.za/blog/2016/01/03/correlation.html"
+    },
+    "http://brooker.co.za/blog/2017/12/28/mean": {
+      "fetched_at": "2026-11-29T18:04:07.123375+00:00",
+      "path": "raw/articles/2017-12-28-is-the-mean-really-useless.md",
+      "source": "Marc Brooker",
+      "title": "Is the Mean Really Useless?",
+      "url": "http://brooker.co.za/blog/2017/12/28/mean.html"
+    },
+    "http://brooker.co.za/blog/2018/01/01/balls-into-bins": {
+      "fetched_at": "2026-11-29T18:04:07.060115+00:00",
+      "path": "raw/articles/2018-01-01-balls-into-bins-in-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Balls Into Bins In Distributed Systems",
+      "url": "http://brooker.co.za/blog/2018/01/01/balls-into-bins.html"
+    },
+    "http://brooker.co.za/blog/2018/02/25/availability-liveness": {
+      "fetched_at": "2026-11-29T18:04:07.003529+00:00",
+      "path": "raw/articles/2018-02-25-availability-and-availability.md",
+      "source": "Marc Brooker",
+      "title": "Availability and availability",
+      "url": "http://brooker.co.za/blog/2018/02/25/availability-liveness.html"
+    },
+    "http://brooker.co.za/blog/2018/06/20/littles-law": {
+      "fetched_at": "2026-11-29T18:04:06.953120+00:00",
+      "path": "raw/articles/2018-06-20-telling-stories-about-little-s-law.md",
+      "source": "Marc Brooker",
+      "title": "Telling Stories About Little's Law",
+      "url": "http://brooker.co.za/blog/2018/06/20/littles-law.html"
+    },
+    "http://brooker.co.za/blog/2019/03/17/control": {
+      "fetched_at": "2026-11-29T18:04:06.894536+00:00",
+      "path": "raw/articles/2019-03-17-control-planes-vs-data-planes.md",
+      "source": "Marc Brooker",
+      "title": "Control Planes vs Data Planes",
+      "url": "http://brooker.co.za/blog/2019/03/17/control.html"
+    },
+    "http://brooker.co.za/blog/2019/04/03/learning": {
+      "fetched_at": "2026-11-29T18:04:06.835939+00:00",
+      "path": "raw/articles/2019-04-03-learning-to-build-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Learning to build distributed systems",
+      "url": "http://brooker.co.za/blog/2019/04/03/learning.html"
+    },
+    "http://brooker.co.za/blog/2019/05/01/emergent": {
+      "fetched_at": "2026-11-29T18:04:06.771216+00:00",
+      "path": "raw/articles/2019-05-01-some-risks-of-coordinating-only-sometimes.md",
+      "source": "Marc Brooker",
+      "title": "Some risks of coordinating only sometimes",
+      "url": "http://brooker.co.za/blog/2019/05/01/emergent.html"
+    },
+    "http://brooker.co.za/blog/2019/06/17/chernobyl": {
+      "fetched_at": "2026-11-29T18:04:06.705133+00:00",
+      "path": "raw/articles/2019-06-17-is-anatoly-dyatlov-to-blame.md",
+      "source": "Marc Brooker",
+      "title": "Is Anatoly Dyatlov to blame?",
+      "url": "http://brooker.co.za/blog/2019/06/17/chernobyl.html"
+    },
+    "http://brooker.co.za/blog/2019/06/20/redundancy": {
+      "fetched_at": "2026-11-29T18:04:06.638288+00:00",
+      "path": "raw/articles/2019-06-20-when-redundancy-actually-helps.md",
+      "source": "Marc Brooker",
+      "title": "When Redundancy Actually Helps",
+      "url": "http://brooker.co.za/blog/2019/06/20/redundancy.html"
+    },
+    "http://brooker.co.za/blog/2019/08/12/kind-wicked": {
+      "fetched_at": "2026-11-29T18:04:06.570018+00:00",
+      "path": "raw/articles/2019-08-12-kindness-wickedness-and-safety.md",
+      "source": "Marc Brooker",
+      "title": "Kindness, Wickedness and Safety",
+      "url": "http://brooker.co.za/blog/2019/08/12/kind-wicked.html"
+    },
+    "http://brooker.co.za/blog/2020/01/02/why-distributed": {
+      "fetched_at": "2026-11-29T18:04:06.505078+00:00",
+      "path": "raw/articles/2020-01-02-why-do-we-need-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Why do we need distributed systems?",
+      "url": "http://brooker.co.za/blog/2020/01/02/why-distributed.html"
+    },
+    "http://brooker.co.za/blog/2020/02/17/physalia": {
+      "fetched_at": "2026-11-29T18:04:06.443301+00:00",
+      "path": "raw/articles/2020-02-17-physalia-millions-of-tiny-databases.md",
+      "source": "Marc Brooker",
+      "title": "Physalia: Millions of Tiny Databases",
+      "url": "http://brooker.co.za/blog/2020/02/17/physalia.html"
+    },
+    "http://brooker.co.za/blog/2020/02/19/firecracker": {
+      "filtered_at": "2026-11-29T18:04:06.388673+00:00",
+      "reason": "min_words:370<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Firecracker: Lightweight Virtualization for Serverless Applications",
+      "url": "http://brooker.co.za/blog/2020/02/19/firecracker.html"
+    },
+    "http://brooker.co.za/blog/2020/03/22/rust": {
+      "fetched_at": "2026-11-29T18:04:06.334737+00:00",
+      "path": "raw/articles/2020-03-22-two-years-with-rust.md",
+      "source": "Marc Brooker",
+      "title": "Two Years With Rust",
+      "url": "http://brooker.co.za/blog/2020/03/22/rust.html"
+    },
+    "http://brooker.co.za/blog/2020/05/25/reading": {
+      "fetched_at": "2026-11-29T18:04:06.272078+00:00",
+      "path": "raw/articles/2020-05-25-reading-research-a-guide-for-software-engineers.md",
+      "source": "Marc Brooker",
+      "title": "Reading Research: A Guide for Software Engineers",
+      "url": "http://brooker.co.za/blog/2020/05/25/reading.html"
+    },
+    "http://brooker.co.za/blog/2020/06/08/virtualization": {
+      "fetched_at": "2026-11-29T18:04:06.195875+00:00",
+      "path": "raw/articles/2020-06-08-some-virtualization-papers-worth-reading.md",
+      "source": "Marc Brooker",
+      "title": "Some Virtualization Papers Worth Reading",
+      "url": "http://brooker.co.za/blog/2020/06/08/virtualization.html"
+    },
+    "http://brooker.co.za/blog/2020/06/23/code": {
+      "fetched_at": "2026-11-29T18:04:06.139840+00:00",
+      "path": "raw/articles/2020-06-23-code-only-says-what-it-does.md",
+      "source": "Marc Brooker",
+      "title": "Code Only Says What it Does",
+      "url": "http://brooker.co.za/blog/2020/06/23/code.html"
+    },
+    "http://brooker.co.za/blog/2020/07/28/fish": {
+      "fetched_at": "2026-11-29T18:04:06.071538+00:00",
+      "path": "raw/articles/2020-07-28-a-story-about-a-fish.md",
+      "source": "Marc Brooker",
+      "title": "A Story About a Fish",
+      "url": "http://brooker.co.za/blog/2020/07/28/fish.html"
+    },
+    "http://brooker.co.za/blog/2020/08/06/erlang": {
+      "fetched_at": "2026-11-29T18:04:06.012401+00:00",
+      "path": "raw/articles/2020-08-06-surprising-economics-of-load-balanced-systems.md",
+      "source": "Marc Brooker",
+      "title": "Surprising Economics of Load-Balanced Systems",
+      "url": "http://brooker.co.za/blog/2020/08/06/erlang.html"
+    },
+    "http://brooker.co.za/blog/2020/09/02/learning": {
+      "fetched_at": "2026-11-29T18:04:05.940840+00:00",
+      "path": "raw/articles/2020-09-02-focus-on-the-good-parts.md",
+      "source": "Marc Brooker",
+      "title": "Focus on the Good Parts",
+      "url": "http://brooker.co.za/blog/2020/09/02/learning.html"
+    },
+    "http://brooker.co.za/blog/2020/10/05/consensus": {
+      "fetched_at": "2026-11-29T18:04:05.884744+00:00",
+      "path": "raw/articles/2020-10-05-consensus-is-harder-than-it-looks.md",
+      "source": "Marc Brooker",
+      "title": "Consensus is Harder Than It Looks",
+      "url": "http://brooker.co.za/blog/2020/10/05/consensus.html"
+    },
+    "http://brooker.co.za/blog/2020/10/19/big-changes": {
+      "fetched_at": "2026-11-29T18:04:05.819464+00:00",
+      "path": "raw/articles/2020-10-19-getting-big-things-done.md",
+      "source": "Marc Brooker",
+      "title": "Getting Big Things Done",
+      "url": "http://brooker.co.za/blog/2020/10/19/big-changes.html"
+    },
+    "http://brooker.co.za/blog/2021/01/06/quorum-availability": {
+      "fetched_at": "2026-11-29T18:04:05.762253+00:00",
+      "path": "raw/articles/2021-01-06-quorum-availability.md",
+      "source": "Marc Brooker",
+      "title": "Quorum Availability",
+      "url": "http://brooker.co.za/blog/2021/01/06/quorum-availability.html"
+    },
+    "http://brooker.co.za/blog/2021/01/22/cloud-scale": {
+      "fetched_at": "2026-11-29T18:04:05.690055+00:00",
+      "path": "raw/articles/2021-01-22-the-fundamental-mechanism-of-scaling.md",
+      "source": "Marc Brooker",
+      "title": "The Fundamental Mechanism of Scaling",
+      "url": "http://brooker.co.za/blog/2021/01/22/cloud-scale.html"
+    },
+    "http://brooker.co.za/blog/2021/02/22/postmortem": {
+      "fetched_at": "2026-11-29T18:04:05.628298+00:00",
+      "path": "raw/articles/2021-02-22-incident-response-isn-t-enough.md",
+      "source": "Marc Brooker",
+      "title": "Incident Response Isn't Enough",
+      "url": "http://brooker.co.za/blog/2021/02/22/postmortem.html"
+    },
+    "http://brooker.co.za/blog/2021/03/25/latency-bandwidth": {
+      "fetched_at": "2026-11-29T18:04:05.560733+00:00",
+      "path": "raw/articles/2021-03-25-what-you-can-learn-from-old-hard-drive-adverts.md",
+      "source": "Marc Brooker",
+      "title": "What You Can Learn From Old Hard Drive Adverts",
+      "url": "http://brooker.co.za/blog/2021/03/25/latency-bandwidth.html"
+    },
+    "http://brooker.co.za/blog/2021/04/14/redundancy": {
+      "fetched_at": "2026-11-29T18:04:05.486633+00:00",
+      "path": "raw/articles/2021-04-14-redundant-against-what.md",
+      "source": "Marc Brooker",
+      "title": "Redundant against what?",
+      "url": "http://brooker.co.za/blog/2021/04/14/redundancy.html"
+    },
+    "http://brooker.co.za/blog/2021/04/19/latency": {
+      "fetched_at": "2026-11-29T18:04:05.433446+00:00",
+      "path": "raw/articles/2021-04-19-tail-latency-might-matter-more-than-you-think.md",
+      "source": "Marc Brooker",
+      "title": "Tail Latency Might Matter More Than You Think",
+      "url": "http://brooker.co.za/blog/2021/04/19/latency.html"
+    },
+    "http://brooker.co.za/blog/2021/05/24/metastable": {
+      "fetched_at": "2026-11-29T18:04:05.369607+00:00",
+      "path": "raw/articles/2021-05-24-metastability-and-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Metastability and Distributed Systems",
+      "url": "http://brooker.co.za/blog/2021/05/24/metastable.html"
+    },
+    "http://brooker.co.za/blog/2021/08/05/utilization": {
+      "fetched_at": "2026-11-29T18:04:05.303285+00:00",
+      "path": "raw/articles/2021-08-05-latency-sneaks-up-on-you.md",
+      "source": "Marc Brooker",
+      "title": "Latency Sneaks Up On You",
+      "url": "http://brooker.co.za/blog/2021/08/05/utilization.html"
+    },
+    "http://brooker.co.za/blog/2021/08/11/arecibo": {
+      "fetched_at": "2026-11-29T18:04:05.235641+00:00",
+      "path": "raw/articles/2021-08-11-my-proposal-for-arecibo-drones.md",
+      "source": "Marc Brooker",
+      "title": "My Proposal for Arecibo: Drones",
+      "url": "http://brooker.co.za/blog/2021/08/11/arecibo.html"
+    },
+    "http://brooker.co.za/blog/2021/08/27/caches": {
+      "fetched_at": "2026-11-29T18:04:05.169354+00:00",
+      "path": "raw/articles/2021-08-27-caches-modes-and-unstable-systems.md",
+      "source": "Marc Brooker",
+      "title": "Caches, Modes, and Unstable Systems",
+      "url": "http://brooker.co.za/blog/2021/08/27/caches.html"
+    },
+    "http://brooker.co.za/blog/2021/10/20/simulation": {
+      "filtered_at": "2026-11-29T18:04:05.106392+00:00",
+      "reason": "min_words:281<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Serial, Parallel, and Quorum Latencies",
+      "url": "http://brooker.co.za/blog/2021/10/20/simulation.html"
+    },
+    "http://brooker.co.za/blog/2021/11/16/paxos": {
+      "fetched_at": "2026-11-29T18:04:05.056564+00:00",
+      "path": "raw/articles/2021-11-16-the-bug-in-paxos-made-simple.md",
+      "source": "Marc Brooker",
+      "title": "The Bug in Paxos Made Simple",
+      "url": "http://brooker.co.za/blog/2021/11/16/paxos.html"
+    },
+    "http://brooker.co.za/blog/2022/01/19/predictability": {
+      "fetched_at": "2026-11-29T18:04:04.989876+00:00",
+      "path": "raw/articles/2022-01-19-dynamodb-s-best-feature-predictability.md",
+      "source": "Marc Brooker",
+      "title": "DynamoDB's Best Feature: Predictability",
+      "url": "http://brooker.co.za/blog/2022/01/19/predictability.html"
+    },
+    "http://brooker.co.za/blog/2022/01/31/deployments": {
+      "fetched_at": "2026-11-29T18:04:04.921305+00:00",
+      "path": "raw/articles/2022-01-31-software-deployment-speed-and-safety.md",
+      "source": "Marc Brooker",
+      "title": "Software Deployment, Speed, and Safety",
+      "url": "http://brooker.co.za/blog/2022/01/31/deployments.html"
+    },
+    "http://brooker.co.za/blog/2022/02/16/circuit-breakers": {
+      "fetched_at": "2026-11-29T18:04:04.856486+00:00",
+      "path": "raw/articles/2022-02-16-will-circuit-breakers-solve-my-problems.md",
+      "source": "Marc Brooker",
+      "title": "Will circuit breakers solve my problems?",
+      "url": "http://brooker.co.za/blog/2022/02/16/circuit-breakers.html"
+    },
+    "http://brooker.co.za/blog/2022/02/28/retries": {
+      "fetched_at": "2026-11-29T18:04:04.799485+00:00",
+      "path": "raw/articles/2022-02-28-fixing-retries-with-token-buckets-and-circuit-breakers.md",
+      "source": "Marc Brooker",
+      "title": "Fixing retries with token buckets and circuit breakers",
+      "url": "http://brooker.co.za/blog/2022/02/28/retries.html"
+    },
+    "http://brooker.co.za/blog/2022/04/11/simulation": {
+      "fetched_at": "2026-11-29T18:04:04.741608+00:00",
+      "path": "raw/articles/2022-04-11-simple-simulations-for-system-builders.md",
+      "source": "Marc Brooker",
+      "title": "Simple Simulations for System Builders",
+      "url": "http://brooker.co.za/blog/2022/04/11/simulation.html"
+    },
+    "http://brooker.co.za/blog/2022/05/03/simplicity": {
+      "fetched_at": "2026-11-29T18:04:04.673197+00:00",
+      "path": "raw/articles/2022-05-03-what-is-a-simple-system.md",
+      "source": "Marc Brooker",
+      "title": "What is a simple system?",
+      "url": "http://brooker.co.za/blog/2022/05/03/simplicity.html"
+    },
+    "http://brooker.co.za/blog/2022/06/02/formal": {
+      "fetched_at": "2026-11-29T18:04:04.598477+00:00",
+      "path": "raw/articles/2022-06-02-formal-methods-only-solve-half-my-problems.md",
+      "source": "Marc Brooker",
+      "title": "Formal Methods Only Solve Half My Problems",
+      "url": "http://brooker.co.za/blog/2022/06/02/formal.html"
+    },
+    "http://brooker.co.za/blog/2022/07/12/dynamodb": {
+      "fetched_at": "2026-11-29T18:04:04.536098+00:00",
+      "path": "raw/articles/2022-07-12-the-dynamodb-paper.md",
+      "source": "Marc Brooker",
+      "title": "The DynamoDB paper",
+      "url": "http://brooker.co.za/blog/2022/07/12/dynamodb.html"
+    },
+    "http://brooker.co.za/blog/2022/07/29/getting-into-tla": {
+      "fetched_at": "2026-11-29T18:04:04.470710+00:00",
+      "path": "raw/articles/2022-07-29-getting-into-formal-specification-and-getting-my-team-into-it-too.md",
+      "source": "Marc Brooker",
+      "title": "Getting into formal specification, and getting my team into it too",
+      "url": "http://brooker.co.za/blog/2022/07/29/getting-into-tla.html"
+    },
+    "http://brooker.co.za/blog/2022/08/11/backoff": {
+      "fetched_at": "2026-11-29T18:04:04.408032+00:00",
+      "path": "raw/articles/2022-08-11-what-is-backoff-for.md",
+      "source": "Marc Brooker",
+      "title": "What is Backoff For?",
+      "url": "http://brooker.co.za/blog/2022/08/11/backoff.html"
+    },
+    "http://brooker.co.za/blog/2022/09/02/ecdf": {
+      "fetched_at": "2026-11-29T18:04:04.351049+00:00",
+      "path": "raw/articles/2022-09-02-histogram-vs-ecdf.md",
+      "source": "Marc Brooker",
+      "title": "Histogram vs eCDF",
+      "url": "http://brooker.co.za/blog/2022/09/02/ecdf.html"
+    },
+    "http://brooker.co.za/blog/2022/10/04/commitment": {
+      "fetched_at": "2026-11-29T18:04:04.296700+00:00",
+      "path": "raw/articles/2022-10-04-atomic-commitment-the-unscalability-protocol.md",
+      "source": "Marc Brooker",
+      "title": "Atomic Commitment: The Unscalability Protocol",
+      "url": "http://brooker.co.za/blog/2022/10/04/commitment.html"
+    },
+    "http://brooker.co.za/blog/2022/10/21/nudge": {
+      "fetched_at": "2026-11-29T18:04:04.241236+00:00",
+      "path": "raw/articles/2022-10-21-give-your-tail-a-nudge.md",
+      "source": "Marc Brooker",
+      "title": "Give Your Tail a Nudge",
+      "url": "http://brooker.co.za/blog/2022/10/21/nudge.html"
+    },
+    "http://brooker.co.za/blog/2022/11/08/writing": {
+      "fetched_at": "2026-11-29T18:04:04.181342+00:00",
+      "path": "raw/articles/2022-11-08-writing-is-magic.md",
+      "source": "Marc Brooker",
+      "title": "Writing Is Magic",
+      "url": "http://brooker.co.za/blog/2022/11/08/writing.html"
+    },
+    "http://brooker.co.za/blog/2022/11/22/manifesto": {
+      "fetched_at": "2026-11-29T18:04:04.121423+00:00",
+      "path": "raw/articles/2022-11-22-amazon-s-distributed-computing-manifesto.md",
+      "source": "Marc Brooker",
+      "title": "Amazon's Distributed Computing Manifesto",
+      "url": "http://brooker.co.za/blog/2022/11/22/manifesto.html"
+    },
+    "http://brooker.co.za/blog/2022/11/29/snapstart": {
+      "fetched_at": "2026-11-29T18:04:04.059725+00:00",
+      "path": "raw/articles/2022-11-29-lambda-snapstart-and-snapshots-as-a-tool-for-system-builders.md",
+      "source": "Marc Brooker",
+      "title": "Lambda Snapstart, and snapshots as a tool for system builders",
+      "url": "http://brooker.co.za/blog/2022/11/29/snapstart.html"
+    },
+    "http://brooker.co.za/blog/2022/12/15/thumb": {
+      "fetched_at": "2026-11-29T18:04:03.978377+00:00",
+      "path": "raw/articles/2022-12-15-under-my-thumb-insight-behind-the-rules.md",
+      "source": "Marc Brooker",
+      "title": "Under My Thumb: Insight Behind the Rules",
+      "url": "http://brooker.co.za/blog/2022/12/15/thumb.html"
+    },
+    "http://brooker.co.za/blog/2023/01/06/erasure": {
+      "fetched_at": "2026-11-29T18:04:03.901514+00:00",
+      "path": "raw/articles/2023-01-06-erasure-coding-versus-tail-latency.md",
+      "source": "Marc Brooker",
+      "title": "Erasure Coding versus Tail Latency",
+      "url": "http://brooker.co.za/blog/2023/01/06/erasure.html"
+    },
+    "http://brooker.co.za/blog/2023/01/30/nosql": {
+      "fetched_at": "2026-11-29T18:04:03.841519+00:00",
+      "path": "raw/articles/2023-01-30-nosql-the-baby-and-the-bathwater.md",
+      "source": "Marc Brooker",
+      "title": "NoSQL: The Baby and the Bathwater",
+      "url": "http://brooker.co.za/blog/2023/01/30/nosql.html"
+    },
+    "http://brooker.co.za/blog/2023/02/07/hot-keys": {
+      "fetched_at": "2026-11-29T18:04:03.761192+00:00",
+      "path": "raw/articles/2023-02-07-hot-keys-scalability-and-the-zipf-distribution.md",
+      "source": "Marc Brooker",
+      "title": "Hot Keys, Scalability, and the Zipf Distribution",
+      "url": "http://brooker.co.za/blog/2023/02/07/hot-keys.html"
+    },
+    "http://brooker.co.za/blog/2023/03/07/false-sharing": {
+      "fetched_at": "2026-11-29T18:04:03.695357+00:00",
+      "path": "raw/articles/2023-03-07-false-sharing-versus-perfect-placement.md",
+      "source": "Marc Brooker",
+      "title": "False Sharing versus Perfect Placement",
+      "url": "http://brooker.co.za/blog/2023/03/07/false-sharing.html"
+    },
+    "http://brooker.co.za/blog/2023/03/23/economics": {
+      "fetched_at": "2026-11-29T18:04:03.630727+00:00",
+      "path": "raw/articles/2023-03-23-surprising-scalability-of-multitenancy.md",
+      "source": "Marc Brooker",
+      "title": "Surprising Scalability of Multitenancy",
+      "url": "http://brooker.co.za/blog/2023/03/23/economics.html"
+    },
+    "http://brooker.co.za/blog/2023/04/20/hobbies": {
+      "fetched_at": "2026-11-29T18:04:03.556590+00:00",
+      "path": "raw/articles/2023-04-20-the-four-hobbies-and-apparent-expertise.md",
+      "source": "Marc Brooker",
+      "title": "The Four Hobbies, and Apparent Expertise",
+      "url": "http://brooker.co.za/blog/2023/04/20/hobbies.html"
+    },
+    "http://brooker.co.za/blog/2023/05/10/open-closed": {
+      "fetched_at": "2026-11-29T18:04:03.499800+00:00",
+      "path": "raw/articles/2023-05-10-open-and-closed-omission-and-collapse.md",
+      "source": "Marc Brooker",
+      "title": "Open and Closed, Omission and Collapse",
+      "url": "http://brooker.co.za/blog/2023/05/10/open-closed.html"
+    },
+    "http://brooker.co.za/blog/2023/05/23/snapshot-loading": {
+      "fetched_at": "2026-11-29T18:04:03.438482+00:00",
+      "path": "raw/articles/2023-05-23-container-loading-in-aws-lambda.md",
+      "source": "Marc Brooker",
+      "title": "Container Loading in AWS Lambda",
+      "url": "http://brooker.co.za/blog/2023/05/23/snapshot-loading.html"
+    },
+    "http://brooker.co.za/blog/2023/06/19/container": {
+      "filtered_at": "2026-11-29T18:04:03.379169+00:00",
+      "reason": "min_words:273<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "What is a container?",
+      "url": "http://brooker.co.za/blog/2023/06/19/container.html"
+    },
+    "http://brooker.co.za/blog/2023/06/23/belady": {
+      "fetched_at": "2026-11-29T18:04:03.331722+00:00",
+      "path": "raw/articles/2023-06-23-belady-s-anomaly-doesn-t-happen-often.md",
+      "source": "Marc Brooker",
+      "title": "Bélády's Anomaly Doesn't Happen Often",
+      "url": "http://brooker.co.za/blog/2023/06/23/belady.html"
+    },
+    "http://brooker.co.za/blog/2023/07/13/osdi": {
+      "fetched_at": "2026-11-29T18:04:03.255352+00:00",
+      "path": "raw/articles/2023-07-13-my-favorite-bits-of-osdi-atc-23.md",
+      "source": "Marc Brooker",
+      "title": "My Favorite Bits of OSDI/ATC'23",
+      "url": "http://brooker.co.za/blog/2023/07/13/osdi.html"
+    },
+    "http://brooker.co.za/blog/2023/07/28/ds-testing": {
+      "fetched_at": "2026-11-29T18:04:03.190521+00:00",
+      "path": "raw/articles/2023-07-28-invariants-a-better-debugger.md",
+      "source": "Marc Brooker",
+      "title": "Invariants: A Better Debugger?",
+      "url": "http://brooker.co.za/blog/2023/07/28/ds-testing.html"
+    },
+    "http://brooker.co.za/blog/2023/08/25/party-time": {
+      "fetched_at": "2026-11-29T18:04:03.121125+00:00",
+      "path": "raw/articles/2023-08-25-on-the-acoustics-of-cocktail-parties.md",
+      "source": "Marc Brooker",
+      "title": "On The Acoustics of Cocktail Parties",
+      "url": "http://brooker.co.za/blog/2023/08/25/party-time.html"
+    },
+    "http://brooker.co.za/blog/2023/09/08/exponential": {
+      "filtered_at": "2026-11-29T18:04:03.050509+00:00",
+      "reason": "min_words:357<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Exponential Value at Linear Cost",
+      "url": "http://brooker.co.za/blog/2023/09/08/exponential.html"
+    },
+    "http://brooker.co.za/blog/2023/09/21/audience": {
+      "fetched_at": "2026-11-29T18:04:03.002024+00:00",
+      "path": "raw/articles/2023-09-21-writing-for-somebody.md",
+      "source": "Marc Brooker",
+      "title": "Writing For Somebody",
+      "url": "http://brooker.co.za/blog/2023/09/21/audience.html"
+    },
+    "http://brooker.co.za/blog/2023/10/18/optimism": {
+      "fetched_at": "2026-11-29T18:04:02.934358+00:00",
+      "path": "raw/articles/2023-10-18-optimism-vs-pessimism-in-distributed-systems.md",
+      "source": "Marc Brooker",
+      "title": "Optimism vs Pessimism in Distributed Systems",
+      "url": "http://brooker.co.za/blog/2023/10/18/optimism.html"
+    },
+    "http://brooker.co.za/blog/2023/11/27/about-time": {
+      "fetched_at": "2026-11-29T18:04:02.861438+00:00",
+      "path": "raw/articles/2023-11-27-it-s-about-time.md",
+      "source": "Marc Brooker",
+      "title": "It's About Time!",
+      "url": "http://brooker.co.za/blog/2023/11/27/about-time.html"
+    },
+    "http://brooker.co.za/blog/2023/12/15/sieve": {
+      "fetched_at": "2026-11-29T18:04:02.773415+00:00",
+      "path": "raw/articles/2023-12-15-why-aren-t-we-sieve-ing.md",
+      "source": "Marc Brooker",
+      "title": "Why Aren't We SIEVE-ing?",
+      "url": "http://brooker.co.za/blog/2023/12/15/sieve.html"
+    },
+    "http://brooker.co.za/blog/2024/01/18/scalability": {
+      "fetched_at": "2026-11-29T18:04:02.703435+00:00",
+      "path": "raw/articles/2024-01-18-what-is-scalability-anyway.md",
+      "source": "Marc Brooker",
+      "title": "What is Scalability Anyway?",
+      "url": "http://brooker.co.za/blog/2024/01/18/scalability.html"
+    },
+    "http://brooker.co.za/blog/2024/01/23/big-deal": {
+      "fetched_at": "2026-11-29T18:04:02.650891+00:00",
+      "path": "raw/articles/2024-01-23-pat-s-big-deal-and-transaction-coordination.md",
+      "source": "Marc Brooker",
+      "title": "Pat's Big Deal, and Transaction Coordination",
+      "url": "http://brooker.co.za/blog/2024/01/23/big-deal.html"
+    },
+    "http://brooker.co.za/blog/2024/02/06/time": {
+      "fetched_at": "2026-11-29T18:04:02.574831+00:00",
+      "path": "raw/articles/2024-02-06-how-do-you-spend-your-time.md",
+      "source": "Marc Brooker",
+      "title": "How Do You Spend Your Time?",
+      "url": "http://brooker.co.za/blog/2024/02/06/time.html"
+    },
+    "http://brooker.co.za/blog/2024/02/12/parameters": {
+      "fetched_at": "2026-11-29T18:04:02.504140+00:00",
+      "path": "raw/articles/2024-02-12-better-benchmarks-through-graphs.md",
+      "source": "Marc Brooker",
+      "title": "Better Benchmarks Through Graphs",
+      "url": "http://brooker.co.za/blog/2024/02/12/parameters.html"
+    },
+    "http://brooker.co.za/blog/2024/03/04/mousetrap": {
+      "fetched_at": "2026-11-29T18:04:02.434346+00:00",
+      "path": "raw/articles/2024-03-04-the-builder-s-guide-to-better-mousetraps.md",
+      "source": "Marc Brooker",
+      "title": "The Builder's Guide to Better Mousetraps",
+      "url": "http://brooker.co.za/blog/2024/03/04/mousetrap.html"
+    },
+    "http://brooker.co.za/blog/2024/03/25/needles": {
+      "fetched_at": "2026-11-29T18:04:02.361149+00:00",
+      "path": "raw/articles/2024-03-25-finding-needles-in-a-haystack-with-best-of-k.md",
+      "source": "Marc Brooker",
+      "title": "Finding Needles in a Haystack with Best-of-K",
+      "url": "http://brooker.co.za/blog/2024/03/25/needles.html"
+    },
+    "http://brooker.co.za/blog/2024/04/17/formal": {
+      "fetched_at": "2026-11-29T18:04:02.296568+00:00",
+      "path": "raw/articles/2024-04-17-formal-methods-just-good-engineering-practice.md",
+      "source": "Marc Brooker",
+      "title": "Formal Methods: Just Good Engineering Practice?",
+      "url": "http://brooker.co.za/blog/2024/04/17/formal.html"
+    },
+    "http://brooker.co.za/blog/2024/04/25/memorydb": {
+      "fetched_at": "2026-11-29T18:04:02.230553+00:00",
+      "path": "raw/articles/2024-04-25-memorydb-speed-durability-and-composition.md",
+      "source": "Marc Brooker",
+      "title": "MemoryDB: Speed, Durability, and Composition.",
+      "url": "http://brooker.co.za/blog/2024/04/25/memorydb.html"
+    },
+    "http://brooker.co.za/blog/2024/05/09/nagle": {
+      "fetched_at": "2026-11-29T18:04:02.157319+00:00",
+      "path": "raw/articles/2024-05-09-it-s-always-tcp-nodelay-every-damn-time.md",
+      "source": "Marc Brooker",
+      "title": "It's always TCP_NODELAY. Every damn time.",
+      "url": "http://brooker.co.za/blog/2024/05/09/nagle.html"
+    },
+    "http://brooker.co.za/blog/2024/06/04/scale": {
+      "fetched_at": "2026-11-29T18:04:02.098399+00:00",
+      "path": "raw/articles/2024-06-04-not-just-scale.md",
+      "source": "Marc Brooker",
+      "title": "Not Just Scale",
+      "url": "http://brooker.co.za/blog/2024/06/04/scale.html"
+    },
+    "http://brooker.co.za/blog/2024/07/25/cap-again": {
+      "fetched_at": "2026-11-29T18:04:02.031334+00:00",
+      "path": "raw/articles/2024-07-25-let-s-consign-cap-to-the-cabinet-of-curiosities.md",
+      "source": "Marc Brooker",
+      "title": "Let's Consign CAP to the Cabinet of Curiosities",
+      "url": "http://brooker.co.za/blog/2024/07/25/cap-again.html"
+    },
+    "http://brooker.co.za/blog/2024/07/29/aurora-serverless": {
+      "fetched_at": "2026-11-29T18:04:01.960029+00:00",
+      "path": "raw/articles/2024-07-29-resource-management-in-aurora-serverless.md",
+      "source": "Marc Brooker",
+      "title": "Resource Management in Aurora Serverless",
+      "url": "http://brooker.co.za/blog/2024/07/29/aurora-serverless.html"
+    },
+    "http://brooker.co.za/blog/2024/08/14/gc-metastable": {
+      "fetched_at": "2026-11-29T18:04:01.886585+00:00",
+      "path": "raw/articles/2024-08-14-garbage-collection-and-metastability.md",
+      "source": "Marc Brooker",
+      "title": "Garbage Collection and Metastability",
+      "url": "http://brooker.co.za/blog/2024/08/14/gc-metastable.html"
+    },
+    "http://brooker.co.za/blog/2024/11/14/lambda-ten-years": {
+      "fetched_at": "2026-11-29T18:04:01.809103+00:00",
+      "path": "raw/articles/2024-11-14-ten-years-of-aws-lambda.md",
+      "source": "Marc Brooker",
+      "title": "Ten Years of AWS Lambda",
+      "url": "http://brooker.co.za/blog/2024/11/14/lambda-ten-years.html"
+    },
+    "http://brooker.co.za/blog/2024/12/03/aurora-dsql": {
+      "fetched_at": "2026-11-29T18:04:01.730417+00:00",
+      "path": "raw/articles/2024-12-03-dsql-vignette-aurora-dsql-and-a-personal-story.md",
+      "source": "Marc Brooker",
+      "title": "DSQL Vignette: Aurora DSQL, and A Personal Story",
+      "url": "http://brooker.co.za/blog/2024/12/03/aurora-dsql.html"
+    },
+    "http://brooker.co.za/blog/2024/12/04/inside-dsql": {
+      "fetched_at": "2026-11-29T18:04:01.656999+00:00",
+      "path": "raw/articles/2024-12-04-dsql-vignette-reads-and-compute.md",
+      "source": "Marc Brooker",
+      "title": "DSQL Vignette: Reads and Compute",
+      "url": "http://brooker.co.za/blog/2024/12/04/inside-dsql.html"
+    },
+    "http://brooker.co.za/blog/2024/12/05/inside-dsql-writes": {
+      "fetched_at": "2026-11-29T18:04:01.589183+00:00",
+      "path": "raw/articles/2024-12-05-dsql-vignette-transactions-and-durability.md",
+      "source": "Marc Brooker",
+      "title": "DSQL Vignette: Transactions and Durability",
+      "url": "http://brooker.co.za/blog/2024/12/05/inside-dsql-writes.html"
+    },
+    "http://brooker.co.za/blog/2024/12/06/inside-dsql-cap": {
+      "fetched_at": "2026-11-29T18:04:01.517773+00:00",
+      "path": "raw/articles/2024-12-06-dsql-vignette-wait-isn-t-that-impossible.md",
+      "source": "Marc Brooker",
+      "title": "DSQL Vignette: Wait! Isn't That Impossible?",
+      "url": "http://brooker.co.za/blog/2024/12/06/inside-dsql-cap.html"
+    },
+    "http://brooker.co.za/blog/2024/12/17/occ-and-isolation": {
+      "fetched_at": "2026-11-29T18:04:01.447212+00:00",
+      "path": "raw/articles/2024-12-17-snapshot-isolation-vs-serializability.md",
+      "source": "Marc Brooker",
+      "title": "Snapshot Isolation vs Serializability",
+      "url": "http://brooker.co.za/blog/2024/12/17/occ-and-isolation.html"
+    },
+    "http://brooker.co.za/blog/2025/02/04/versioning": {
+      "fetched_at": "2026-11-29T18:04:01.369014+00:00",
+      "path": "raw/articles/2025-02-04-versioning-versus-coordination.md",
+      "source": "Marc Brooker",
+      "title": "Versioning versus Coordination",
+      "url": "http://brooker.co.za/blog/2025/02/04/versioning.html"
+    },
+    "http://brooker.co.za/blog/2025/02/05/feketes": {
+      "fetched_at": "2026-11-29T18:04:01.303184+00:00",
+      "path": "raw/articles/2025-02-05-what-fekete-s-anomaly-can-teach-us-about-isolation.md",
+      "source": "Marc Brooker",
+      "title": "What Fekete's Anomaly Can Teach Us About Isolation",
+      "url": "http://brooker.co.za/blog/2025/02/05/feketes.html"
+    },
+    "http://brooker.co.za/blog/2025/03/25/two-queues": {
+      "fetched_at": "2026-11-29T18:04:01.221808+00:00",
+      "path": "raw/articles/2025-03-25-one-or-two-how-many-queues.md",
+      "source": "Marc Brooker",
+      "title": "One or Two? How Many Queues?",
+      "url": "http://brooker.co.za/blog/2025/03/25/two-queues.html"
+    },
+    "http://brooker.co.za/blog/2025/04/17/decomposing": {
+      "fetched_at": "2026-11-29T18:04:01.164596+00:00",
+      "path": "raw/articles/2025-04-17-decomposing-aurora-dsql.md",
+      "source": "Marc Brooker",
+      "title": "Decomposing Aurora DSQL",
+      "url": "http://brooker.co.za/blog/2025/04/17/decomposing.html"
+    },
+    "http://brooker.co.za/blog/2025/05/20/icpe": {
+      "fetched_at": "2026-11-29T18:04:01.106158+00:00",
+      "path": "raw/articles/2025-05-20-good-performance-for-bad-days.md",
+      "source": "Marc Brooker",
+      "title": "Good Performance for Bad Days",
+      "url": "http://brooker.co.za/blog/2025/05/20/icpe.html"
+    },
+    "http://brooker.co.za/blog/2025/06/02/hotos": {
+      "fetched_at": "2026-11-29T18:04:01.033292+00:00",
+      "path": "raw/articles/2025-06-02-systems-fun-at-hotos.md",
+      "source": "Marc Brooker",
+      "title": "Systems Fun at HotOS",
+      "url": "http://brooker.co.za/blog/2025/06/02/hotos.html"
+    },
+    "http://brooker.co.za/blog/2025/06/20/career": {
+      "fetched_at": "2026-11-29T18:04:00.963607+00:00",
+      "path": "raw/articles/2025-06-20-career-advice-or-something-like-it.md",
+      "source": "Marc Brooker",
+      "title": "Career advice, or something like it",
+      "url": "http://brooker.co.za/blog/2025/06/20/career.html"
+    },
+    "http://brooker.co.za/blog/2025/08/12/llms-as-components": {
+      "fetched_at": "2026-11-29T18:04:00.897307+00:00",
+      "path": "raw/articles/2025-08-12-llms-as-parts-of-systems.md",
+      "source": "Marc Brooker",
+      "title": "LLMs as Parts of Systems",
+      "url": "http://brooker.co.za/blog/2025/08/12/llms-as-components.html"
+    },
+    "http://brooker.co.za/blog/2025/08/15/dynamo-dynamodb-dsql": {
+      "fetched_at": "2026-11-29T18:04:00.843416+00:00",
+      "path": "raw/articles/2025-08-15-dynamo-dynamodb-and-aurora-dsql.md",
+      "source": "Marc Brooker",
+      "title": "Dynamo, DynamoDB, and Aurora DSQL",
+      "url": "http://brooker.co.za/blog/2025/08/15/dynamo-dynamodb-dsql.html"
+    },
+    "http://brooker.co.za/blog/2025/09/18/firecracker": {
+      "fetched_at": "2026-11-29T18:04:00.777076+00:00",
+      "path": "raw/articles/2025-09-18-seven-years-of-firecracker.md",
+      "source": "Marc Brooker",
+      "title": "Seven Years of Firecracker",
+      "url": "http://brooker.co.za/blog/2025/09/18/firecracker.html"
+    },
+    "http://brooker.co.za/blog/2025/10/05/locality": {
+      "fetched_at": "2026-11-29T18:04:00.707762+00:00",
+      "path": "raw/articles/2025-10-05-locality-and-temporal-spatial-hypothesis.md",
+      "source": "Marc Brooker",
+      "title": "Locality, and Temporal-Spatial Hypothesis",
+      "url": "http://brooker.co.za/blog/2025/10/05/locality.html"
+    },
+    "http://brooker.co.za/blog/2025/10/12/barbarians": {
+      "fetched_at": "2026-11-29T18:04:00.631837+00:00",
+      "path": "raw/articles/2025-10-12-is-systems-research-really-just-about-making-numbers-bigger.md",
+      "source": "Marc Brooker",
+      "title": "Is Systems Research Really Just About Making Numbers Bigger?",
+      "url": "http://brooker.co.za/blog/2025/10/12/barbarians.html"
+    },
+    "http://brooker.co.za/blog/2025/10/22/uuidv7": {
+      "fetched_at": "2026-11-29T18:04:00.565919+00:00",
+      "path": "raw/articles/2025-10-22-fixing-uuidv7-for-database-use-cases.md",
+      "source": "Marc Brooker",
+      "title": "Fixing UUIDv7 (for database use-cases)",
+      "url": "http://brooker.co.za/blog/2025/10/22/uuidv7.html"
+    },
+    "http://brooker.co.za/blog/2025/11/02/thinking-dsql": {
+      "fetched_at": "2026-11-29T18:04:00.511793+00:00",
+      "path": "raw/articles/2025-11-02-dsql-simplifying-architectures.md",
+      "source": "Marc Brooker",
+      "title": "DSQL: Simplifying Architectures",
+      "url": "http://brooker.co.za/blog/2025/11/02/thinking-dsql.html"
+    },
+    "http://brooker.co.za/blog/2025/11/18/consistency": {
+      "fetched_at": "2026-11-29T18:04:00.435255+00:00",
+      "path": "raw/articles/2025-11-18-why-strong-consistency.md",
+      "source": "Marc Brooker",
+      "title": "Why Strong Consistency?",
+      "url": "http://brooker.co.za/blog/2025/11/18/consistency.html"
+    },
+    "http://brooker.co.za/blog/2025/11/20/what-now": {
+      "fetched_at": "2026-11-29T18:04:00.372433+00:00",
+      "path": "raw/articles/2025-11-20-what-now-handling-errors-in-large-systems.md",
+      "source": "Marc Brooker",
+      "title": "What Now? Handling Errors in Large Systems",
+      "url": "http://brooker.co.za/blog/2025/11/20/what-now.html"
+    },
+    "http://brooker.co.za/blog/2025/12/15/database-for-ssd": {
+      "fetched_at": "2026-11-29T18:04:00.314737+00:00",
+      "path": "raw/articles/2025-12-15-what-does-a-database-for-ssds-look-like.md",
+      "source": "Marc Brooker",
+      "title": "What Does a Database for SSDs Look Like?",
+      "url": "http://brooker.co.za/blog/2025/12/15/database-for-ssd.html"
+    },
+    "http://brooker.co.za/blog/2025/12/16/natural-language": {
+      "fetched_at": "2026-11-29T18:04:00.253508+00:00",
+      "path": "raw/articles/2025-12-16-on-the-success-of-natural-language-programming.md",
+      "source": "Marc Brooker",
+      "title": "On the success of 'natural language programming'",
+      "url": "http://brooker.co.za/blog/2025/12/16/natural-language.html"
+    },
+    "http://brooker.co.za/blog/2026/01/12/agent-box": {
+      "fetched_at": "2026-11-29T18:04:00.192973+00:00",
+      "path": "raw/articles/2026-01-12-agent-safety-is-a-box.md",
+      "source": "Marc Brooker",
+      "title": "Agent Safety is a Box",
+      "url": "http://brooker.co.za/blog/2026/01/12/agent-box.html"
+    },
+    "http://brooker.co.za/blog/2026/01/21/pass-k": {
+      "filtered_at": "2026-11-29T18:04:00.122155+00:00",
+      "reason": "min_words:302<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Pass@k is Mostly Bunk",
+      "url": "http://brooker.co.za/blog/2026/01/21/pass-k.html"
+    },
+    "http://brooker.co.za/blog/2026/02/07/you-are-here": {
+      "fetched_at": "2026-11-29T18:04:00.073199+00:00",
+      "path": "raw/articles/2026-02-07-you-are-here.md",
+      "source": "Marc Brooker",
+      "title": "You Are Here",
+      "url": "http://brooker.co.za/blog/2026/02/07/you-are-here.html"
+    },
+    "http://brooker.co.za/blog/2026/02/25/sfq": {
+      "fetched_at": "2026-11-29T18:04:00.021419+00:00",
+      "path": "raw/articles/2026-02-25-sfq-simple-stateless-stochastic-fairness.md",
+      "source": "Marc Brooker",
+      "title": "SFQ: Simple, Stateless, Stochastic Fairness",
+      "url": "http://brooker.co.za/blog/2026/02/25/sfq.html"
+    },
+    "http://brooker.co.za/blog/2026/03/18/apprentice": {
+      "filtered_at": "2026-11-29T18:03:59.969267+00:00",
+      "reason": "min_words:370<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Music To Build Agents By",
+      "url": "http://brooker.co.za/blog/2026/03/18/apprentice.html"
+    },
+    "http://brooker.co.za/blog/2026/03/20/ic-leadership": {
+      "fetched_at": "2026-11-29T18:03:59.919489+00:00",
+      "path": "raw/articles/2026-03-20-my-heuristics-are-wrong-what-now.md",
+      "source": "Marc Brooker",
+      "title": "My heuristics are wrong. What now?",
+      "url": "http://brooker.co.za/blog/2026/03/20/ic-leadership.html"
+    },
+    "http://brooker.co.za/blog/2026/03/25/ic-junior": {
+      "fetched_at": "2026-11-29T18:03:59.868617+00:00",
+      "path": "raw/articles/2026-03-25-what-about-juniors.md",
+      "source": "Marc Brooker",
+      "title": "What about juniors?",
+      "url": "http://brooker.co.za/blog/2026/03/25/ic-junior.html"
+    },
+    "http://brooker.co.za/blog/2026/04/09/waterfall-vs-spec": {
+      "fetched_at": "2026-11-29T18:03:59.807749+00:00",
+      "path": "raw/articles/2026-04-09-spec-driven-development-isn-t-waterfall.md",
+      "source": "Marc Brooker",
+      "title": "Spec Driven Development isn't Waterfall",
+      "url": "http://brooker.co.za/blog/2026/04/09/waterfall-vs-spec.html"
+    },
+    "http://brooker.co.za/blog/2026/04/30/be-right": {
+      "fetched_at": "2026-11-29T18:03:59.751810+00:00",
+      "path": "raw/articles/2026-04-30-it-s-time-to-be-right.md",
+      "source": "Marc Brooker",
+      "title": "It's time to be right.",
+      "url": "http://brooker.co.za/blog/2026/04/30/be-right.html"
+    },
+    "http://brooker.co.za/blog/2026/05/18/whats-easy-whats-hard": {
+      "fetched_at": "2026-11-29T18:03:59.685909+00:00",
+      "path": "raw/articles/2026-05-18-what-s-easy-now-what-s-hard-now.md",
+      "source": "Marc Brooker",
+      "title": "What's Easy Now? What's Hard Now?",
+      "url": "http://brooker.co.za/blog/2026/05/18/whats-easy-whats-hard.html"
+    },
+    "http://brooker.co.za/blog/2026/05/20/hypothesis": {
+      "filtered_at": "2026-11-29T18:03:59.613940+00:00",
+      "reason": "min_words:51<400",
+      "source": "Marc Brooker",
+      "status": "skipped_filter",
+      "title": "Agentic software development hypothesis",
+      "url": "http://brooker.co.za/blog/2026/05/20/hypothesis.html"
+    },
+    "http://brooker.co.za/blog/2026/06/18/my-blog-and-ai": {
+      "fetched_at": "2026-11-29T18:03:59.556391+00:00",
+      "path": "raw/articles/2026-06-18-is-this-blog-written-by-ai.md",
+      "source": "Marc Brooker",
+      "title": "Is this blog written by AI?",
+      "url": "http://brooker.co.za/blog/2026/06/18/my-blog-and-ai.html"
+    },
+    "http://brooker.co.za/blog/2026/06/19/waiting": {
+      "fetched_at": "2026-11-29T18:03:59.501722+00:00",
+      "path": "raw/articles/2026-06-19-meet-alice-alice-is-impatient.md",
+      "source": "Marc Brooker",
+      "title": "Meet Alice. Alice is impatient.",
+      "url": "http://brooker.co.za/blog/2026/06/19/waiting.html"
+    },
+    "http://brooker.co.za/blog/2026/07/19/dsql-paper": {
+      "fetched_at": "2026-11-29T18:03:59.445342+00:00",
+      "path": "raw/articles/2026-07-19-aurora-dsql-scalable-multi-region-oltp.md",
+      "source": "Marc Brooker",
+      "title": "Aurora DSQL: Scalable, Multi-Region OLTP",
+      "url": "http://brooker.co.za/blog/2026/07/19/dsql-paper.html"
+    },
+    "http://brooker.co.za/blog/2026/07/29/lorenz-and-little": {
+      "fetched_at": "2026-11-29T18:03:59.383857+00:00",
+      "path": "raw/articles/2026-07-29-lorenz-and-little-how-much-does-your-tail-cost.md",
+      "source": "Marc Brooker",
+      "title": "Lorenz and Little: How Much Does Your Tail Cost?",
+      "url": "http://brooker.co.za/blog/2026/07/29/lorenz-and-little.html"
+    },
+    "http://brooker.co.za/blog/2026/09/28/engineering-system-one": {
+      "fetched_at": "2026-11-29T18:03:59.317822+00:00",
+      "path": "raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md",
+      "source": "Marc Brooker",
+      "title": "Small Decisions: Engineering a Leading Model",
+      "url": "http://brooker.co.za/blog/2026/09/28/engineering-system-one.html"
+    },
+    "http://brooker.co.za/blog/2026/10/04/encoders": {
+      "fetched_at": "2026-11-29T18:03:59.259217+00:00",
+      "path": "raw/articles/2026-10-04-strands-decider-why-not-an-encoder.md",
+      "source": "Marc Brooker",
+      "title": "Strands Decider: Why Not an Encoder?",
+      "url": "http://brooker.co.za/blog/2026/10/04/encoders.html"
+    },
+    "http://brooker.co.za/blog/2026/10/23/animations": {
+      "fetched_at": "2026-11-29T18:03:59.194532+00:00",
+      "path": "raw/articles/2026-10-23-animations-for-system-builders-metastability-and-lost-writes.md",
+      "source": "Marc Brooker",
+      "title": "Animations for System Builders: Metastability and Lost Writes",
+      "url": "http://brooker.co.za/blog/2026/10/23/animations.html"
+    },
+    "http://brooker.co.za/blog/2026/11/16/understanding": {
+      "fetched_at": "2026-11-29T18:03:59.137182+00:00",
+      "path": "raw/articles/2026-11-16-what-does-it-mean-to-understand-what-we-built.md",
+      "source": "Marc Brooker",
+      "title": "What does it mean to understand what we built?",
+      "url": "http://brooker.co.za/blog/2026/11/16/understanding.html"
+    },
+    "http://brooker.co.za/blog/2026/11/18/workload-mix": {
+      "fetched_at": "2026-11-29T18:03:59.079475+00:00",
+      "path": "raw/articles/2026-11-18-traffic-mix-matters.md",
+      "source": "Marc Brooker",
+      "title": "Traffic mix matters",
+      "url": "http://brooker.co.za/blog/2026/11/18/workload-mix.html"
+    },
+    "https://eugeneyan.com//speaking/ai-eng-summit/": {
+      "fetched_at": "2026-11-29T18:03:40.572297+00:00",
+      "path": "raw/articles/2023-10-09-ai-engineer-2023-keynote-building-blocks-for-llm-systems.md",
+      "source": "Eugene Yan",
+      "title": "AI Engineer 2023 Keynote - Building Blocks for LLM Systems",
+      "url": "https://eugeneyan.com/speaking/ai-eng-summit"
+    },
+    "https://eugeneyan.com//speaking/aie-2024/": {
+      "fetched_at": "2026-11-29T18:03:39.036755+00:00",
+      "path": "raw/articles/2024-06-27-ai-engineer-2024-keynote-what-we-learned-from-a-year-of-llms.md",
+      "source": "Eugene Yan",
+      "title": "AI Engineer 2024 Keynote - What We Learned from a Year of LLMs",
+      "url": "https://eugeneyan.com/speaking/aie-2024"
+    },
+    "https://eugeneyan.com//speaking/aie-2025/": {
+      "filtered_at": "2026-11-29T18:03:37.441065+00:00",
+      "reason": "min_words:62<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "AI Engineer 2025 - Improving RecSys & Search with LLM techniques",
+      "url": "https://eugeneyan.com/speaking/aie-2025"
+    },
+    "https://eugeneyan.com//speaking/aie-2026/": {
+      "filtered_at": "2026-11-29T18:03:36.226217+00:00",
+      "reason": "min_words:128<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+      "url": "https://eugeneyan.com/speaking/aie-2026"
+    },
+    "https://eugeneyan.com//speaking/amazon-science-feature/": {
+      "fetched_at": "2026-11-29T18:03:43.940371+00:00",
+      "path": "raw/articles/2021-08-02-amazon-science-eugene-yan-and-the-art-of-writing-about-science.md",
+      "source": "Eugene Yan",
+      "title": "Amazon Science - Eugene Yan and the Art of Writing about Science",
+      "url": "https://eugeneyan.com/speaking/amazon-science-feature"
+    },
+    "https://eugeneyan.com//speaking/bukalapak-fireside/": {
+      "fetched_at": "2026-11-29T18:03:44.857568+00:00",
+      "path": "raw/articles/2021-03-28-bukalapak-fireside-chat-with-the-data-science-team.md",
+      "source": "Eugene Yan",
+      "title": "Bukalapak - Fireside Chat with the Data Science team",
+      "url": "https://eugeneyan.com/speaking/bukalapak-fireside"
+    },
+    "https://eugeneyan.com//speaking/data-science-and-agile-can-or-not-talk/": {
+      "fetched_at": "2026-11-29T18:03:51.059361+00:00",
+      "path": "raw/articles/2018-10-28-govtech-conference-data-science-and-agilecan-or-not.md",
+      "source": "Eugene Yan",
+      "title": "GovTech Conference - Data Science and Agile—Can or Not?",
+      "url": "https://eugeneyan.com/speaking/data-science-and-agile-can-or-not-talk"
+    },
+    "https://eugeneyan.com//speaking/data-science-challenges-impact-lazada-talk/": {
+      "fetched_at": "2026-11-29T18:03:51.247326+00:00",
+      "path": "raw/articles/2018-06-21-big-data-analytics-summit-data-science-challenges-lazada.md",
+      "source": "Eugene Yan",
+      "title": "Big Data & Analytics Summit - Data Science Challenges @ Lazada",
+      "url": "https://eugeneyan.com/speaking/data-science-challenges-impact-lazada-talk"
+    },
+    "https://eugeneyan.com//speaking/data-science-show-eugene-yan/": {
+      "filtered_at": "2026-11-29T18:03:43.368740+00:00",
+      "reason": "min_words:89<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "The Data Scientist Show - Building end-to-end ML systems",
+      "url": "https://eugeneyan.com/speaking/data-science-show-eugene-yan"
+    },
+    "https://eugeneyan.com//speaking/data-scientist-day-to-day/": {
+      "fetched_at": "2026-11-29T18:03:46.991542+00:00",
+      "path": "raw/articles/2020-09-21-careerfair-day-to-day-as-an-applied-scientist-at-amazon.md",
+      "source": "Eugene Yan",
+      "title": "CareerFair - Day-to-day as an Applied Scientist at Amazon",
+      "url": "https://eugeneyan.com/speaking/data-scientist-day-to-day"
+    },
+    "https://eugeneyan.com//speaking/datacast-eugeneyan/": {
+      "fetched_at": "2026-11-29T18:03:47.540602+00:00",
+      "path": "raw/articles/2020-09-03-datacast-podcast-effective-data-science-with-eugene-yan.md",
+      "source": "Eugene Yan",
+      "title": "Datacast Podcast - Effective Data Science with Eugene Yan",
+      "url": "https://eugeneyan.com/speaking/datacast-eugeneyan"
+    },
+    "https://eugeneyan.com//speaking/different-roles-in-data-talk/": {
+      "fetched_at": "2026-11-29T18:03:50.940769+00:00",
+      "path": "raw/articles/2019-01-17-datascience-sg-meetup-panel-on-the-different-roles-in-data.md",
+      "source": "Eugene Yan",
+      "title": "DataScience SG Meetup - Panel On the Different Roles in Data",
+      "url": "https://eugeneyan.com/speaking/different-roles-in-data-talk"
+    },
+    "https://eugeneyan.com//speaking/dssg-kaggle-top-3-percent-talk/": {
+      "filtered_at": "2026-11-29T18:03:52.732207+00:00",
+      "reason": "min_words:168<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "DataScience SG Meetup - How we got top 3% in Kaggle",
+      "url": "https://eugeneyan.com/speaking/dssg-kaggle-top-3-percent-talk"
+    },
+    "https://eugeneyan.com//speaking/hackathon-judge/": {
+      "filtered_at": "2026-11-29T18:03:38.669182+00:00",
+      "reason": "min_words:259<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Weights & Biases LLM-Evaluator Hackathon - Hackathon Judge",
+      "url": "https://eugeneyan.com/speaking/hackathon-judge"
+    },
+    "https://eugeneyan.com//speaking/how-to-get-started-in-data-science-talk/": {
+      "filtered_at": "2026-11-29T18:03:51.711316+00:00",
+      "reason": "min_words:78<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "SMU Masters in IT - How to get started in Data Science",
+      "url": "https://eugeneyan.com/speaking/how-to-get-started-in-data-science-talk"
+    },
+    "https://eugeneyan.com//speaking/insead-how-lazada-uses-data-talk/": {
+      "filtered_at": "2026-11-29T18:03:51.363222+00:00",
+      "reason": "min_words:361<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "INSEAD Lunchtime Talks - How Lazada uses Data",
+      "url": "https://eugeneyan.com/speaking/insead-how-lazada-uses-data-talk"
+    },
+    "https://eugeneyan.com//speaking/machine-learning-in-healthcare/": {
+      "fetched_at": "2026-11-29T18:03:45.339832+00:00",
+      "path": "raw/articles/2021-02-07-datatalksclub-building-an-ml-system-behind-the-scenes.md",
+      "source": "Eugene Yan",
+      "title": "DataTalksClub - Building an ML System; Behind the Scenes",
+      "url": "https://eugeneyan.com/speaking/machine-learning-in-healthcare"
+    },
+    "https://eugeneyan.com//speaking/machine-learning-in-production-for-healthcare-talk/": {
+      "fetched_at": "2026-11-29T18:03:50.289383+00:00",
+      "path": "raw/articles/2019-10-09-datascience-sg-x-odsc-meetup-applying-ml-to-healthcare.md",
+      "source": "Eugene Yan",
+      "title": "DataScience SG x ODSC Meetup - Applying ML to Healthcare",
+      "url": "https://eugeneyan.com/speaking/machine-learning-in-production-for-healthcare-talk"
+    },
+    "https://eugeneyan.com//speaking/machine-learning-largest-hospital-group-talk/": {
+      "fetched_at": "2026-11-29T18:03:50.722245+00:00",
+      "path": "raw/articles/2019-03-06-datax-a-production-ml-system-for-sea-s-biggest-hospital-group.md",
+      "source": "Eugene Yan",
+      "title": "DATAx - A Production ML system for SEA's Biggest Hospital Group",
+      "url": "https://eugeneyan.com/speaking/machine-learning-largest-hospital-group-talk"
+    },
+    "https://eugeneyan.com//speaking/mlops-community-recsys/": {
+      "filtered_at": "2026-11-29T18:03:43.790642+00:00",
+      "reason": "min_words:56<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "MLOps Community - System Design for RecSys & Search",
+      "url": "https://eugeneyan.com/speaking/mlops-community-recsys"
+    },
+    "https://eugeneyan.com//speaking/my-sharing-with-tech-in-asia-talk/": {
+      "fetched_at": "2026-11-29T18:03:51.658812+00:00",
+      "path": "raw/articles/2017-07-26-tech-in-asia-my-journey-in-data-science-and-advice-for-others.md",
+      "source": "Eugene Yan",
+      "title": "Tech in Asia - My Journey in Data Science and Advice for others",
+      "url": "https://eugeneyan.com/speaking/my-sharing-with-tech-in-asia-talk"
+    },
+    "https://eugeneyan.com//speaking/netflix-prs/": {
+      "filtered_at": "2026-11-29T18:03:39.087981+00:00",
+      "reason": "min_words:223<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Netflix PRS 2024 - Applying LLMs to Recommendation Experiences",
+      "url": "https://eugeneyan.com/speaking/netflix-prs"
+    },
+    "https://eugeneyan.com//speaking/nvidia-gtc-2025/": {
+      "filtered_at": "2026-11-29T18:03:37.811606+00:00",
+      "reason": "min_words:48<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "NVIDIA GTC 2025 - Building LLM-Powered Applications",
+      "url": "https://eugeneyan.com/speaking/nvidia-gtc-2025"
+    },
+    "https://eugeneyan.com//speaking/olx-group-keynote-asia-tech-giants-talk/": {
+      "fetched_at": "2026-11-29T18:03:50.337653+00:00",
+      "path": "raw/articles/2019-10-03-olx-prod-tech-2019-keynote-asia-s-tech-giants-superapps.md",
+      "source": "Eugene Yan",
+      "title": "OLX Prod Tech 2019 Keynote - Asia's Tech Giants & SuperApps",
+      "url": "https://eugeneyan.com/speaking/olx-group-keynote-asia-tech-giants-talk"
+    },
+    "https://eugeneyan.com//speaking/recommender-systems-beyond-the-baseline-talk/": {
+      "filtered_at": "2026-11-29T18:03:49.988186+00:00",
+      "reason": "min_words:228<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "DataScience SG Meetup - RecSys, Beyond the Baseline",
+      "url": "https://eugeneyan.com/speaking/recommender-systems-beyond-the-baseline-talk"
+    },
+    "https://eugeneyan.com//speaking/recsys2022-keynote/": {
+      "filtered_at": "2026-11-29T18:03:42.126254+00:00",
+      "reason": "min_words:312<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "RecSys 2022 Keynote - Is the Juice Worth the Squeeze?",
+      "url": "https://eugeneyan.com/speaking/recsys2022-keynote"
+    },
+    "https://eugeneyan.com//speaking/sf-data-meetup-recsys/": {
+      "filtered_at": "2026-11-29T18:03:44.120190+00:00",
+      "reason": "min_words:58<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "SF Big Analytics - System Design for RecSys & Search",
+      "url": "https://eugeneyan.com/speaking/sf-data-meetup-recsys"
+    },
+    "https://eugeneyan.com//speaking/shared-about-my-work-in-lazada-at-strata-hadoop-singapore-2016-talk/": {
+      "filtered_at": "2026-11-29T18:03:52.188827+00:00",
+      "reason": "min_words:64<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Strata x Hadoop 2016 - How Lazada Ranks Products",
+      "url": "https://eugeneyan.com/speaking/shared-about-my-work-in-lazada-at-strata-hadoop-singapore-2016-talk"
+    },
+    "https://eugeneyan.com//speaking/sharing-at-singapore-management-university-on-data-analytics-talk/": {
+      "filtered_at": "2026-11-29T18:03:51.527871+00:00",
+      "reason": "min_words:91<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "SMU - What is Data Analytics and How do I get into it?",
+      "url": "https://eugeneyan.com/speaking/sharing-at-singapore-management-university-on-data-analytics-talk"
+    },
+    "https://eugeneyan.com//speaking/talk-python/": {
+      "filtered_at": "2026-11-29T18:03:44.903420+00:00",
+      "reason": "min_words:121<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "TalkPython - What ML can Teach Us About Life",
+      "url": "https://eugeneyan.com/speaking/talk-python"
+    },
+    "https://eugeneyan.com//speaking/tds-author-spotlight/": {
+      "fetched_at": "2026-11-29T18:03:44.454186+00:00",
+      "path": "raw/articles/2021-06-02-towards-data-science-author-spotlight-with-eugene-yan.md",
+      "source": "Eugene Yan",
+      "title": "Towards Data Science - Author Spotlight with Eugene Yan",
+      "url": "https://eugeneyan.com/speaking/tds-author-spotlight"
+    },
+    "https://eugeneyan.com//speaking/writing-for-a-tech-career/": {
+      "fetched_at": "2026-11-29T18:03:45.555752+00:00",
+      "path": "raw/articles/2021-01-17-datatalksclub-the-importance-of-writing-in-a-tech-career.md",
+      "source": "Eugene Yan",
+      "title": "DataTalksClub - The Importance Of Writing In A Tech Career",
+      "url": "https://eugeneyan.com/speaking/writing-for-a-tech-career"
+    },
+    "https://eugeneyan.com//writing/15-5/": {
+      "fetched_at": "2026-11-29T18:03:42.565766+00:00",
+      "path": "raw/articles/2022-06-26-why-you-should-write-weekly-15-5s.md",
+      "source": "Eugene Yan",
+      "title": "Why You Should Write Weekly 15-5s",
+      "url": "https://eugeneyan.com/writing/15-5"
+    },
+    "https://eugeneyan.com//writing/2021-roadmap/": {
+      "fetched_at": "2026-11-29T18:03:45.768834+00:00",
+      "path": "raw/articles/2021-01-03-2021-roadmap-sharing-helping-and-living-more.md",
+      "source": "Eugene Yan",
+      "title": "2021 Roadmap: Sharing, Helping, and Living More",
+      "url": "https://eugeneyan.com/writing/2021-roadmap"
+    },
+    "https://eugeneyan.com//writing/2021-year-in-review/": {
+      "fetched_at": "2026-11-29T18:03:43.430290+00:00",
+      "path": "raw/articles/2021-11-28-2021-year-in-review.md",
+      "source": "Eugene Yan",
+      "title": "2021 Year in Review",
+      "url": "https://eugeneyan.com/writing/2021-year-in-review"
+    },
+    "https://eugeneyan.com//writing/2022-in-review/": {
+      "fetched_at": "2026-11-29T18:03:41.818062+00:00",
+      "path": "raw/articles/2022-12-24-2022-in-review-2023-goals.md",
+      "source": "Eugene Yan",
+      "title": "2022 in Review & 2023 Goals",
+      "url": "https://eugeneyan.com/writing/2022-in-review"
+    },
+    "https://eugeneyan.com//writing/2023-review/": {
+      "fetched_at": "2026-11-29T18:03:40.266094+00:00",
+      "path": "raw/articles/2023-12-31-2023-year-in-review.md",
+      "source": "Eugene Yan",
+      "title": "2023 Year in Review",
+      "url": "https://eugeneyan.com/writing/2023-review"
+    },
+    "https://eugeneyan.com//writing/2024-review/": {
+      "fetched_at": "2026-11-29T18:03:38.094727+00:00",
+      "path": "raw/articles/2024-12-22-2024-year-in-review.md",
+      "source": "Eugene Yan",
+      "title": "2024 Year in Review",
+      "url": "https://eugeneyan.com/writing/2024-review"
+    },
+    "https://eugeneyan.com//writing/2025-review/": {
+      "fetched_at": "2026-11-29T18:03:37.078421+00:00",
+      "path": "raw/articles/2025-12-14-2025-year-in-review.md",
+      "source": "Eugene Yan",
+      "title": "2025 Year in Review",
+      "url": "https://eugeneyan.com/writing/2025-review"
+    },
+    "https://eugeneyan.com//writing/abstractive/": {
+      "fetched_at": "2026-11-29T18:03:40.689360+00:00",
+      "path": "raw/articles/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.md",
+      "source": "Eugene Yan",
+      "title": "Evaluation & Hallucination Detection for Abstractive Summaries",
+      "url": "https://eugeneyan.com/writing/abstractive"
+    },
+    "https://eugeneyan.com//writing/ai-coach/": {
+      "fetched_at": "2026-11-29T18:03:39.849263+00:00",
+      "path": "raw/articles/2024-04-07-building-an-ai-coach-to-help-tame-my-monkey-mind.md",
+      "source": "Eugene Yan",
+      "title": "Building an AI Coach to Help Tame My Monkey Mind",
+      "url": "https://eugeneyan.com/writing/ai-coach"
+    },
+    "https://eugeneyan.com//writing/aieng-reflections/": {
+      "fetched_at": "2026-11-29T18:03:40.503437+00:00",
+      "path": "raw/articles/2023-10-15-reflections-on-ai-engineer-summit-2023.md",
+      "source": "Eugene Yan",
+      "title": "Reflections on AI Engineer Summit 2023",
+      "url": "https://eugeneyan.com/writing/aieng-reflections"
+    },
+    "https://eugeneyan.com//writing/aireadingclub/": {
+      "fetched_at": "2026-11-29T18:03:38.034182+00:00",
+      "path": "raw/articles/2025-01-12-building-ai-reading-club-features-behind-the-scenes.md",
+      "source": "Eugene Yan",
+      "title": "Building AI Reading Club: Features & Behind the Scenes",
+      "url": "https://eugeneyan.com/writing/aireadingclub"
+    },
+    "https://eugeneyan.com//writing/aligneval/": {
+      "fetched_at": "2026-11-29T18:03:38.593758+00:00",
+      "path": "raw/articles/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.md",
+      "source": "Eugene Yan",
+      "title": "AlignEval: Building an App to Make Evals Easy, Fun, and Automated",
+      "url": "https://eugeneyan.com/writing/aligneval"
+    },
+    "https://eugeneyan.com//writing/anti/": {
+      "fetched_at": "2026-11-29T18:03:38.160571+00:00",
+      "path": "raw/articles/2024-12-08-a-spark-of-the-anti-ai-backlash-on-bluesky.md",
+      "source": "Eugene Yan",
+      "title": "A Spark of the Anti-AI Backlash (on Bluesky)",
+      "url": "https://eugeneyan.com/writing/anti"
+    },
+    "https://eugeneyan.com//writing/applyingml/": {
+      "filtered_at": "2026-11-29T18:03:43.477478+00:00",
+      "reason": "min_words:175<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Informal Mentors Grew into ApplyingML.com!",
+      "url": "https://eugeneyan.com/writing/applyingml"
+    },
+    "https://eugeneyan.com//writing/attention/": {
+      "fetched_at": "2026-11-29T18:03:41.079199+00:00",
+      "path": "raw/articles/2023-05-21-some-intuition-on-attention-and-the-transformer.md",
+      "source": "Eugene Yan",
+      "title": "Some Intuition on Attention and the Transformer",
+      "url": "https://eugeneyan.com/writing/attention"
+    },
+    "https://eugeneyan.com//writing/autoencoders-vs-diffusers/": {
+      "fetched_at": "2026-11-29T18:03:41.864295+00:00",
+      "path": "raw/articles/2022-12-11-autoencoders-and-diffusers-a-brief-comparison.md",
+      "source": "Eugene Yan",
+      "title": "Autoencoders and Diffusers: A Brief Comparison",
+      "url": "https://eugeneyan.com/writing/autoencoders-vs-diffusers"
+    },
+    "https://eugeneyan.com//writing/bandits/": {
+      "fetched_at": "2026-11-29T18:03:42.873066+00:00",
+      "path": "raw/articles/2022-05-08-bandits-for-recommender-systems.md",
+      "source": "Eugene Yan",
+      "title": "Bandits for Recommender Systems",
+      "url": "https://eugeneyan.com/writing/bandits"
+    },
+    "https://eugeneyan.com//writing/becoming-a-data-leader/": {
+      "fetched_at": "2026-11-29T18:03:43.203487+00:00",
+      "path": "raw/articles/2022-02-18-mailbag-how-to-define-a-data-team-s-vision-and-roadmap.md",
+      "source": "Eugene Yan",
+      "title": "Mailbag: How to Define a Data Team's Vision and Roadmap",
+      "url": "https://eugeneyan.com/writing/becoming-a-data-leader"
+    },
+    "https://eugeneyan.com//writing/beginners-mind/": {
+      "fetched_at": "2026-11-29T18:03:47.721849+00:00",
+      "path": "raw/articles/2020-08-23-embrace-beginner-s-mind-avoid-the-wrong-way-to-be-an-expert.md",
+      "source": "Eugene Yan",
+      "title": "Embrace Beginner's Mind; Avoid The Wrong Way To Be An Expert",
+      "url": "https://eugeneyan.com/writing/beginners-mind"
+    },
+    "https://eugeneyan.com//writing/bootstrapping-data-labels/": {
+      "fetched_at": "2026-11-29T18:03:44.005337+00:00",
+      "path": "raw/articles/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.md",
+      "source": "Eugene Yan",
+      "title": "Bootstrapping Labels via ___ Supervision & Human-In-The-Loop",
+      "url": "https://eugeneyan.com/writing/bootstrapping-data-labels"
+    },
+    "https://eugeneyan.com//writing/building-a-strong-data-science-team-culture/": {
+      "fetched_at": "2026-11-29T18:03:51.296894+00:00",
+      "path": "raw/articles/2018-05-12-building-a-strong-data-science-team-culture.md",
+      "source": "Eugene Yan",
+      "title": "Building a Strong Data Science Team Culture",
+      "url": "https://eugeneyan.com/writing/building-a-strong-data-science-team-culture"
+    },
+    "https://eugeneyan.com//writing/challenges-after-deploying-machine-learning/": {
+      "fetched_at": "2026-11-29T18:03:49.287002+00:00",
+      "path": "raw/articles/2020-05-18-6-little-known-challenges-after-deploying-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "6 Little-Known Challenges After Deploying Machine Learning",
+      "url": "https://eugeneyan.com/writing/challenges-after-deploying-machine-learning"
+    },
+    "https://eugeneyan.com//writing/commando-soldier-police-and-your-career/": {
+      "fetched_at": "2026-11-29T18:03:49.644305+00:00",
+      "path": "raw/articles/2020-04-12-commando-soldier-police-and-your-career-choices.md",
+      "source": "Eugene Yan",
+      "title": "Commando, Soldier, Police and Your Career Choices",
+      "url": "https://eugeneyan.com/writing/commando-soldier-police-and-your-career"
+    },
+    "https://eugeneyan.com//writing/conf-lessons/": {
+      "fetched_at": "2026-11-29T18:03:38.471443+00:00",
+      "path": "raw/articles/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.md",
+      "source": "Eugene Yan",
+      "title": "39 Lessons on Building ML Systems, Scaling, Execution, and More",
+      "url": "https://eugeneyan.com/writing/conf-lessons"
+    },
+    "https://eugeneyan.com//writing/content-moderation/": {
+      "fetched_at": "2026-11-29T18:03:41.528081+00:00",
+      "path": "raw/articles/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.md",
+      "source": "Eugene Yan",
+      "title": "Content Moderation & Fraud Detection - Patterns in Industry",
+      "url": "https://eugeneyan.com/writing/content-moderation"
+    },
+    "https://eugeneyan.com//writing/counterfactual-evaluation/": {
+      "fetched_at": "2026-11-29T18:03:43.019826+00:00",
+      "path": "raw/articles/2022-04-10-counterfactual-evaluation-for-recommendation-systems.md",
+      "source": "Eugene Yan",
+      "title": "Counterfactual Evaluation for Recommendation Systems",
+      "url": "https://eugeneyan.com/writing/counterfactual-evaluation"
+    },
+    "https://eugeneyan.com//writing/cybersecurity-evals/": {
+      "fetched_at": "2026-11-29T18:03:36.307159+00:00",
+      "path": "raw/articles/2026-06-21-patterns-for-building-cybersecurity-evals.md",
+      "source": "Eugene Yan",
+      "title": "Patterns for Building Cybersecurity Evals",
+      "url": "https://eugeneyan.com/writing/cybersecurity-evals"
+    },
+    "https://eugeneyan.com//writing/data-discovery-platforms/": {
+      "fetched_at": "2026-11-29T18:03:46.461513+00:00",
+      "path": "raw/articles/2020-10-25-data-discovery-platforms-and-their-open-source-solutions.md",
+      "source": "Eugene Yan",
+      "title": "Data Discovery Platforms and Their Open Source Solutions",
+      "url": "https://eugeneyan.com/writing/data-discovery-platforms"
+    },
+    "https://eugeneyan.com//writing/data-science-and-agile-frameworks-for-effectiveness/": {
+      "fetched_at": "2026-11-29T18:03:50.789613+00:00",
+      "path": "raw/articles/2019-02-02-data-science-and-agile-frameworks-for-effectiveness.md",
+      "source": "Eugene Yan",
+      "title": "Data Science and Agile (Frameworks for Effectiveness)",
+      "url": "https://eugeneyan.com/writing/data-science-and-agile-frameworks-for-effectiveness"
+    },
+    "https://eugeneyan.com//writing/data-science-and-agile-what-works-and-what-doesnt/": {
+      "fetched_at": "2026-11-29T18:03:50.861038+00:00",
+      "path": "raw/articles/2019-01-26-data-science-and-agile-what-works-and-what-doesn-t.md",
+      "source": "Eugene Yan",
+      "title": "Data Science and Agile (What Works, and What Doesn't)",
+      "url": "https://eugeneyan.com/writing/data-science-and-agile-what-works-and-what-doesnt"
+    },
+    "https://eugeneyan.com//writing/data-science-portfolio-how-why-what/": {
+      "fetched_at": "2026-11-29T18:03:46.577160+00:00",
+      "path": "raw/articles/2020-10-18-why-have-a-data-science-portfolio-and-what-it-shows.md",
+      "source": "Eugene Yan",
+      "title": "Why Have a Data Science Portfolio and What It Shows",
+      "url": "https://eugeneyan.com/writing/data-science-portfolio-how-why-what"
+    },
+    "https://eugeneyan.com//writing/data-science-roles/": {
+      "fetched_at": "2026-11-29T18:03:46.281525+00:00",
+      "path": "raw/articles/2020-11-08-applied-research-scientist-ml-engineer-whats-the-difference.md",
+      "source": "Eugene Yan",
+      "title": "Applied / Research Scientist, ML Engineer: What’s the Difference?",
+      "url": "https://eugeneyan.com/writing/data-science-roles"
+    },
+    "https://eugeneyan.com//writing/data-science-teams/": {
+      "fetched_at": "2026-11-29T18:03:45.405710+00:00",
+      "path": "raw/articles/2021-01-31-growing-and-running-your-data-science-team.md",
+      "source": "Eugene Yan",
+      "title": "Growing and Running Your Data Science Team",
+      "url": "https://eugeneyan.com/writing/data-science-teams"
+    },
+    "https://eugeneyan.com//writing/datakind-sg-project-accelerator/": {
+      "fetched_at": "2026-11-29T18:03:52.673811+00:00",
+      "path": "raw/articles/2015-09-17-datakind-singapores-latest-project-accelerator.md",
+      "source": "Eugene Yan",
+      "title": "DataKind Singapore’s Latest Project Accelerator",
+      "url": "https://eugeneyan.com/writing/datakind-sg-project-accelerator"
+    },
+    "https://eugeneyan.com//writing/design-patterns/": {
+      "fetched_at": "2026-11-29T18:03:42.751609+00:00",
+      "path": "raw/articles/2022-06-12-design-patterns-in-machine-learning-code-and-systems.md",
+      "source": "Eugene Yan",
+      "title": "Design Patterns in Machine Learning Code and Systems",
+      "url": "https://eugeneyan.com/writing/design-patterns"
+    },
+    "https://eugeneyan.com//writing/end-to-end-data-science/": {
+      "fetched_at": "2026-11-29T18:03:47.929648+00:00",
+      "path": "raw/articles/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.md",
+      "source": "Eugene Yan",
+      "title": "Unpopular Opinion: Data Scientists Should be More End-to-End",
+      "url": "https://eugeneyan.com/writing/end-to-end-data-science"
+    },
+    "https://eugeneyan.com//writing/eval-process/": {
+      "fetched_at": "2026-11-29T18:03:37.670674+00:00",
+      "path": "raw/articles/2025-04-20-an-llm-as-judge-won-t-save-the-productfixing-your-process-will.md",
+      "source": "Eugene Yan",
+      "title": "An LLM-as-Judge Won't Save The Product—Fixing Your Process Will",
+      "url": "https://eugeneyan.com/writing/eval-process"
+    },
+    "https://eugeneyan.com//writing/evals/": {
+      "fetched_at": "2026-11-29T18:03:39.975851+00:00",
+      "path": "raw/articles/2024-03-31-task-specific-llm-evals-that-do-don-t-work.md",
+      "source": "Eugene Yan",
+      "title": "Task-Specific LLM Evals that Do & Don't Work",
+      "url": "https://eugeneyan.com/writing/evals"
+    },
+    "https://eugeneyan.com//writing/evaluating-ideas-at-a-hackathon/": {
+      "fetched_at": "2026-11-29T18:03:49.429641+00:00",
+      "path": "raw/articles/2020-05-03-a-hackathon-where-the-dinkiest-idea-won-why.md",
+      "source": "Eugene Yan",
+      "title": "A Hackathon Where the Dinkiest Idea Won. Why?",
+      "url": "https://eugeneyan.com/writing/evaluating-ideas-at-a-hackathon"
+    },
+    "https://eugeneyan.com//writing/experimentation-workflow-with-jupyter-papermill-mlflow/": {
+      "fetched_at": "2026-11-29T18:03:49.868478+00:00",
+      "path": "raw/articles/2020-03-15-simpler-experimentation-with-jupyter-papermill-and-mlflow.md",
+      "source": "Eugene Yan",
+      "title": "Simpler Experimentation with Jupyter, Papermill, and MLflow",
+      "url": "https://eugeneyan.com/writing/experimentation-workflow-with-jupyter-papermill-mlflow"
+    },
+    "https://eugeneyan.com//writing/fastapi-html-checkbox-download/": {
+      "fetched_at": "2026-11-29T18:03:48.007695+00:00",
+      "path": "raw/articles/2020-08-05-adding-a-checkbox-download-button-to-a-fastapi-html-app.md",
+      "source": "Eugene Yan",
+      "title": "Adding a Checkbox & Download Button to a FastAPI-HTML app",
+      "url": "https://eugeneyan.com/writing/fastapi-html-checkbox-download"
+    },
+    "https://eugeneyan.com//writing/favorite-productivity-coffee-routines-habits/": {
+      "fetched_at": "2026-11-29T18:03:47.066364+00:00",
+      "path": "raw/articles/2020-09-20-routines-and-tools-to-optimize-my-day-guest-post-by-susan-shu.md",
+      "source": "Eugene Yan",
+      "title": "Routines and Tools to Optimize My Day (Guest Post by Susan Shu)",
+      "url": "https://eugeneyan.com/writing/favorite-productivity-coffee-routines-habits"
+    },
+    "https://eugeneyan.com//writing/feature-stores/": {
+      "fetched_at": "2026-11-29T18:03:45.228444+00:00",
+      "path": "raw/articles/2021-02-21-feature-stores-a-hierarchy-of-needs.md",
+      "source": "Eugene Yan",
+      "title": "Feature Stores: A Hierarchy of Needs",
+      "url": "https://eugeneyan.com/writing/feature-stores"
+    },
+    "https://eugeneyan.com//writing/finetuning/": {
+      "fetched_at": "2026-11-29T18:03:40.433109+00:00",
+      "path": "raw/articles/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.md",
+      "source": "Eugene Yan",
+      "title": "Out-of-Domain Finetuning to Bootstrap Hallucination Detection",
+      "url": "https://eugeneyan.com/writing/finetuning"
+    },
+    "https://eugeneyan.com//writing/first-post/": {
+      "filtered_at": "2026-11-29T18:03:52.610692+00:00",
+      "reason": "min_words:78<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "First post!",
+      "url": "https://eugeneyan.com/writing/first-post"
+    },
+    "https://eugeneyan.com//writing/first-rule-of-ml/": {
+      "fetched_at": "2026-11-29T18:03:43.733487+00:00",
+      "path": "raw/articles/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "The First Rule of Machine Learning: Start without Machine Learning",
+      "url": "https://eugeneyan.com/writing/first-rule-of-ml"
+    },
+    "https://eugeneyan.com//writing/flying-dagger/": {
+      "filtered_at": "2026-11-29T18:03:45.878444+00:00",
+      "reason": "min_words:340<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Catch the Flying Daggers",
+      "url": "https://eugeneyan.com/writing/flying-dagger"
+    },
+    "https://eugeneyan.com//writing/georgia-tech-omscs-faq/": {
+      "fetched_at": "2026-11-29T18:03:48.137646+00:00",
+      "path": "raw/articles/2020-07-26-georgia-tech-s-omscs-faq-based-on-my-experience.md",
+      "source": "Eugene Yan",
+      "title": "Georgia Tech's OMSCS FAQ (based on my experience)",
+      "url": "https://eugeneyan.com/writing/georgia-tech-omscs-faq"
+    },
+    "https://eugeneyan.com//writing/getting-help/": {
+      "fetched_at": "2026-11-29T18:03:41.746255+00:00",
+      "path": "raw/articles/2023-01-08-what-to-do-if-dependency-teams-cant-help.md",
+      "source": "Eugene Yan",
+      "title": "What To Do If Dependency Teams Can’t Help",
+      "url": "https://eugeneyan.com/writing/getting-help"
+    },
+    "https://eugeneyan.com//writing/goodbye-wordpress-hello-jekyll": {
+      "filtered_at": "2026-11-29T18:03:50.459669+00:00",
+      "reason": "min_words:93<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Goodbye Wordpress, Hello Jekyll!",
+      "url": "https://eugeneyan.com/writing/goodbye-wordpress-hello-jekyll"
+    },
+    "https://eugeneyan.com//writing/how-i-reflect-and-plan/": {
+      "fetched_at": "2026-11-29T18:03:45.931627+00:00",
+      "path": "raw/articles/2020-12-06-how-im-reflecting-on-2020-and-planning-for-2021.md",
+      "source": "Eugene Yan",
+      "title": "How I’m Reflecting on 2020 and Planning for 2021",
+      "url": "https://eugeneyan.com/writing/how-i-reflect-and-plan"
+    },
+    "https://eugeneyan.com//writing/how-to-accomplish-more-with-less/": {
+      "fetched_at": "2026-11-29T18:03:47.133449+00:00",
+      "path": "raw/articles/2020-09-13-how-to-accomplish-more-with-less-useful-tools-routines.md",
+      "source": "Eugene Yan",
+      "title": "How to Accomplish More with Less - Useful Tools & Routines",
+      "url": "https://eugeneyan.com/writing/how-to-accomplish-more-with-less"
+    },
+    "https://eugeneyan.com//writing/how-to-apply-crockers-law-for-feedback-and-growth/": {
+      "fetched_at": "2026-11-29T18:03:49.119728+00:00",
+      "path": "raw/articles/2020-05-31-how-to-apply-crocker-s-law-for-feedback-and-growth.md",
+      "source": "Eugene Yan",
+      "title": "How to Apply Crocker's Law for Feedback and Growth",
+      "url": "https://eugeneyan.com/writing/how-to-apply-crockers-law-for-feedback-and-growth"
+    },
+    "https://eugeneyan.com//writing/how-to-choose-problems/": {
+      "fetched_at": "2026-11-29T18:03:44.961263+00:00",
+      "path": "raw/articles/2021-03-21-choosing-problems-in-data-science-and-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "Choosing Problems in Data Science and Machine Learning",
+      "url": "https://eugeneyan.com/writing/how-to-choose-problems"
+    },
+    "https://eugeneyan.com//writing/how-to-get-started-in-data-science/": {
+      "fetched_at": "2026-11-29T18:03:51.770708+00:00",
+      "path": "raw/articles/2017-06-25-how-to-get-started-in-data-science.md",
+      "source": "Eugene Yan",
+      "title": "How to get started in Data Science",
+      "url": "https://eugeneyan.com/writing/how-to-get-started-in-data-science"
+    },
+    "https://eugeneyan.com//writing/how-to-give-a-kick-ass-data-science-talk/": {
+      "fetched_at": "2026-11-29T18:03:49.565518+00:00",
+      "path": "raw/articles/2020-04-18-how-to-give-a-kick-ass-data-science-talk.md",
+      "source": "Eugene Yan",
+      "title": "How to Give a Kick-Ass Data Science Talk",
+      "url": "https://eugeneyan.com/writing/how-to-give-a-kick-ass-data-science-talk"
+    },
+    "https://eugeneyan.com//writing/how-to-install-scann-on-mac/": {
+      "fetched_at": "2026-11-29T18:03:46.648711+00:00",
+      "path": "raw/articles/2020-10-14-how-to-install-google-scalable-nearest-neighbors-scann-on-mac.md",
+      "source": "Eugene Yan",
+      "title": "How to Install Google Scalable Nearest Neighbors (ScaNN) on Mac",
+      "url": "https://eugeneyan.com/writing/how-to-install-scann-on-mac"
+    },
+    "https://eugeneyan.com//writing/how-to-interview/": {
+      "fetched_at": "2026-11-29T18:03:38.985206+00:00",
+      "path": "raw/articles/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.md",
+      "source": "Eugene Yan",
+      "title": "How to Interview and Hire ML/AI Engineers",
+      "url": "https://eugeneyan.com/writing/how-to-interview"
+    },
+    "https://eugeneyan.com//writing/how-to-keep-learning/": {
+      "fetched_at": "2026-11-29T18:03:43.316743+00:00",
+      "path": "raw/articles/2022-01-19-how-to-keep-learning-about-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "How to Keep Learning about Machine Learning",
+      "url": "https://eugeneyan.com/writing/how-to-keep-learning"
+    },
+    "https://eugeneyan.com//writing/how-to-set-up-html-app-with-fastapi-jinja-forms-templates/": {
+      "fetched_at": "2026-11-29T18:03:48.200708+00:00",
+      "path": "raw/articles/2020-07-23-how-to-set-up-a-html-app-with-fastapi-jinja-forms-templates.md",
+      "source": "Eugene Yan",
+      "title": "How to Set Up a HTML App with FastAPI, Jinja, Forms & Templates",
+      "url": "https://eugeneyan.com/writing/how-to-set-up-html-app-with-fastapi-jinja-forms-templates"
+    },
+    "https://eugeneyan.com//writing/how-to-update-github-profile-readme-automatically/": {
+      "fetched_at": "2026-11-29T18:03:48.424313+00:00",
+      "path": "raw/articles/2020-07-11-how-to-update-a-github-profile-readme-automatically.md",
+      "source": "Eugene Yan",
+      "title": "How to Update a GitHub Profile README Automatically",
+      "url": "https://eugeneyan.com/writing/how-to-update-github-profile-readme-automatically"
+    },
+    "https://eugeneyan.com//writing/how-to-win-data-hackathon/": {
+      "fetched_at": "2026-11-29T18:03:45.284558+00:00",
+      "path": "raw/articles/2021-02-14-how-to-win-a-data-hackathon-hacklytics-2021.md",
+      "source": "Eugene Yan",
+      "title": "How to Win a Data Hackathon (Hacklytics 2021)",
+      "url": "https://eugeneyan.com/writing/how-to-win-data-hackathon"
+    },
+    "https://eugeneyan.com//writing/how-to-write-david-x-sahil/": {
+      "fetched_at": "2026-11-29T18:03:49.365198+00:00",
+      "path": "raw/articles/2020-05-09-how-to-write-advice-from-david-perell-and-sahil-lavingia.md",
+      "source": "Eugene Yan",
+      "title": "How to Write: Advice from David Perell and Sahil Lavingia",
+      "url": "https://eugeneyan.com/writing/how-to-write-david-x-sahil"
+    },
+    "https://eugeneyan.com//writing/im-going-back-to-school/": {
+      "fetched_at": "2026-11-29T18:03:52.297376+00:00",
+      "path": "raw/articles/2016-11-02-i-m-going-back-to-school.md",
+      "source": "Eugene Yan",
+      "title": "I'm going back to school",
+      "url": "https://eugeneyan.com/writing/im-going-back-to-school"
+    },
+    "https://eugeneyan.com//writing/image-categorization-is-now-live/": {
+      "filtered_at": "2026-11-29T18:03:52.237230+00:00",
+      "reason": "min_words:290<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Image classification API is now live!",
+      "url": "https://eugeneyan.com/writing/image-categorization-is-now-live"
+    },
+    "https://eugeneyan.com//writing/image-search-is-now-live/": {
+      "fetched_at": "2026-11-29T18:03:52.057496+00:00",
+      "path": "raw/articles/2017-01-14-image-search-is-now-live.md",
+      "source": "Eugene Yan",
+      "title": "Image search is now live!",
+      "url": "https://eugeneyan.com/writing/image-search-is-now-live"
+    },
+    "https://eugeneyan.com//writing/imposter-syndrome-susan/": {
+      "fetched_at": "2026-11-29T18:03:44.668605+00:00",
+      "path": "raw/articles/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.md",
+      "source": "Eugene Yan",
+      "title": "My Impostor Syndrome Stories (Guest Post by Susan Shu)",
+      "url": "https://eugeneyan.com/writing/imposter-syndrome-susan"
+    },
+    "https://eugeneyan.com//writing/imposter-syndrome/": {
+      "fetched_at": "2026-11-29T18:03:44.723208+00:00",
+      "path": "raw/articles/2021-04-11-how-to-live-with-chronic-imposter-syndrome.md",
+      "source": "Eugene Yan",
+      "title": "How to Live with Chronic Imposter Syndrome",
+      "url": "https://eugeneyan.com/writing/imposter-syndrome"
+    },
+    "https://eugeneyan.com//writing/influencing-without-authority/": {
+      "fetched_at": "2026-11-29T18:03:44.197738+00:00",
+      "path": "raw/articles/2021-07-04-influencing-without-authority-for-data-scientists.md",
+      "source": "Eugene Yan",
+      "title": "Influencing without Authority for Data Scientists",
+      "url": "https://eugeneyan.com/writing/influencing-without-authority"
+    },
+    "https://eugeneyan.com//writing/informal-mentors-alexey-grigorev/": {
+      "fetched_at": "2026-11-29T18:03:46.003890+00:00",
+      "path": "raw/articles/2020-11-29-alexey-grigorev-on-his-career-data-science-and-writing.md",
+      "source": "Eugene Yan",
+      "title": "Alexey Grigorev on His Career, Data Science, and Writing",
+      "url": "https://eugeneyan.com/writing/informal-mentors-alexey-grigorev"
+    },
+    "https://eugeneyan.com//writing/informal-mentors-chip-huyen/": {
+      "fetched_at": "2026-11-29T18:03:46.353102+00:00",
+      "path": "raw/articles/2020-11-01-chip-huyen-on-her-career-writing-and-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "Chip Huyen on Her Career, Writing, and Machine Learning",
+      "url": "https://eugeneyan.com/writing/informal-mentors-chip-huyen"
+    },
+    "https://eugeneyan.com//writing/intent-vs-requirements/": {
+      "fetched_at": "2026-11-29T18:03:43.075929+00:00",
+      "path": "raw/articles/2022-03-20-traversing-high-level-intent-and-low-level-requirements.md",
+      "source": "Eugene Yan",
+      "title": "Traversing High-Level Intent and Low-Level Requirements",
+      "url": "https://eugeneyan.com/writing/intent-vs-requirements"
+    },
+    "https://eugeneyan.com//writing/labeling-guidelines/": {
+      "fetched_at": "2026-11-29T18:03:41.460919+00:00",
+      "path": "raw/articles/2023-03-12-how-to-write-data-labeling-annotation-guidelines.md",
+      "source": "Eugene Yan",
+      "title": "How to Write Data Labeling/Annotation Guidelines",
+      "url": "https://eugeneyan.com/writing/labeling-guidelines"
+    },
+    "https://eugeneyan.com//writing/leadership/": {
+      "fetched_at": "2026-11-29T18:03:37.524343+00:00",
+      "path": "raw/articles/2025-05-18-exceptional-leadership-some-qualities-behaviors-and-styles.md",
+      "source": "Eugene Yan",
+      "title": "Exceptional Leadership: Some Qualities, Behaviors, and Styles",
+      "url": "https://eugeneyan.com/writing/leadership"
+    },
+    "https://eugeneyan.com//writing/life-lessons-from-machine-learning/": {
+      "fetched_at": "2026-11-29T18:03:46.152154+00:00",
+      "path": "raw/articles/2020-11-22-what-machine-learning-can-teach-us-about-life-7-lessons.md",
+      "source": "Eugene Yan",
+      "title": "What Machine Learning Can Teach Us About Life - 7 Lessons",
+      "url": "https://eugeneyan.com/writing/life-lessons-from-machine-learning"
+    },
+    "https://eugeneyan.com//writing/llm-bio/": {
+      "fetched_at": "2026-11-29T18:03:41.414425+00:00",
+      "path": "raw/articles/2023-03-19-llm-powered-biographies.md",
+      "source": "Eugene Yan",
+      "title": "LLM-powered Biographies",
+      "url": "https://eugeneyan.com/writing/llm-bio"
+    },
+    "https://eugeneyan.com//writing/llm-evaluators/": {
+      "fetched_at": "2026-11-29T18:03:38.915283+00:00",
+      "path": "raw/articles/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.md",
+      "source": "Eugene Yan",
+      "title": "Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)",
+      "url": "https://eugeneyan.com/writing/llm-evaluators"
+    },
+    "https://eugeneyan.com//writing/llm-experiments/": {
+      "fetched_at": "2026-11-29T18:03:41.363265+00:00",
+      "path": "raw/articles/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.md",
+      "source": "Eugene Yan",
+      "title": "Experimenting with LLMs to Research, Reflect, and Plan",
+      "url": "https://eugeneyan.com/writing/llm-experiments"
+    },
+    "https://eugeneyan.com//writing/llm-lessons/": {
+      "fetched_at": "2026-11-29T18:03:39.781783+00:00",
+      "path": "raw/articles/2024-05-12-what-we-ve-learned-from-a-year-of-building-with-llms.md",
+      "source": "Eugene Yan",
+      "title": "What We've Learned From A Year of Building with LLMs",
+      "url": "https://eugeneyan.com/writing/llm-lessons"
+    },
+    "https://eugeneyan.com//writing/llm-patterns/": {
+      "fetched_at": "2026-11-29T18:03:40.915947+00:00",
+      "path": "raw/articles/2023-07-30-patterns-for-building-llm-based-systems-products.md",
+      "source": "Eugene Yan",
+      "title": "Patterns for Building LLM-based Systems & Products",
+      "url": "https://eugeneyan.com/writing/llm-patterns"
+    },
+    "https://eugeneyan.com//writing/llm-problems/": {
+      "fetched_at": "2026-11-29T18:03:40.748476+00:00",
+      "path": "raw/articles/2023-08-13-how-to-match-llm-patterns-to-problems.md",
+      "source": "Eugene Yan",
+      "title": "How to Match LLM Patterns to Problems",
+      "url": "https://eugeneyan.com/writing/llm-problems"
+    },
+    "https://eugeneyan.com//writing/llm-reading-list/": {
+      "fetched_at": "2026-11-29T18:03:40.210622+00:00",
+      "path": "raw/articles/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.md",
+      "source": "Eugene Yan",
+      "title": "Language Modeling Reading List (to Start Your Paper Club)",
+      "url": "https://eugeneyan.com/writing/llm-reading-list"
+    },
+    "https://eugeneyan.com//writing/llm-ux/": {
+      "fetched_at": "2026-11-29T18:03:41.178064+00:00",
+      "path": "raw/articles/2023-04-30-interacting-with-llms-with-minimal-chat.md",
+      "source": "Eugene Yan",
+      "title": "Interacting with LLMs with Minimal Chat",
+      "url": "https://eugeneyan.com/writing/llm-ux"
+    },
+    "https://eugeneyan.com//writing/mac-setup/": {
+      "fetched_at": "2026-11-29T18:03:38.410901+00:00",
+      "path": "raw/articles/2024-11-17-my-minimal-macbook-pro-setup-guide.md",
+      "source": "Eugene Yan",
+      "title": "My Minimal MacBook Pro Setup Guide",
+      "url": "https://eugeneyan.com/writing/mac-setup"
+    },
+    "https://eugeneyan.com//writing/machine-learning-metagame/": {
+      "fetched_at": "2026-11-29T18:03:44.510005+00:00",
+      "path": "raw/articles/2021-05-02-the-metagame-of-applying-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "The Metagame of Applying Machine Learning",
+      "url": "https://eugeneyan.com/writing/machine-learning-metagame"
+    },
+    "https://eugeneyan.com//writing/mailbag-blog-architecture/": {
+      "filtered_at": "2026-11-29T18:03:46.066062+00:00",
+      "reason": "min_words:200<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Mailbag: What's the Architecture for your Blog?",
+      "url": "https://eugeneyan.com/writing/mailbag-blog-architecture"
+    },
+    "https://eugeneyan.com//writing/mailbag-bootstrap-relevant-docs/": {
+      "filtered_at": "2026-11-29T18:03:44.060344+00:00",
+      "reason": "min_words:233<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Mailbag: How to Bootstrap Labels for Relevant Docs in Search",
+      "url": "https://eugeneyan.com/writing/mailbag-bootstrap-relevant-docs"
+    },
+    "https://eugeneyan.com//writing/mailbag-ds-requirements/": {
+      "fetched_at": "2026-11-29T18:03:48.858595+00:00",
+      "path": "raw/articles/2020-06-21-mailbag-qns-on-the-intersection-of-data-science-and-business.md",
+      "source": "Eugene Yan",
+      "title": "Mailbag: Qns on the Intersection of Data Science and Business",
+      "url": "https://eugeneyan.com/writing/mailbag-ds-requirements"
+    },
+    "https://eugeneyan.com//writing/mailbag-pdf-fields/": {
+      "fetched_at": "2026-11-29T18:03:47.440386+00:00",
+      "path": "raw/articles/2020-09-04-mailbag-parsing-fields-from-pdfswhen-to-use-machine-learning.md",
+      "source": "Eugene Yan",
+      "title": "Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?",
+      "url": "https://eugeneyan.com/writing/mailbag-pdf-fields"
+    },
+    "https://eugeneyan.com//writing/mailbag-resume-for-experienced-ds/": {
+      "fetched_at": "2026-11-29T18:03:45.616337+00:00",
+      "path": "raw/articles/2021-01-16-mailbag-how-to-get-experienced-ds-resume-noticed-by-recruiters.md",
+      "source": "Eugene Yan",
+      "title": "Mailbag: How to Get Experienced DS Resume Noticed by Recruiters?",
+      "url": "https://eugeneyan.com/writing/mailbag-resume-for-experienced-ds"
+    },
+    "https://eugeneyan.com//writing/mailbag-senior-ds/": {
+      "filtered_at": "2026-11-29T18:03:47.663196+00:00",
+      "reason": "min_words:280<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Mailbag: I'm Now a Senior DS—How should I Approach this?",
+      "url": "https://eugeneyan.com/writing/mailbag-senior-ds"
+    },
+    "https://eugeneyan.com//writing/mechanisms-for-projects/": {
+      "fetched_at": "2026-11-29T18:03:41.632151+00:00",
+      "path": "raw/articles/2023-01-22-mechanisms-for-effective-machine-learning-projects.md",
+      "source": "Eugene Yan",
+      "title": "Mechanisms for Effective Machine Learning Projects",
+      "url": "https://eugeneyan.com/writing/mechanisms-for-projects"
+    },
+    "https://eugeneyan.com//writing/mechanisms-for-teams/": {
+      "fetched_at": "2026-11-29T18:03:41.577575+00:00",
+      "path": "raw/articles/2023-02-05-mechanisms-for-effective-technical-teams.md",
+      "source": "Eugene Yan",
+      "title": "Mechanisms for Effective Technical Teams",
+      "url": "https://eugeneyan.com/writing/mechanisms-for-teams"
+    },
+    "https://eugeneyan.com//writing/migrating-to-utterances/": {
+      "filtered_at": "2026-11-29T18:03:47.208522+00:00",
+      "reason": "min_words:186<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Migrating Site Comments to Utterances",
+      "url": "https://eugeneyan.com/writing/migrating-to-utterances"
+    },
+    "https://eugeneyan.com//writing/ml-design-docs/": {
+      "fetched_at": "2026-11-29T18:03:45.079482+00:00",
+      "path": "raw/articles/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.md",
+      "source": "Eugene Yan",
+      "title": "How to Write Design Docs for Machine Learning Systems",
+      "url": "https://eugeneyan.com/writing/ml-design-docs"
+    },
+    "https://eugeneyan.com//writing/more-patterns/": {
+      "fetched_at": "2026-11-29T18:03:41.257855+00:00",
+      "path": "raw/articles/2023-04-23-more-design-patterns-for-machine-learning-systems.md",
+      "source": "Eugene Yan",
+      "title": "More Design Patterns For Machine Learning Systems",
+      "url": "https://eugeneyan.com/writing/more-patterns"
+    },
+    "https://eugeneyan.com//writing/my-first-100-days-as-data-science-lead/": {
+      "fetched_at": "2026-11-29T18:03:51.478598+00:00",
+      "path": "raw/articles/2017-09-25-my-first-100-days-as-data-science-lead.md",
+      "source": "Eugene Yan",
+      "title": "My first 100 days as Data Science Lead",
+      "url": "https://eugeneyan.com/writing/my-first-100-days-as-data-science-lead"
+    },
+    "https://eugeneyan.com//writing/netlify-back-to-github-pages/": {
+      "fetched_at": "2026-11-29T18:03:46.516888+00:00",
+      "path": "raw/articles/2020-10-21-why-i-switched-from-netlify-back-to-github-pages.md",
+      "source": "Eugene Yan",
+      "title": "Why I switched from Netlify back to GitHub Pages",
+      "url": "https://eugeneyan.com/writing/netlify-back-to-github-pages"
+    },
+    "https://eugeneyan.com//writing/news-agents/": {
+      "fetched_at": "2026-11-29T18:03:37.598405+00:00",
+      "path": "raw/articles/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.md",
+      "source": "Eugene Yan",
+      "title": "Building News Agents for Daily News Recaps with MCP, Q, and tmux",
+      "url": "https://eugeneyan.com/writing/news-agents"
+    },
+    "https://eugeneyan.com//writing/nlp-supervised-learning-survey/": {
+      "fetched_at": "2026-11-29T18:03:47.838966+00:00",
+      "path": "raw/articles/2020-08-16-nlp-for-supervised-learning-a-brief-survey.md",
+      "source": "Eugene Yan",
+      "title": "NLP for Supervised Learning - A Brief Survey",
+      "url": "https://eugeneyan.com/writing/nlp-supervised-learning-survey"
+    },
+    "https://eugeneyan.com//writing/note-taking-zettelkasten/": {
+      "fetched_at": "2026-11-29T18:03:49.704467+00:00",
+      "path": "raw/articles/2020-04-05-stop-taking-regular-notes-use-a-zettelkasten-instead.md",
+      "source": "Eugene Yan",
+      "title": "Stop Taking Regular Notes; Use a Zettelkasten Instead",
+      "url": "https://eugeneyan.com/writing/note-taking-zettelkasten"
+    },
+    "https://eugeneyan.com//writing/notes-from-sparkai-summit-application-agnostic/": {
+      "fetched_at": "2026-11-29T18:03:48.658637+00:00",
+      "path": "raw/articles/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.md",
+      "source": "Eugene Yan",
+      "title": "My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)",
+      "url": "https://eugeneyan.com/writing/notes-from-sparkai-summit-application-agnostic"
+    },
+    "https://eugeneyan.com//writing/notes-from-sparkai-summit-application-specific/": {
+      "fetched_at": "2026-11-29T18:03:48.573109+00:00",
+      "path": "raw/articles/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.md",
+      "source": "Eugene Yan",
+      "title": "My Notes From Spark+AI Summit 2020 (Application-Specific Talks)",
+      "url": "https://eugeneyan.com/writing/notes-from-sparkai-summit-application-specific"
+    },
+    "https://eugeneyan.com//writing/obsidian-copilot/": {
+      "fetched_at": "2026-11-29T18:03:41.018608+00:00",
+      "path": "raw/articles/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.md",
+      "source": "Eugene Yan",
+      "title": "Obsidian-Copilot: An Assistant for Writing & Reflecting",
+      "url": "https://eugeneyan.com/writing/obsidian-copilot"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6200-introduction-to-operating-systems/": {
+      "fetched_at": "2026-11-29T18:03:50.233348+00:00",
+      "path": "raw/articles/2019-12-15-omscs-cs6200-introduction-to-os-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6200 (Introduction to OS) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6200-introduction-to-operating-systems"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6300-software-development-process/": {
+      "fetched_at": "2026-11-29T18:03:51.593217+00:00",
+      "path": "raw/articles/2017-08-13-omscs-cs6300-software-development-process-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6300 (Software Development Process) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6300-software-development-process"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6440-intro-to-health-informatics/": {
+      "fetched_at": "2026-11-29T18:03:50.525049+00:00",
+      "path": "raw/articles/2019-08-04-omscs-cs6440-intro-to-health-informatics-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6440 (Intro to Health Informatics) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6440-intro-to-health-informatics"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6460-education-technology/": {
+      "fetched_at": "2026-11-29T18:03:51.115606+00:00",
+      "path": "raw/articles/2018-08-25-omscs-cs6460-education-technology-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6460 (Education Technology) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6460-education-technology"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6476-computer-vision/": {
+      "fetched_at": "2026-11-29T18:03:51.828451+00:00",
+      "path": "raw/articles/2017-05-15-omscs-cs6476-computer-vision-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6476 (Computer Vision) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6476-computer-vision"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6601-artificial-intelligence/": {
+      "fetched_at": "2026-11-29T18:03:51.007109+00:00",
+      "path": "raw/articles/2018-12-20-omscs-cs6601-artificial-intelligence-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6601 (Artificial Intelligence) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6601-artificial-intelligence"
+    },
+    "https://eugeneyan.com//writing/omscs-cs6750-human-computer-interaction/": {
+      "fetched_at": "2026-11-29T18:03:50.412349+00:00",
+      "path": "raw/articles/2019-09-03-omscs-cs6750-human-computer-interaction-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS6750 (Human Computer Interaction) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs6750-human-computer-interaction"
+    },
+    "https://eugeneyan.com//writing/omscs-cs7641-machine-learning/": {
+      "fetched_at": "2026-11-29T18:03:51.423443+00:00",
+      "path": "raw/articles/2017-12-27-omscs-cs7641-machine-learning-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS7641 (Machine Learning) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs7641-machine-learning"
+    },
+    "https://eugeneyan.com//writing/omscs-cs7642-reinforcement-learning/": {
+      "fetched_at": "2026-11-29T18:03:51.173101+00:00",
+      "path": "raw/articles/2018-07-30-omscs-cs7642-reinforcement-learning-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS7642 (Reinforcement Learning) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs7642-reinforcement-learning"
+    },
+    "https://eugeneyan.com//writing/omscs-cs7646-machine-learning-for-trading/": {
+      "fetched_at": "2026-11-29T18:03:50.602259+00:00",
+      "path": "raw/articles/2019-05-11-omscs-cs7646-machine-learning-for-trading-review-and-tips.md",
+      "source": "Eugene Yan",
+      "title": "OMSCS CS7646 (Machine Learning for Trading) Review and Tips",
+      "url": "https://eugeneyan.com/writing/omscs-cs7646-machine-learning-for-trading"
+    },
+    "https://eugeneyan.com//writing/onboarding/": {
+      "fetched_at": "2026-11-29T18:03:42.803750+00:00",
+      "path": "raw/articles/2022-05-22-what-i-wish-i-knew-about-onboarding-effectively.md",
+      "source": "Eugene Yan",
+      "title": "What I Wish I Knew About Onboarding Effectively",
+      "url": "https://eugeneyan.com/writing/onboarding"
+    },
+    "https://eugeneyan.com//writing/one-way-to-help-a-data-science-team-succeed/": {
+      "fetched_at": "2026-11-29T18:03:51.891240+00:00",
+      "path": "raw/articles/2017-02-19-one-way-to-help-a-data-science-team-innovate-successfully.md",
+      "source": "Eugene Yan",
+      "title": "One way to help a data science team innovate successfully",
+      "url": "https://eugeneyan.com/writing/one-way-to-help-a-data-science-team-succeed"
+    },
+    "https://eugeneyan.com//writing/open-llms/": {
+      "filtered_at": "2026-11-29T18:03:41.124551+00:00",
+      "reason": "min_words:191<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Open-LLMs - A list of LLMs for Commercial Use",
+      "url": "https://eugeneyan.com/writing/open-llms"
+    },
+    "https://eugeneyan.com//writing/paper-club/": {
+      "fetched_at": "2026-11-29T18:03:38.324426+00:00",
+      "path": "raw/articles/2024-11-24-how-to-run-a-weekly-paper-club-and-build-a-learning-community.md",
+      "source": "Eugene Yan",
+      "title": "How to Run a Weekly Paper Club (and Build a Learning Community)",
+      "url": "https://eugeneyan.com/writing/paper-club"
+    },
+    "https://eugeneyan.com//writing/paradox/": {
+      "filtered_at": "2026-11-29T18:03:38.253217+00:00",
+      "reason": "min_words:263<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Seemingly Paradoxical Rules of Writing",
+      "url": "https://eugeneyan.com/writing/paradox"
+    },
+    "https://eugeneyan.com//writing/patterns-for-personalization/": {
+      "fetched_at": "2026-11-29T18:03:44.369927+00:00",
+      "path": "raw/articles/2021-06-13-patterns-for-personalization-in-recommendations-and-search.md",
+      "source": "Eugene Yan",
+      "title": "Patterns for Personalization in Recommendations and Search",
+      "url": "https://eugeneyan.com/writing/patterns-for-personalization"
+    },
+    "https://eugeneyan.com//writing/position-bias/": {
+      "fetched_at": "2026-11-29T18:03:42.945794+00:00",
+      "path": "raw/articles/2022-04-17-how-to-measure-and-mitigate-position-bias.md",
+      "source": "Eugene Yan",
+      "title": "How to Measure and Mitigate Position Bias",
+      "url": "https://eugeneyan.com/writing/position-bias"
+    },
+    "https://eugeneyan.com//writing/practical-guide-to-maintaining-machine-learning/": {
+      "fetched_at": "2026-11-29T18:03:49.204927+00:00",
+      "path": "raw/articles/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.md",
+      "source": "Eugene Yan",
+      "title": "A Practical Guide to Maintaining Machine Learning in Production",
+      "url": "https://eugeneyan.com/writing/practical-guide-to-maintaining-machine-learning"
+    },
+    "https://eugeneyan.com//writing/present/": {
+      "filtered_at": "2026-11-29T18:03:46.919282+00:00",
+      "reason": "min_words:163<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Appreciating the Present",
+      "url": "https://eugeneyan.com/writing/present"
+    },
+    "https://eugeneyan.com//writing/principal/": {
+      "fetched_at": "2026-11-29T18:03:37.219957+00:00",
+      "path": "raw/articles/2025-10-19-advice-for-new-principal-tech-ics-i-e-notes-to-myself.md",
+      "source": "Eugene Yan",
+      "title": "Advice for New Principal Tech ICs (i.e., Notes to Myself)",
+      "url": "https://eugeneyan.com/writing/principal"
+    },
+    "https://eugeneyan.com//writing/product-categorization-api-part-1-data-acquisition-and-formatting/": {
+      "fetched_at": "2026-11-29T18:03:52.496280+00:00",
+      "path": "raw/articles/2016-10-11-product-classification-api-part-1-data-acquisition.md",
+      "source": "Eugene Yan",
+      "title": "Product Classification API Part 1: Data Acquisition",
+      "url": "https://eugeneyan.com/writing/product-categorization-api-part-1-data-acquisition-and-formatting"
+    },
+    "https://eugeneyan.com//writing/product-categorization-api-part-2-data-preparation/": {
+      "fetched_at": "2026-11-29T18:03:52.143088+00:00",
+      "path": "raw/articles/2016-12-11-product-classification-api-part-2-data-preparation.md",
+      "source": "Eugene Yan",
+      "title": "Product Classification API Part 2: Data Preparation",
+      "url": "https://eugeneyan.com/writing/product-categorization-api-part-2-data-preparation"
+    },
+    "https://eugeneyan.com//writing/product-categorization-api-part-3-creating-an-api/": {
+      "fetched_at": "2026-11-29T18:03:51.992228+00:00",
+      "path": "raw/articles/2017-02-13-product-categorization-api-part-3-creating-an-api.md",
+      "source": "Eugene Yan",
+      "title": "Product Categorization API Part 3: Creating an API",
+      "url": "https://eugeneyan.com/writing/product-categorization-api-part-3-creating-an-api"
+    },
+    "https://eugeneyan.com//writing/product-evals/": {
+      "fetched_at": "2026-11-29T18:03:37.163235+00:00",
+      "path": "raw/articles/2025-11-23-product-evals-in-three-simple-steps.md",
+      "source": "Eugene Yan",
+      "title": "Product Evals in Three Simple Steps",
+      "url": "https://eugeneyan.com/writing/product-evals"
+    },
+    "https://eugeneyan.com//writing/project-quick-start/": {
+      "fetched_at": "2026-11-29T18:03:43.127588+00:00",
+      "path": "raw/articles/2022-03-06-data-science-project-quick-start.md",
+      "source": "Eugene Yan",
+      "title": "Data Science Project Quick-Start",
+      "url": "https://eugeneyan.com/writing/project-quick-start"
+    },
+    "https://eugeneyan.com//writing/prompting/": {
+      "fetched_at": "2026-11-29T18:03:39.176245+00:00",
+      "path": "raw/articles/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.md",
+      "source": "Eugene Yan",
+      "title": "Prompting Fundamentals and How to Apply them Effectively",
+      "url": "https://eugeneyan.com/writing/prompting"
+    },
+    "https://eugeneyan.com//writing/prototyping-to-get-buy-in/": {
+      "fetched_at": "2026-11-29T18:03:46.724260+00:00",
+      "path": "raw/articles/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.md",
+      "source": "Eugene Yan",
+      "title": "How Prototyping Can Help You to Get Buy-In",
+      "url": "https://eugeneyan.com/writing/prototyping-to-get-buy-in"
+    },
+    "https://eugeneyan.com//writing/psych-grad-to-data-science-lead/": {
+      "fetched_at": "2026-11-29T18:03:49.934596+00:00",
+      "path": "raw/articles/2020-02-27-my-journey-from-psych-grad-to-leading-data-science-at-lazada.md",
+      "source": "Eugene Yan",
+      "title": "My Journey from Psych Grad to Leading Data Science at Lazada",
+      "url": "https://eugeneyan.com/writing/psych-grad-to-data-science-lead"
+    },
+    "https://eugeneyan.com//writing/public-evals/": {
+      "fetched_at": "2026-11-29T18:03:36.166792+00:00",
+      "path": "raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md",
+      "source": "Eugene Yan",
+      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+      "url": "https://eugeneyan.com/writing/public-evals"
+    },
+    "https://eugeneyan.com//writing/push/": {
+      "fetched_at": "2026-11-29T18:03:40.366804+00:00",
+      "path": "raw/articles/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.md",
+      "source": "Eugene Yan",
+      "title": "Push Notifications: What to Push, What Not to Push, and How Often",
+      "url": "https://eugeneyan.com/writing/push"
+    },
+    "https://eugeneyan.com//writing/qa-evals/": {
+      "fetched_at": "2026-11-29T18:03:37.403559+00:00",
+      "path": "raw/articles/2025-06-22-evaluating-long-context-question-answer-systems.md",
+      "source": "Eugene Yan",
+      "title": "Evaluating Long-Context Question & Answer Systems",
+      "url": "https://eugeneyan.com/writing/qa-evals"
+    },
+    "https://eugeneyan.com//writing/raspberry-llm/": {
+      "filtered_at": "2026-11-29T18:03:41.304650+00:00",
+      "reason": "min_words:268<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Raspberry-LLM - Making My Raspberry Pico a Little Smarter",
+      "url": "https://eugeneyan.com/writing/raspberry-llm"
+    },
+    "https://eugeneyan.com//writing/reading-note-taking-writing/": {
+      "fetched_at": "2026-11-29T18:03:49.776498+00:00",
+      "path": "raw/articles/2020-03-28-writing-is-learning-how-i-learned-an-easier-way-to-write.md",
+      "source": "Eugene Yan",
+      "title": "Writing is Learning: How I Learned an Easier Way to Write",
+      "url": "https://eugeneyan.com/writing/reading-note-taking-writing"
+    },
+    "https://eugeneyan.com//writing/real-time-recommendations/": {
+      "fetched_at": "2026-11-29T18:03:45.717132+00:00",
+      "path": "raw/articles/2021-01-10-real-time-machine-learning-for-recommendations.md",
+      "source": "Eugene Yan",
+      "title": "Real-time Machine Learning For Recommendations",
+      "url": "https://eugeneyan.com/writing/real-time-recommendations"
+    },
+    "https://eugeneyan.com//writing/recommender-systems-baseline-pytorch/": {
+      "fetched_at": "2026-11-29T18:03:50.181579+00:00",
+      "path": "raw/articles/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.md",
+      "source": "Eugene Yan",
+      "title": "Building a Strong Baseline Recommender in PyTorch, on a Laptop",
+      "url": "https://eugeneyan.com/writing/recommender-systems-baseline-pytorch"
+    },
+    "https://eugeneyan.com//writing/recommender-systems-graph-and-nlp-pytorch/": {
+      "fetched_at": "2026-11-29T18:03:50.080382+00:00",
+      "path": "raw/articles/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.md",
+      "source": "Eugene Yan",
+      "title": "Beating the Baseline Recommender with Graph & NLP in Pytorch",
+      "url": "https://eugeneyan.com/writing/recommender-systems-graph-and-nlp-pytorch"
+    },
+    "https://eugeneyan.com//writing/recsys-llm/": {
+      "fetched_at": "2026-11-29T18:03:37.939955+00:00",
+      "path": "raw/articles/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.md",
+      "source": "Eugene Yan",
+      "title": "Improving Recommendation Systems & Search in the Age of LLMs",
+      "url": "https://eugeneyan.com/writing/recsys-llm"
+    },
+    "https://eugeneyan.com//writing/recsys2020/": {
+      "fetched_at": "2026-11-29T18:03:46.875931+00:00",
+      "path": "raw/articles/2020-09-27-recsys-2020-takeaways-and-notable-papers.md",
+      "source": "Eugene Yan",
+      "title": "RecSys 2020: Takeaways and Notable Papers",
+      "url": "https://eugeneyan.com/writing/recsys2020"
+    },
+    "https://eugeneyan.com//writing/recsys2021/": {
+      "fetched_at": "2026-11-29T18:03:43.664017+00:00",
+      "path": "raw/articles/2021-10-03-recsys-2021-papers-and-talks-to-chew-on.md",
+      "source": "Eugene Yan",
+      "title": "RecSys 2021 - Papers and Talks to Chew on",
+      "url": "https://eugeneyan.com/writing/recsys2021"
+    },
+    "https://eugeneyan.com//writing/recsys2022/": {
+      "fetched_at": "2026-11-29T18:03:42.073598+00:00",
+      "path": "raw/articles/2022-10-02-recsys-2022-recap-favorite-papers-and-lessons.md",
+      "source": "Eugene Yan",
+      "title": "RecSys 2022: Recap, Favorite Papers, and Lessons",
+      "url": "https://eugeneyan.com/writing/recsys2022"
+    },
+    "https://eugeneyan.com//writing/red-flags/": {
+      "fetched_at": "2026-11-29T18:03:43.256188+00:00",
+      "path": "raw/articles/2022-02-13-red-flags-to-look-out-for-when-joining-a-data-team.md",
+      "source": "Eugene Yan",
+      "title": "Red Flags to Look Out for When Joining a Data Team",
+      "url": "https://eugeneyan.com/writing/red-flags"
+    },
+    "https://eugeneyan.com//writing/reinforcement-learning-for-recsys-and-search/": {
+      "fetched_at": "2026-11-29T18:03:43.878512+00:00",
+      "path": "raw/articles/2021-09-05-reinforcement-learning-for-recommendations-and-search.md",
+      "source": "Eugene Yan",
+      "title": "Reinforcement Learning for Recommendations and Search",
+      "url": "https://eugeneyan.com/writing/reinforcement-learning-for-recsys-and-search"
+    },
+    "https://eugeneyan.com//writing/retrospective-2020/": {
+      "fetched_at": "2026-11-29T18:03:45.825207+00:00",
+      "path": "raw/articles/2020-12-20-2020-retrospective-new-country-new-role-new-habit.md",
+      "source": "Eugene Yan",
+      "title": "2020 Retrospective: New Country, New Role, New Habit",
+      "url": "https://eugeneyan.com/writing/retrospective-2020"
+    },
+    "https://eugeneyan.com//writing/roam-to-obsidian/": {
+      "filtered_at": "2026-11-29T18:03:41.696283+00:00",
+      "reason": "min_words:343<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "Goodbye Roam Research, Hello Obsidian",
+      "url": "https://eugeneyan.com/writing/roam-to-obsidian"
+    },
+    "https://eugeneyan.com//writing/role-title-mismatch/": {
+      "fetched_at": "2026-11-29T18:03:46.213332+00:00",
+      "path": "raw/articles/2020-11-15-how-to-prevent-or-deal-with-a-data-science-role-or-title-mismatch.md",
+      "source": "Eugene Yan",
+      "title": "How to Prevent or Deal with a Data Science Role or Title Mismatch",
+      "url": "https://eugeneyan.com/writing/role-title-mismatch"
+    },
+    "https://eugeneyan.com//writing/search-query-matching/": {
+      "fetched_at": "2026-11-29T18:03:44.607523+00:00",
+      "path": "raw/articles/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.md",
+      "source": "Eugene Yan",
+      "title": "Search: Query Matching via Lexical, Graph, and Embedding Methods",
+      "url": "https://eugeneyan.com/writing/search-query-matching"
+    },
+    "https://eugeneyan.com//writing/secure-source-code/": {
+      "fetched_at": "2026-11-29T18:03:36.933257+00:00",
+      "path": "raw/articles/2026-05-27-using-llms-to-secure-source-code.md",
+      "source": "Eugene Yan",
+      "title": "Using LLMs to Secure Source Code",
+      "url": "https://eugeneyan.com/writing/secure-source-code"
+    },
+    "https://eugeneyan.com//writing/semantic-ids/": {
+      "fetched_at": "2026-11-29T18:03:37.308490+00:00",
+      "path": "raw/articles/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.md",
+      "source": "Eugene Yan",
+      "title": "Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs",
+      "url": "https://eugeneyan.com/writing/semantic-ids"
+    },
+    "https://eugeneyan.com//writing/serendipity-and-accuracy-in-recommender-systems/": {
+      "fetched_at": "2026-11-29T18:03:49.495715+00:00",
+      "path": "raw/articles/2020-04-26-serendipity-accuracys-unpopular-best-friend-in-recommenders.md",
+      "source": "Eugene Yan",
+      "title": "Serendipity: Accuracy’s Unpopular Best Friend in Recommenders",
+      "url": "https://eugeneyan.com/writing/serendipity-and-accuracy-in-recommender-systems"
+    },
+    "https://eugeneyan.com//writing/setting-up-python-project-for-automation-and-collaboration/": {
+      "fetched_at": "2026-11-29T18:03:48.809840+00:00",
+      "path": "raw/articles/2020-06-21-how-to-set-up-a-python-project-for-automation-and-collaboration.md",
+      "source": "Eugene Yan",
+      "title": "How to Set Up a Python Project For Automation and Collaboration",
+      "url": "https://eugeneyan.com/writing/setting-up-python-project-for-automation-and-collaboration"
+    },
+    "https://eugeneyan.com//writing/seven-habits-that-shaped-my-decade/": {
+      "fetched_at": "2026-11-29T18:03:45.023218+00:00",
+      "path": "raw/articles/2021-03-14-seven-habits-that-shaped-my-last-decade.md",
+      "source": "Eugene Yan",
+      "title": "Seven Habits that Shaped My Last Decade",
+      "url": "https://eugeneyan.com/writing/seven-habits-that-shaped-my-decade"
+    },
+    "https://eugeneyan.com//writing/simplicity/": {
+      "fetched_at": "2026-11-29T18:03:42.364227+00:00",
+      "path": "raw/articles/2022-08-14-simplicity-is-an-advantage-but-sadly-complexity-sells-better.md",
+      "source": "Eugene Yan",
+      "title": "Simplicity is An Advantage but Sadly Complexity Sells Better",
+      "url": "https://eugeneyan.com/writing/simplicity"
+    },
+    "https://eugeneyan.com//writing/sortmyskills-is-now-live/": {
+      "fetched_at": "2026-11-29T18:03:52.349445+00:00",
+      "path": "raw/articles/2016-10-23-sortmyskills-is-now-live.md",
+      "source": "Eugene Yan",
+      "title": "SortMySkills is now live!",
+      "url": "https://eugeneyan.com/writing/sortmyskills-is-now-live"
+    },
+    "https://eugeneyan.com//writing/synthetic/": {
+      "fetched_at": "2026-11-29T18:03:40.135703+00:00",
+      "path": "raw/articles/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.md",
+      "source": "Eugene Yan",
+      "title": "How to Generate and Use Synthetic Data for Finetuning",
+      "url": "https://eugeneyan.com/writing/synthetic"
+    },
+    "https://eugeneyan.com//writing/system-design-for-discovery/": {
+      "fetched_at": "2026-11-29T18:03:44.269132+00:00",
+      "path": "raw/articles/2021-06-27-system-design-for-recommendations-and-search.md",
+      "source": "Eugene Yan",
+      "title": "System Design for Recommendations and Search",
+      "url": "https://eugeneyan.com/writing/system-design-for-discovery"
+    },
+    "https://eugeneyan.com//writing/testing-ml/": {
+      "fetched_at": "2026-11-29T18:03:47.363127+00:00",
+      "path": "raw/articles/2020-09-06-how-to-test-machine-learning-code-and-systems.md",
+      "source": "Eugene Yan",
+      "title": "How to Test Machine Learning Code and Systems",
+      "url": "https://eugeneyan.com/writing/testing-ml"
+    },
+    "https://eugeneyan.com//writing/testing-pipelines/": {
+      "fetched_at": "2026-11-29T18:03:42.301702+00:00",
+      "path": "raw/articles/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.md",
+      "source": "Eugene Yan",
+      "title": "Writing Robust Tests for Data & Machine Learning Pipelines",
+      "url": "https://eugeneyan.com/writing/testing-pipelines"
+    },
+    "https://eugeneyan.com//writing/text-to-image/": {
+      "fetched_at": "2026-11-29T18:03:41.960193+00:00",
+      "path": "raw/articles/2022-11-27-text-to-image-diffusion-text-conditioning-guidance-latent-space.md",
+      "source": "Eugene Yan",
+      "title": "Text-to-Image: Diffusion, Text Conditioning, Guidance, Latent Space",
+      "url": "https://eugeneyan.com/writing/text-to-image"
+    },
+    "https://eugeneyan.com//writing/thoughts-on-functional-programming-in-scala-course-coursera/": {
+      "fetched_at": "2026-11-29T18:03:52.557532+00:00",
+      "path": "raw/articles/2016-07-31-thoughts-on-functional-programming-in-scala-course-coursera.md",
+      "source": "Eugene Yan",
+      "title": "Thoughts on Functional Programming in Scala Course (Coursera)",
+      "url": "https://eugeneyan.com/writing/thoughts-on-functional-programming-in-scala-course-coursera"
+    },
+    "https://eugeneyan.com//writing/uncommon-python/": {
+      "fetched_at": "2026-11-29T18:03:42.492484+00:00",
+      "path": "raw/articles/2022-07-31-uncommon-uses-of-python-in-commonly-used-libraries.md",
+      "source": "Eugene Yan",
+      "title": "Uncommon Uses of Python in Commonly Used Libraries",
+      "url": "https://eugeneyan.com/writing/uncommon-python"
+    },
+    "https://eugeneyan.com//writing/unit-testing-ml/": {
+      "fetched_at": "2026-11-29T18:03:40.032186+00:00",
+      "path": "raw/articles/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.md",
+      "source": "Eugene Yan",
+      "title": "Don't Mock Machine Learning Models In Unit Tests",
+      "url": "https://eugeneyan.com/writing/unit-testing-ml"
+    },
+    "https://eugeneyan.com//writing/values-and-superpowers/": {
+      "fetched_at": "2026-11-29T18:03:44.800616+00:00",
+      "path": "raw/articles/2021-04-04-planning-your-career-values-and-superpowers.md",
+      "source": "Eugene Yan",
+      "title": "Planning Your Career: Values and Superpowers",
+      "url": "https://eugeneyan.com/writing/values-and-superpowers"
+    },
+    "https://eugeneyan.com//writing/web-frameworks/": {
+      "fetched_at": "2026-11-29T18:03:38.774891+00:00",
+      "path": "raw/articles/2024-09-08-building-the-same-app-using-various-web-frameworks.md",
+      "source": "Eugene Yan",
+      "title": "Building the Same App Using Various Web Frameworks",
+      "url": "https://eugeneyan.com/writing/web-frameworks"
+    },
+    "https://eugeneyan.com//writing/what-does-a-data-scientist-really-do/": {
+      "fetched_at": "2026-11-29T18:03:50.655874+00:00",
+      "path": "raw/articles/2019-04-30-what-does-a-data-scientist-really-do.md",
+      "source": "Eugene Yan",
+      "title": "What does a Data Scientist really do?",
+      "url": "https://eugeneyan.com/writing/what-does-a-data-scientist-really-do"
+    },
+    "https://eugeneyan.com//writing/what-i-did-not-learn-about-writing-in-school/": {
+      "fetched_at": "2026-11-29T18:03:48.073121+00:00",
+      "path": "raw/articles/2020-08-02-what-i-did-not-learn-about-writing-in-school.md",
+      "source": "Eugene Yan",
+      "title": "What I Did Not Learn About Writing In School",
+      "url": "https://eugeneyan.com/writing/what-i-did-not-learn-about-writing-in-school"
+    },
+    "https://eugeneyan.com//writing/what-i-do-before-a-data-science-project-to-ensure-success/": {
+      "fetched_at": "2026-11-29T18:03:48.985114+00:00",
+      "path": "raw/articles/2020-06-15-what-i-do-before-a-data-science-project-to-ensure-success.md",
+      "source": "Eugene Yan",
+      "title": "What I Do Before a Data Science Project to Ensure Success",
+      "url": "https://eugeneyan.com/writing/what-i-do-before-a-data-science-project-to-ensure-success"
+    },
+    "https://eugeneyan.com//writing/what-i-do-during-a-data-science-project-to-ensure-success/": {
+      "fetched_at": "2026-11-29T18:03:48.350217+00:00",
+      "path": "raw/articles/2020-07-12-what-i-do-during-a-data-science-project-to-deliver-success.md",
+      "source": "Eugene Yan",
+      "title": "What I Do During A Data Science Project To Deliver Success",
+      "url": "https://eugeneyan.com/writing/what-i-do-during-a-data-science-project-to-ensure-success"
+    },
+    "https://eugeneyan.com//writing/what-i-learned-from-writing-online-susan-shu/": {
+      "fetched_at": "2026-11-29T18:03:43.535468+00:00",
+      "path": "raw/articles/2021-11-07-5-lessons-i-learned-from-writing-online-guest-post-by-susan-shu.md",
+      "source": "Eugene Yan",
+      "title": "5 Lessons I Learned from Writing Online (Guest post by Susan Shu)",
+      "url": "https://eugeneyan.com/writing/what-i-learned-from-writing-online-susan-shu"
+    },
+    "https://eugeneyan.com//writing/what-i-learned-from-writing-online/": {
+      "fetched_at": "2026-11-29T18:03:43.600660+00:00",
+      "path": "raw/articles/2021-10-17-what-i-learned-from-writing-online-for-fellow-non-writers.md",
+      "source": "Eugene Yan",
+      "title": "What I Learned from Writing Online - For Fellow Non-Writers",
+      "url": "https://eugeneyan.com/writing/what-i-learned-from-writing-online"
+    },
+    "https://eugeneyan.com//writing/what-i-love-about-scrum-for-data-science/": {
+      "fetched_at": "2026-11-29T18:03:49.060589+00:00",
+      "path": "raw/articles/2020-06-07-what-i-love-about-scrum-for-data-science.md",
+      "source": "Eugene Yan",
+      "title": "What I Love about Scrum for Data Science",
+      "url": "https://eugeneyan.com/writing/what-i-love-about-scrum-for-data-science"
+    },
+    "https://eugeneyan.com//writing/when-giving-your-100-gets-you-less-than-85/": {
+      "filtered_at": "2026-11-29T18:03:48.476764+00:00",
+      "reason": "min_words:344<400",
+      "source": "Eugene Yan",
+      "status": "skipped_filter",
+      "title": "The 85% Rule: When Giving It Your 100% Gets You Less than 85%",
+      "url": "https://eugeneyan.com/writing/when-giving-your-100-gets-you-less-than-85"
+    },
+    "https://eugeneyan.com//writing/why-airflow-jobs-one-day-late/": {
+      "fetched_at": "2026-11-29T18:03:48.913475+00:00",
+      "path": "raw/articles/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.md",
+      "source": "Eugene Yan",
+      "title": "Why Are My Airflow Jobs Running “One Day Late”?",
+      "url": "https://eugeneyan.com/writing/why-airflow-jobs-one-day-late"
+    },
+    "https://eugeneyan.com//writing/why-read-papers/": {
+      "fetched_at": "2026-11-29T18:03:47.610440+00:00",
+      "path": "raw/articles/2020-08-30-how-reading-papers-helps-you-be-a-more-effective-data-scientist.md",
+      "source": "Eugene Yan",
+      "title": "How Reading Papers Helps You Be a More Effective Data Scientist",
+      "url": "https://eugeneyan.com/writing/why-read-papers"
+    },
+    "https://eugeneyan.com//writing/why-you-need-to-follow-up-after-your-data-science-project/": {
+      "fetched_at": "2026-11-29T18:03:48.277404+00:00",
+      "path": "raw/articles/2020-07-19-why-you-need-to-follow-up-after-your-data-science-project.md",
+      "source": "Eugene Yan",
+      "title": "Why You Need to Follow Up After Your Data Science Project",
+      "url": "https://eugeneyan.com/writing/why-you-need-to-follow-up-after-your-data-science-project"
+    },
+    "https://eugeneyan.com//writing/working-with-ai/": {
+      "fetched_at": "2026-11-29T18:03:37.017469+00:00",
+      "path": "raw/articles/2026-05-03-how-to-work-and-compound-with-ai.md",
+      "source": "Eugene Yan",
+      "title": "How to Work and Compound with AI",
+      "url": "https://eugeneyan.com/writing/working-with-ai"
+    },
+    "https://eugeneyan.com//writing/writing-and-coding/": {
+      "fetched_at": "2026-11-29T18:03:46.796805+00:00",
+      "path": "raw/articles/2020-10-04-is-writing-as-important-as-coding.md",
+      "source": "Eugene Yan",
+      "title": "Is Writing as Important as Coding?",
+      "url": "https://eugeneyan.com/writing/writing-and-coding"
+    },
+    "https://eugeneyan.com//writing/writing-docs-why-what-how/": {
+      "fetched_at": "2026-11-29T18:03:45.146785+00:00",
+      "path": "raw/articles/2021-02-28-how-to-write-better-with-the-why-what-how-framework.md",
+      "source": "Eugene Yan",
+      "title": "How to Write Better with The Why, What, How Framework",
+      "url": "https://eugeneyan.com/writing/writing-docs-why-what-how"
+    },
+    "https://eugeneyan.com//writing/writing-faq/": {
+      "fetched_at": "2026-11-29T18:03:37.724400+00:00",
+      "path": "raw/articles/2025-03-30-frequently-asked-questions-about-my-writing-process.md",
+      "source": "Eugene Yan",
+      "title": "Frequently Asked Questions about My Writing Process",
+      "url": "https://eugeneyan.com/writing/writing-faq"
+    },
+    "https://eugeneyan.com//writing/you-dont-need-another-mooc/": {
+      "fetched_at": "2026-11-29T18:03:45.473939+00:00",
+      "path": "raw/articles/2021-01-24-you-don-t-really-need-another-mooc.md",
+      "source": "Eugene Yan",
+      "title": "You Don't Really Need Another MOOC",
+      "url": "https://eugeneyan.com/writing/you-dont-need-another-mooc"
+    },
+    "https://fly.io/blog/agent-swarms-on-sprites/": {
+      "fetched_at": "2026-11-29T18:04:16.370211+00:00",
+      "path": "raw/articles/2026-02-09-agent-swarms-on-sprites.md",
+      "source": "Fly.io Blog",
+      "title": "Agent Swarms on Sprites",
+      "url": "https://fly.io/blog/agent-swarms-on-sprites/"
+    },
+    "https://fly.io/blog/build-better-agents-with-morphllm/": {
+      "fetched_at": "2026-11-29T18:04:19.905987+00:00",
+      "path": "raw/articles/2025-08-25-build-better-agents-with-morphllm.md",
+      "source": "Fly.io Blog",
+      "title": "Build Better Agents With MorphLLM",
+      "url": "https://fly.io/blog/build-better-agents-with-morphllm/"
+    },
+    "https://fly.io/blog/building-agents-that-dont-break-themselves/": {
+      "fetched_at": "2026-11-29T18:04:15.786140+00:00",
+      "path": "raw/articles/2026-06-08-building-agents-that-don-t-break-themselves.md",
+      "source": "Fly.io Blog",
+      "title": "Building Agents that Don't Break Themselves",
+      "url": "https://fly.io/blog/building-agents-that-dont-break-themselves/"
+    },
+    "https://fly.io/blog/closing-the-loop/": {
+      "fetched_at": "2026-11-29T18:04:16.444229+00:00",
+      "path": "raw/articles/2026-02-05-closing-the-loop-the-missing-ingredient-in-agentic-development.md",
+      "source": "Fly.io Blog",
+      "title": "Closing the Loop: The Missing Ingredient in Agentic Development",
+      "url": "https://fly.io/blog/closing-the-loop/"
+    },
+    "https://fly.io/blog/code-and-let-live/": {
+      "fetched_at": "2026-11-29T18:04:18.413492+00:00",
+      "path": "raw/articles/2026-01-09-code-and-let-live.md",
+      "source": "Fly.io Blog",
+      "title": "Code And Let Live",
+      "url": "https://fly.io/blog/code-and-let-live/"
+    },
+    "https://fly.io/blog/context-engineering-is-just-writing-things-down/": {
+      "fetched_at": "2026-11-29T18:04:16.293159+00:00",
+      "path": "raw/articles/2026-02-23-context-engineering-is-just-writing-things-down.md",
+      "source": "Fly.io Blog",
+      "title": "Context Engineering Is Just Writing Things Down",
+      "url": "https://fly.io/blog/context-engineering-is-just-writing-things-down/"
+    },
+    "https://fly.io/blog/corrosion/": {
+      "fetched_at": "2026-11-29T18:04:19.041497+00:00",
+      "path": "raw/articles/2025-10-22-corrosion.md",
+      "source": "Fly.io Blog",
+      "title": "Corrosion",
+      "url": "https://fly.io/blog/corrosion/"
+    },
+    "https://fly.io/blog/design-and-implementation/": {
+      "fetched_at": "2026-11-29T18:04:18.297522+00:00",
+      "path": "raw/articles/2026-01-14-the-design-implementation-of-sprites.md",
+      "source": "Fly.io Blog",
+      "title": "The Design & Implementation of Sprites",
+      "url": "https://fly.io/blog/design-and-implementation/"
+    },
+    "https://fly.io/blog/everyone-write-an-agent/": {
+      "fetched_at": "2026-11-29T18:04:18.951386+00:00",
+      "path": "raw/articles/2025-11-06-you-should-write-an-agent.md",
+      "source": "Fly.io Blog",
+      "title": "You Should Write An Agent",
+      "url": "https://fly.io/blog/everyone-write-an-agent/"
+    },
+    "https://fly.io/blog/feng-shui-for-robots/": {
+      "fetched_at": "2026-11-29T18:04:15.137463+00:00",
+      "path": "raw/articles/2026-10-23-feng-shui-for-robots-the-fly-mcp-server.md",
+      "source": "Fly.io Blog",
+      "title": "Feng Shui for Robots: The Fly MCP Server",
+      "url": "https://fly.io/blog/feng-shui-for-robots/"
+    },
+    "https://fly.io/blog/games-as-model-eval/": {
+      "fetched_at": "2026-11-29T18:04:20.677336+00:00",
+      "path": "raw/articles/2025-08-11-games-as-model-eval-1-click-deploy-ai-town-on-fly-io.md",
+      "source": "Fly.io Blog",
+      "title": "Games as Model Eval: 1-Click Deploy AI Town on Fly.io",
+      "url": "https://fly.io/blog/games-as-model-eval/"
+    },
+    "https://fly.io/blog/holding-the-door-for-agents/": {
+      "fetched_at": "2026-11-29T18:04:14.709903+00:00",
+      "path": "raw/articles/2026-11-23-holding-the-door-for-agents.md",
+      "source": "Fly.io Blog",
+      "title": "Holding the Door for Agents",
+      "url": "https://fly.io/blog/holding-the-door-for-agents/"
+    },
+    "https://fly.io/blog/how-sprites-accidentally-solved-mobile-development/": {
+      "fetched_at": "2026-11-29T18:04:17.936788+00:00",
+      "path": "raw/articles/2026-01-21-run-claude-code-from-your-phone-with-sprites.md",
+      "source": "Fly.io Blog",
+      "title": "Run Claude Code From Your Phone With Sprites",
+      "url": "https://fly.io/blog/how-sprites-accidentally-solved-mobile-development/"
+    },
+    "https://fly.io/blog/i-build-everything-in-sprites-now/": {
+      "fetched_at": "2026-11-29T18:04:16.784452+00:00",
+      "path": "raw/articles/2026-02-03-i-build-everything-in-sprites-now.md",
+      "source": "Fly.io Blog",
+      "title": "I Build Everything In Sprites Now",
+      "url": "https://fly.io/blog/i-build-everything-in-sprites-now/"
+    },
+    "https://fly.io/blog/kamal-in-production/": {
+      "fetched_at": "2026-11-29T18:04:21.283187+00:00",
+      "path": "raw/articles/2025-05-29-using-kamal-2-0-in-production.md",
+      "source": "Fly.io Blog",
+      "title": "Using Kamal 2.0 in Production",
+      "url": "https://fly.io/blog/kamal-in-production/"
+    },
+    "https://fly.io/blog/kurt-got-got/": {
+      "fetched_at": "2026-11-29T18:04:19.129708+00:00",
+      "path": "raw/articles/2025-10-08-kurt-got-got.md",
+      "source": "Fly.io Blog",
+      "title": "Kurt Got Got",
+      "url": "https://fly.io/blog/kurt-got-got/"
+    },
+    "https://fly.io/blog/kurt-scott-money-sprites/": {
+      "fetched_at": "2026-11-29T18:04:15.455364+00:00",
+      "path": "raw/articles/2026-07-24-turn-and-face-the-strange.md",
+      "source": "Fly.io Blog",
+      "title": "Turn And Face The Strange",
+      "url": "https://fly.io/blog/kurt-scott-money-sprites/"
+    },
+    "https://fly.io/blog/litestream-revamped/": {
+      "fetched_at": "2026-11-29T18:04:21.747547+00:00",
+      "path": "raw/articles/2025-05-20-litestream-revamped-sqlite-replication.md",
+      "source": "Fly.io Blog",
+      "title": "Litestream Revamped: SQLite Replication",
+      "url": "https://fly.io/blog/litestream-revamped/"
+    },
+    "https://fly.io/blog/litestream-v050-is-here/": {
+      "fetched_at": "2026-11-29T18:04:19.534508+00:00",
+      "path": "raw/articles/2025-10-02-litestream-v0-5-0-is-here.md",
+      "source": "Fly.io Blog",
+      "title": "Litestream v0.5.0 is Here",
+      "url": "https://fly.io/blog/litestream-v050-is-here/"
+    },
+    "https://fly.io/blog/litestream-vfs/": {
+      "fetched_at": "2026-11-29T18:04:18.811213+00:00",
+      "path": "raw/articles/2025-12-11-litestream-vfs.md",
+      "source": "Fly.io Blog",
+      "title": "Litestream VFS",
+      "url": "https://fly.io/blog/litestream-vfs/"
+    },
+    "https://fly.io/blog/litestream-writable-vfs/": {
+      "fetched_at": "2026-11-29T18:04:16.986965+00:00",
+      "path": "raw/articles/2026-01-29-litestream-writable-vfs.md",
+      "source": "Fly.io Blog",
+      "title": "Litestream Writable VFS",
+      "url": "https://fly.io/blog/litestream-writable-vfs/"
+    },
+    "https://fly.io/blog/local-llm-on-a-sprite/": {
+      "fetched_at": "2026-11-29T18:04:16.222492+00:00",
+      "path": "raw/articles/2026-03-16-run-a-local-llm-on-a-cpu-with-bitnet-and-a-sprite.md",
+      "source": "Fly.io Blog",
+      "title": "Run a Local LLM on a CPU With BitNet and a Sprite",
+      "url": "https://fly.io/blog/local-llm-on-a-sprite/"
+    },
+    "https://fly.io/blog/make-computers-make-computers/": {
+      "fetched_at": "2026-11-29T18:04:17.631919+00:00",
+      "path": "raw/articles/2026-01-28-make-computers-make-computers.md",
+      "source": "Fly.io Blog",
+      "title": "Make Computers Make Computers",
+      "url": "https://fly.io/blog/make-computers-make-computers/"
+    },
+    "https://fly.io/blog/mcp-launch/": {
+      "fetched_at": "2026-11-29T18:04:22.098310+00:00",
+      "path": "raw/articles/2025-05-19-launching-mcp-servers-on-fly-io.md",
+      "source": "Fly.io Blog",
+      "title": "Launching MCP Servers on Fly.io",
+      "url": "https://fly.io/blog/mcp-launch/"
+    },
+    "https://fly.io/blog/mcp-provisioning/": {
+      "fetched_at": "2026-11-29T18:04:22.195965+00:00",
+      "path": "raw/articles/2025-05-07-provisioning-machines-using-mcps.md",
+      "source": "Fly.io Blog",
+      "title": "Provisioning Machines using MCPs",
+      "url": "https://fly.io/blog/mcp-provisioning/"
+    },
+    "https://fly.io/blog/mcps-everywhere/": {
+      "fetched_at": "2026-11-29T18:04:20.941782+00:00",
+      "path": "raw/articles/2025-06-12-what-are-mcp-servers.md",
+      "source": "Fly.io Blog",
+      "title": "What are MCP Servers?",
+      "url": "https://fly.io/blog/mcps-everywhere/"
+    },
+    "https://fly.io/blog/openclaw-in-a-sprite/": {
+      "fetched_at": "2026-11-29T18:04:17.858927+00:00",
+      "path": "raw/articles/2026-01-26-run-openclaw-formerly-moltbot-and-clawdbot-in-a-sprite.md",
+      "source": "Fly.io Blog",
+      "title": "Run OpenClaw (Formerly Moltbot and Clawdbot) in a Sprite",
+      "url": "https://fly.io/blog/openclaw-in-a-sprite/"
+    },
+    "https://fly.io/blog/paperclip-on-a-sprite/": {
+      "fetched_at": "2026-11-29T18:04:15.878127+00:00",
+      "path": "raw/articles/2026-04-01-run-paperclip-ai-on-a-sprite.md",
+      "source": "Fly.io Blog",
+      "title": "Run Paperclip AI on a Sprite",
+      "url": "https://fly.io/blog/paperclip-on-a-sprite/"
+    },
+    "https://fly.io/blog/parking-lot-ffffffffffffffff/": {
+      "fetched_at": "2026-11-29T18:04:21.659748+00:00",
+      "path": "raw/articles/2025-05-28-parking-lot-ffffffffffffffff.md",
+      "source": "Fly.io Blog",
+      "title": "parking_lot: ffffffffffffffff...",
+      "url": "https://fly.io/blog/parking-lot-ffffffffffffffff/"
+    },
+    "https://fly.io/blog/petsem/": {
+      "fetched_at": "2026-11-29T18:04:14.837419+00:00",
+      "path": "raw/articles/2026-11-20-petsem-sometimes-dead-is-better.md",
+      "source": "Fly.io Blog",
+      "title": "Petsem: Sometimes Dead Is Better",
+      "url": "https://fly.io/blog/petsem/"
+    },
+    "https://fly.io/blog/phoenix-new-the-remote-ai-runtime/": {
+      "fetched_at": "2026-11-29T18:04:20.851090+00:00",
+      "path": "raw/articles/2025-06-20-phoenix-new-the-remote-ai-runtime-for-phoenix.md",
+      "source": "Fly.io Blog",
+      "title": "Phoenix.new – The Remote AI Runtime for Phoenix",
+      "url": "https://fly.io/blog/phoenix-new-the-remote-ai-runtime/"
+    },
+    "https://fly.io/blog/running-untrusted-code/": {
+      "fetched_at": "2026-11-29T18:04:16.894713+00:00",
+      "path": "raw/articles/2026-02-02-how-to-run-untrusted-code-safely.md",
+      "source": "Fly.io Blog",
+      "title": "How to Run Untrusted Code Safely",
+      "url": "https://fly.io/blog/running-untrusted-code/"
+    },
+    "https://fly.io/blog/slack-bots-on-sprites/": {
+      "fetched_at": "2026-11-29T18:04:17.749538+00:00",
+      "path": "raw/articles/2026-01-27-slack-bots-on-sprites-oauth-is-easy-now.md",
+      "source": "Fly.io Blog",
+      "title": "Slack Bots on Sprites: OAuth is Easy Now",
+      "url": "https://fly.io/blog/slack-bots-on-sprites/"
+    },
+    "https://fly.io/blog/sprites-block-device/": {
+      "fetched_at": "2026-11-29T18:04:15.231499+00:00",
+      "path": "raw/articles/2026-10-22-sbd-we-have-a-filesystem-at-home.md",
+      "source": "Fly.io Blog",
+      "title": "SBD: We Have a Filesystem at Home",
+      "url": "https://fly.io/blog/sprites-block-device/"
+    },
+    "https://fly.io/blog/sprites-mcp/": {
+      "fetched_at": "2026-11-29T18:04:15.348638+00:00",
+      "path": "raw/articles/2026-09-03-your-agent-speaks-mcp-give-it-a-computer.md",
+      "source": "Fly.io Blog",
+      "title": "Your Agent Speaks MCP. Give It a Computer.",
+      "url": "https://fly.io/blog/sprites-mcp/"
+    },
+    "https://fly.io/blog/the-future-isn-t-model-agnostic/": {
+      "fetched_at": "2026-11-29T18:04:20.767071+00:00",
+      "path": "raw/articles/2025-08-08-the-future-isn-t-model-agnostic.md",
+      "source": "Fly.io Blog",
+      "title": "The Future Isn't Model Agnostic",
+      "url": "https://fly.io/blog/the-future-isn-t-model-agnostic/"
+    },
+    "https://fly.io/blog/throwing-out-the-phonebook/": {
+      "fetched_at": "2026-11-29T18:04:14.943480+00:00",
+      "path": "raw/articles/2026-11-13-throwing-out-the-phonebook.md",
+      "source": "Fly.io Blog",
+      "title": "Throwing Out The Phonebook",
+      "url": "https://fly.io/blog/throwing-out-the-phonebook/"
+    },
+    "https://fly.io/blog/trust-calibration-for-ai-software-builders/": {
+      "fetched_at": "2026-11-29T18:04:20.589864+00:00",
+      "path": "raw/articles/2025-08-18-calibrated-trust-trust-calibration-for-ai-software-builders.md",
+      "source": "Fly.io Blog",
+      "title": "Calibrated Trust: Trust Calibration for AI Software Builders",
+      "url": "https://fly.io/blog/trust-calibration-for-ai-software-builders/"
+    },
+    "https://fly.io/blog/well-that-wasnt-fun/": {
+      "fetched_at": "2026-11-29T18:04:15.045605+00:00",
+      "path": "raw/articles/2026-11-06-well-that-wasn-t-fun-october-16-26.md",
+      "source": "Fly.io Blog",
+      "title": "Well, That Wasn't Fun: October 16 '26",
+      "url": "https://fly.io/blog/well-that-wasnt-fun/"
+    },
+    "https://fly.io/blog/youre-all-nuts/": {
+      "fetched_at": "2026-11-29T18:04:21.185667+00:00",
+      "path": "raw/articles/2025-06-02-my-ai-skeptic-friends-are-all-nuts.md",
+      "source": "Fly.io Blog",
+      "title": "My AI Skeptic Friends Are All Nuts",
+      "url": "https://fly.io/blog/youre-all-nuts/"
+    },
+    "https://hamel.dev/": {
+      "filtered_at": "2026-11-29T18:03:54.317701+00:00",
+      "reason": "min_words:156<400",
+      "source": "Hamel Husain",
+      "status": "skipped_filter",
+      "title": "AI Product Engineering Notes",
+      "url": "https://hamel.dev/"
+    },
+    "https://hamel.dev/blog/posts/ai-stack/": {
+      "fetched_at": "2026-11-29T18:03:54.778700+00:00",
+      "path": "raw/articles/2026-01-18-why-i-stopped-using-nbdev.md",
+      "source": "Hamel Husain",
+      "title": "Why I Stopped Using nbdev",
+      "url": "https://hamel.dev/blog/posts/ai-stack/"
+    },
+    "https://hamel.dev/blog/posts/audience/": {
+      "fetched_at": "2026-11-29T18:03:55.109668+00:00",
+      "path": "raw/articles/2024-11-30-building-an-audience-through-technical-writing-strategies-and-mistakes.md",
+      "source": "Hamel Husain",
+      "title": "Building an Audience Through Technical Writing: Strategies and Mistakes",
+      "url": "https://hamel.dev/blog/posts/audience/"
+    },
+    "https://hamel.dev/blog/posts/claude-auto-evals/": {
+      "fetched_at": "2026-11-29T18:03:53.998532+00:00",
+      "path": "raw/articles/2026-09-30-claudes-new-auto-eval-tool.md",
+      "source": "Hamel Husain",
+      "title": "Claude’s new auto eval tool",
+      "url": "https://hamel.dev/blog/posts/claude-auto-evals/"
+    },
+    "https://hamel.dev/blog/posts/course/": {
+      "fetched_at": "2026-11-29T18:03:55.450306+00:00",
+      "path": "raw/articles/2024-07-29-an-open-course-on-llms-led-by-practitioners.md",
+      "source": "Hamel Husain",
+      "title": "An Open Course on LLMs, Led by Practitioners",
+      "url": "https://hamel.dev/blog/posts/course/"
+    },
+    "https://hamel.dev/blog/posts/decision-model-evals/": {
+      "fetched_at": "2026-11-29T18:03:53.897358+00:00",
+      "path": "raw/articles/2026-10-20-how-to-use-decision-models-for-evals.md",
+      "source": "Hamel Husain",
+      "title": "How To Use Decision Models for Evals",
+      "url": "https://hamel.dev/blog/posts/decision-model-evals/"
+    },
+    "https://hamel.dev/blog/posts/eval-smell/": {
+      "fetched_at": "2026-11-29T18:03:54.559049+00:00",
+      "path": "raw/articles/2026-06-29-its-hard-to-eval-is-a-product-smell.md",
+      "source": "Hamel Husain",
+      "title": "“It’s Hard to Eval” Is a Product Smell",
+      "url": "https://hamel.dev/blog/posts/eval-smell/"
+    },
+    "https://hamel.dev/blog/posts/eval-tools/": {
+      "fetched_at": "2026-11-29T18:03:54.847843+00:00",
+      "path": "raw/articles/2025-10-01-selecting-the-right-ai-evals-tool.md",
+      "source": "Hamel Husain",
+      "title": "Selecting The Right AI Evals Tool",
+      "url": "https://hamel.dev/blog/posts/eval-tools/"
+    },
+    "https://hamel.dev/blog/posts/evals-faq/": {
+      "fetched_at": "2026-11-29T18:03:54.258984+00:00",
+      "path": "raw/articles/2026-09-18-ai-evals-everything-you-need-to-know.md",
+      "source": "Hamel Husain",
+      "title": "AI Evals: Everything You Need to Know",
+      "url": "https://hamel.dev/blog/posts/evals-faq/"
+    },
+    "https://hamel.dev/blog/posts/evals-skills/": {
+      "fetched_at": "2026-11-29T18:03:54.701589+00:00",
+      "path": "raw/articles/2026-03-02-evals-skills-for-coding-agents.md",
+      "source": "Hamel Husain",
+      "title": "Evals Skills for Coding Agents",
+      "url": "https://hamel.dev/blog/posts/evals-skills/"
+    },
+    "https://hamel.dev/blog/posts/field-guide/": {
+      "fetched_at": "2026-11-29T18:03:55.025757+00:00",
+      "path": "raw/articles/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.md",
+      "source": "Hamel Husain",
+      "title": "A Field Guide to Rapidly Improving AI Products",
+      "url": "https://hamel.dev/blog/posts/field-guide/"
+    },
+    "https://hamel.dev/blog/posts/llm-judge/": {
+      "fetched_at": "2026-11-29T18:03:55.296661+00:00",
+      "path": "raw/articles/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.md",
+      "source": "Hamel Husain",
+      "title": "Using LLM-as-a-Judge For Evaluation: A Complete Guide",
+      "url": "https://hamel.dev/blog/posts/llm-judge/"
+    },
+    "https://hamel.dev/blog/posts/revenge/": {
+      "fetched_at": "2026-11-29T18:03:54.633136+00:00",
+      "path": "raw/articles/2026-03-26-the-revenge-of-the-data-scientist.md",
+      "source": "Hamel Husain",
+      "title": "The Revenge of the Data Scientist",
+      "url": "https://hamel.dev/blog/posts/revenge/"
+    },
+    "https://jepsen.io/blog/2022-02-05-radix-dlt-1.0-beta.35.1": {
+      "filtered_at": "2026-11-29T18:04:12.051909+00:00",
+      "reason": "min_words:81<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Radix DLT 1.0-beta.35.1",
+      "url": "https://jepsen.io/blog/2022-02-05-radix-dlt-1.0-beta.35.1"
+    },
+    "https://jepsen.io/blog/2022-04-29-redpanda-21.10.1": {
+      "filtered_at": "2026-11-29T18:04:12.004360+00:00",
+      "reason": "min_words:80<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Redpanda 21.10.1",
+      "url": "https://jepsen.io/blog/2022-04-29-redpanda-21.10.1"
+    },
+    "https://jepsen.io/blog/2023-12-19-mysql-8.0.34": {
+      "filtered_at": "2026-11-29T18:04:11.960236+00:00",
+      "reason": "min_words:65<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "MySQL 8.0.34",
+      "url": "https://jepsen.io/blog/2023-12-19-mysql-8.0.34"
+    },
+    "https://jepsen.io/blog/2024-01-31-ravendb-6.0.2": {
+      "filtered_at": "2026-11-29T18:04:11.905590+00:00",
+      "reason": "min_words:47<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "RavenDB 6.0.2",
+      "url": "https://jepsen.io/blog/2024-01-31-ravendb-6.0.2"
+    },
+    "https://jepsen.io/blog/2024-05-15-datomic-pro-1.0.7075": {
+      "filtered_at": "2026-11-29T18:04:11.860504+00:00",
+      "reason": "min_words:89<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Datomic Pro 1.0.7075",
+      "url": "https://jepsen.io/blog/2024-05-15-datomic-pro-1.0.7075"
+    },
+    "https://jepsen.io/blog/2024-07-17-ethics-update": {
+      "filtered_at": "2026-11-29T18:04:11.811528+00:00",
+      "reason": "min_words:91<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Ethics Policy Update",
+      "url": "https://jepsen.io/blog/2024-07-17-ethics-update"
+    },
+    "https://jepsen.io/blog/2024-07-23-goto-chicago": {
+      "filtered_at": "2026-11-29T18:04:11.769163+00:00",
+      "reason": "min_words:71<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Goto Chicago 2024",
+      "url": "https://jepsen.io/blog/2024-07-23-goto-chicago"
+    },
+    "https://jepsen.io/blog/2024-08-08-jetcd": {
+      "filtered_at": "2026-11-29T18:04:11.729005+00:00",
+      "reason": "min_words:45<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "jetcd 0.8.2",
+      "url": "https://jepsen.io/blog/2024-08-08-jetcd"
+    },
+    "https://jepsen.io/blog/2024-08-29-jepsen-16": {
+      "filtered_at": "2026-11-29T18:04:11.683240+00:00",
+      "reason": "min_words:25<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 16 - Systems Distributed 2024",
+      "url": "https://jepsen.io/blog/2024-08-29-jepsen-16"
+    },
+    "https://jepsen.io/blog/2024-10-18-jepsen-0.3.6": {
+      "filtered_at": "2026-11-29T18:04:11.637409+00:00",
+      "reason": "exclude_patterns:^Jepsen \\d+\\.\\d+",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 0.3.6",
+      "url": "https://jepsen.io/blog/2024-10-18-jepsen-0.3.6"
+    },
+    "https://jepsen.io/blog/2024-10-25-distributed-systems-class": {
+      "filtered_at": "2026-11-29T18:04:11.628729+00:00",
+      "reason": "min_words:68<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Distributed Systems Fundamentals - Open Session",
+      "url": "https://jepsen.io/blog/2024-10-25-distributed-systems-class"
+    },
+    "https://jepsen.io/blog/2024-11-07-mariadb-snapshot-isolation": {
+      "filtered_at": "2026-11-29T18:04:11.580836+00:00",
+      "reason": "min_words:74<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "MariaDB Snapshot Isolation",
+      "url": "https://jepsen.io/blog/2024-11-07-mariadb-snapshot-isolation"
+    },
+    "https://jepsen.io/blog/2024-11-12-bufstream-0.1.0": {
+      "filtered_at": "2026-11-29T18:04:11.535237+00:00",
+      "reason": "min_words:75<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Bufstream 0.1.0",
+      "url": "https://jepsen.io/blog/2024-11-12-bufstream-0.1.0"
+    },
+    "https://jepsen.io/blog/2024-11-27-antithesis-bufstream-webinar": {
+      "filtered_at": "2026-11-29T18:04:11.478549+00:00",
+      "reason": "min_words:63<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Antithesis & Bufstream Webinar",
+      "url": "https://jepsen.io/blog/2024-11-27-antithesis-bufstream-webinar"
+    },
+    "https://jepsen.io/blog/2025-03-04-upcoming-events": {
+      "filtered_at": "2026-11-29T18:04:11.422432+00:00",
+      "reason": "min_words:71<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Upcoming Events",
+      "url": "https://jepsen.io/blog/2025-03-04-upcoming-events"
+    },
+    "https://jepsen.io/blog/2025-04-29-amazon-rds-for-postgresql-17.4": {
+      "filtered_at": "2026-11-29T18:04:11.370103+00:00",
+      "reason": "min_words:83<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Amazon RDS for PostgreSQL 17.4",
+      "url": "https://jepsen.io/blog/2025-04-29-amazon-rds-for-postgresql-17.4"
+    },
+    "https://jepsen.io/blog/2025-06-06-tigerbeetle-0.16.11": {
+      "filtered_at": "2026-11-29T18:04:11.323841+00:00",
+      "reason": "min_words:71<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "TigerBeetle 0.16.11",
+      "url": "https://jepsen.io/blog/2025-06-06-tigerbeetle-0.16.11"
+    },
+    "https://jepsen.io/blog/2025-07-15-distributed-systems-glossary": {
+      "filtered_at": "2026-11-29T18:04:11.274149+00:00",
+      "reason": "min_words:29<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Distributed Systems Glossary",
+      "url": "https://jepsen.io/blog/2025-07-15-distributed-systems-glossary"
+    },
+    "https://jepsen.io/blog/2025-08-05-jepsen-17-talk": {
+      "filtered_at": "2026-11-29T18:04:11.221699+00:00",
+      "reason": "min_words:40<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 17: ACID Jazz",
+      "url": "https://jepsen.io/blog/2025-08-05-jepsen-17-talk"
+    },
+    "https://jepsen.io/blog/2025-08-06-geeknarrator-podcast": {
+      "filtered_at": "2026-11-29T18:04:11.177126+00:00",
+      "reason": "min_words:40<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "The GeekNarrator Podcast",
+      "url": "https://jepsen.io/blog/2025-08-06-geeknarrator-podcast"
+    },
+    "https://jepsen.io/blog/2025-08-07-capela-dda5892": {
+      "filtered_at": "2026-11-29T18:04:11.130808+00:00",
+      "reason": "min_words:75<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Capela dda5892",
+      "url": "https://jepsen.io/blog/2025-08-07-capela-dda5892"
+    },
+    "https://jepsen.io/blog/2025-08-18-jepsen-18-serializable-mom": {
+      "filtered_at": "2026-11-29T18:04:11.084175+00:00",
+      "reason": "min_words:44<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 18: Serializable Mom",
+      "url": "https://jepsen.io/blog/2025-08-18-jepsen-18-serializable-mom"
+    },
+    "https://jepsen.io/blog/2025-10-20-distsys-glossary": {
+      "filtered_at": "2026-11-29T18:04:11.038253+00:00",
+      "reason": "min_words:47<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "A Distributed Systems Reliability Glossary",
+      "url": "https://jepsen.io/blog/2025-10-20-distsys-glossary"
+    },
+    "https://jepsen.io/blog/2025-12-02-jepsen-0.3.10": {
+      "filtered_at": "2026-11-29T18:04:10.989920+00:00",
+      "reason": "exclude_patterns:^Jepsen \\d+\\.\\d+",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 0.3.10",
+      "url": "https://jepsen.io/blog/2025-12-02-jepsen-0.3.10"
+    },
+    "https://jepsen.io/blog/2025-12-08-nats-2.12.1": {
+      "filtered_at": "2026-11-29T18:04:10.982300+00:00",
+      "reason": "min_words:107<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "NATS 2.12.1",
+      "url": "https://jepsen.io/blog/2025-12-08-nats-2.12.1"
+    },
+    "https://jepsen.io/blog/2026-03-16-mariadb-galera-cluster-12.1.2": {
+      "filtered_at": "2026-11-29T18:04:10.931028+00:00",
+      "reason": "min_words:95<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "MariaDB Galera Cluster 12.1.2",
+      "url": "https://jepsen.io/blog/2026-03-16-mariadb-galera-cluster-12.1.2"
+    },
+    "https://jepsen.io/blog/2026-03-26-bugbash": {
+      "filtered_at": "2026-11-29T18:04:10.879804+00:00",
+      "reason": "min_words:146<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Bugbash 2026 - Paranormal Forms",
+      "url": "https://jepsen.io/blog/2026-03-26-bugbash"
+    },
+    "https://jepsen.io/blog/2026-09-18-lessons-from-testing-distributed-systems": {
+      "filtered_at": "2026-11-29T18:04:10.834288+00:00",
+      "reason": "min_words:53<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Lessons From Testing Distributed Systems",
+      "url": "https://jepsen.io/blog/2026-09-18-lessons-from-testing-distributed-systems"
+    },
+    "https://jepsen.io/blog/2026-09-22-jepsen-0.3.14": {
+      "filtered_at": "2026-11-29T18:04:10.786628+00:00",
+      "reason": "exclude_patterns:^Jepsen \\d+\\.\\d+",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 0.3.14",
+      "url": "https://jepsen.io/blog/2026-09-22-jepsen-0.3.14"
+    },
+    "https://jepsen.io/blog/2026-10-16-jepsen-0.3.15": {
+      "filtered_at": "2026-11-29T18:04:10.777467+00:00",
+      "reason": "exclude_patterns:^Jepsen \\d+\\.\\d+",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Jepsen 0.3.15",
+      "url": "https://jepsen.io/blog/2026-10-16-jepsen-0.3.15"
+    },
+    "https://jepsen.io/blog/2026-10-20-orkes-conductor-5.3.2": {
+      "filtered_at": "2026-11-29T18:04:10.764810+00:00",
+      "reason": "min_words:88<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "Orkes Conductor 5.3.2",
+      "url": "https://jepsen.io/blog/2026-10-20-orkes-conductor-5.3.2"
+    },
+    "https://jepsen.io/blog/2026-10-31-particledb-1.1.4": {
+      "filtered_at": "2026-11-29T18:04:10.707741+00:00",
+      "reason": "min_words:78<400",
+      "source": "Jepsen",
+      "status": "skipped_filter",
+      "title": "ParticleDB 1.1.4",
+      "url": "https://jepsen.io/blog/2026-10-31-particledb-1.1.4"
+    },
     "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
       "fetched_at": "2026-11-29T16:04:05.774399+00:00",
       "path": "raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md",
@@ -1259,6 +4608,120 @@
       "source": "Datadog Engineering",
       "title": "Scaling real-time file monitoring with eBPF: How we filtered billions of kernel events per minute",
       "url": "https://www.datadoghq.com/blog/engineering/workload-protection-ebpf-fim/"
+    },
+    "https://www.dbreunig.com/2026/04/04/how-claude-code-builds-a-system-prompt": {
+      "fetched_at": "2026-11-29T18:03:57.146976+00:00",
+      "path": "raw/articles/2026-04-04-how-claude-code-builds-a-system-prompt.md",
+      "source": "Drew Breunig",
+      "title": "How Claude Code Builds a System Prompt",
+      "url": "https://www.dbreunig.com/2026/04/04/how-claude-code-builds-a-system-prompt.html"
+    },
+    "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now": {
+      "fetched_at": "2026-11-29T18:03:57.065654+00:00",
+      "path": "raw/articles/2026-04-14-cybersecurity-looks-like-proof-of-work-now.md",
+      "source": "Drew Breunig",
+      "title": "Cybersecurity Looks Like Proof of Work Now",
+      "url": "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html"
+    },
+    "https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding": {
+      "fetched_at": "2026-11-29T18:03:57.031720+00:00",
+      "path": "raw/articles/2026-05-05-10-lessons-for-agentic-coding.md",
+      "source": "Drew Breunig",
+      "title": "10 Lessons for Agentic Coding",
+      "url": "https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding.html"
+    },
+    "https://www.dbreunig.com/2026/05/10/overfitting-the-harness": {
+      "filtered_at": "2026-11-29T18:03:56.994368+00:00",
+      "reason": "min_words:255<400",
+      "source": "Drew Breunig",
+      "status": "skipped_filter",
+      "title": "The Cost of Overfitting the Harness",
+      "url": "https://www.dbreunig.com/2026/05/10/overfitting-the-harness.html"
+    },
+    "https://www.dbreunig.com/2026/05/31/what-do-humans-need-from-docs": {
+      "fetched_at": "2026-11-29T18:03:56.921728+00:00",
+      "path": "raw/articles/2026-05-31-what-do-humans-need-from-docs.md",
+      "source": "Drew Breunig",
+      "title": "What Do Humans Need From Docs?",
+      "url": "https://www.dbreunig.com/2026/05/31/what-do-humans-need-from-docs.html"
+    },
+    "https://www.dbreunig.com/2026/06/22/the-problem-is-prompt-debt": {
+      "fetched_at": "2026-11-29T18:03:56.837350+00:00",
+      "path": "raw/articles/2026-06-22-the-problem-is-prompt-debt.md",
+      "source": "Drew Breunig",
+      "title": "The Problem is Prompt Debt",
+      "url": "https://www.dbreunig.com/2026/06/22/the-problem-is-prompt-debt.html"
+    },
+    "https://www.dbreunig.com/2026/07/03/ai-ecosytem-pace-layers": {
+      "fetched_at": "2026-11-29T18:03:56.795296+00:00",
+      "path": "raw/articles/2026-07-03-understanding-the-dynamics-of-the-ai-ecosystem-with-pace-layers.md",
+      "source": "Drew Breunig",
+      "title": "Understanding the Dynamics of the AI Ecosystem with Pace Layers",
+      "url": "https://www.dbreunig.com/2026/07/03/ai-ecosytem-pace-layers.html"
+    },
+    "https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill": {
+      "fetched_at": "2026-11-29T18:03:56.730410+00:00",
+      "path": "raw/articles/2026-07-24-manage-your-agents-loadout-with-dr-skill.md",
+      "source": "Drew Breunig",
+      "title": "Manage Your Agent’s Loadout with Dr. Skill",
+      "url": "https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill.html"
+    },
+    "https://www.dbreunig.com/2026/08/14/harnesses-are-situated-agents": {
+      "fetched_at": "2026-11-29T18:03:56.691511+00:00",
+      "path": "raw/articles/2026-08-14-harnesses-are-situated-agents.md",
+      "source": "Drew Breunig",
+      "title": "Harnesses are Situated Agents",
+      "url": "https://www.dbreunig.com/2026/08/14/harnesses-are-situated-agents.html"
+    },
+    "https://www.dbreunig.com/2026/08/23/fable-the-end-of-moore-s-law": {
+      "filtered_at": "2026-11-29T18:03:56.556376+00:00",
+      "reason": "min_words:366<400",
+      "source": "Drew Breunig",
+      "status": "skipped_filter",
+      "title": "Fable &amp; The End of the Free Lunch",
+      "url": "https://www.dbreunig.com/2026/08/23/fable-the-end-of-moore-s-law.html"
+    },
+    "https://www.dbreunig.com/2026/08/30/who-taught-the-models-to-do-that": {
+      "fetched_at": "2026-11-29T18:03:56.538735+00:00",
+      "path": "raw/articles/2026-08-31-who-taught-the-models-to-do-that.md",
+      "source": "Drew Breunig",
+      "title": "Who Taught the Models to Do That?",
+      "url": "https://www.dbreunig.com/2026/08/30/who-taught-the-models-to-do-that.html"
+    },
+    "https://www.dbreunig.com/2026/09/07/what-we-can-learn-from-claude-s-fable-5-1-system-prompt": {
+      "fetched_at": "2026-11-29T18:03:56.512128+00:00",
+      "path": "raw/articles/2026-09-07-what-we-can-learn-from-claudes-fable-5-1-system-prompt.md",
+      "source": "Drew Breunig",
+      "title": "What We Can Learn from Claude’s Fable 5.1 System Prompt",
+      "url": "https://www.dbreunig.com/2026/09/07/what-we-can-learn-from-claude-s-fable-5-1-system-prompt.html"
+    },
+    "https://www.dbreunig.com/2026/10/14/context-inertia": {
+      "fetched_at": "2026-11-29T18:03:56.473358+00:00",
+      "path": "raw/articles/2026-10-14-context-inertia-when-agents-wont-let-go.md",
+      "source": "Drew Breunig",
+      "title": "Context Inertia: When Agents Won’t Let Go",
+      "url": "https://www.dbreunig.com/2026/10/14/context-inertia.html"
+    },
+    "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering": {
+      "fetched_at": "2026-11-29T18:03:56.437317+00:00",
+      "path": "raw/articles/2026-10-24-the-state-of-context-engineering.md",
+      "source": "Drew Breunig",
+      "title": "The State of Context Engineering",
+      "url": "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering.html"
+    },
+    "https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity": {
+      "fetched_at": "2026-11-29T18:03:56.398064+00:00",
+      "path": "raw/articles/2026-11-24-using-ai-without-losing-your-humanity.md",
+      "source": "Drew Breunig",
+      "title": "Using AI Without Losing Your Humanity",
+      "url": "https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html"
+    },
+    "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage": {
+      "fetched_at": "2026-11-29T18:03:56.353349+00:00",
+      "path": "raw/articles/2026-11-27-proactivity-can-read-as-sabotage.md",
+      "source": "Drew Breunig",
+      "title": "Proactivity Can Read as Sabotage",
+      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
     },
     "youtube:-NFMsM2y0Vk": {
       "fetched_at": "2026-11-29T16:03:46.957217+00:00",
