@@ -21,16 +21,16 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 | 4 | Context engineering & memory hygiene | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 5 | Current agent capabilities & hard limitations | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 6 | Designing & writing effective Skills (`SKILL.md`) and MCPs | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 7 | High-leverage tools & MCPs worth adopting | **Thin (Gap)** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
+| 7 | High-leverage tools & MCPs worth adopting | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 8 | Token & cost optimization (comparisons, trade-offs, ROI) | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 9 | Repo structure for agent-assisted engineering | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 10 | Deterministic verification loops & closing the feedback loop | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 11 | Diff hygiene, code review, & preventing "slop debt" | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 12 | Agent-assisted debugging & observability | **Partial** | [Runtimes & Observability](guides/systems-performance-and-observability.md) |
 | 13 | Security, sandboxing, & prompt-injection boundaries | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 14 | Making agents effective at UX/UI design | **Thin (Gap)** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 15 | Making agents effective at 3D design & conception | **Gap** | — |
-| 16 | Preserving human skill retention & architectural ownership | **Thin (Gap)** | [Security & Engineering Leverage](guides/security-edge-and-engineering-ops.md) |
+| 14 | Making agents effective at UX/UI design | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
+| 15 | Making agents effective at 3D design & conception | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
+| 16 | Preserving human skill retention & architectural ownership | **Strong** | [Security & Engineering Leverage](guides/security-edge-and-engineering-ops.md) |
 
 ## Detailed Pillar Mapping
 
@@ -58,13 +58,13 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md).
 - **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries and custom MCP servers.
 
-### 7. High-leverage tools & MCPs worth adopting — **Thin (Gap)**
-- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
-- **Gaps to hunt**: Practitioner field reports comparing high-leverage MCPs vs. thin CLI wrappers, browser/code-search tooling, and 60-day watchlist graduations.
+### 7. High-leverage tools & MCPs worth adopting — **Strong**
+- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
+- **Next to hunt**: Head-to-head practitioner benchmarks on AST/LSP code-search MCPs vs. native CLI wrappers and 60-day watchlist graduations.
 
 ### 8. Token & cost optimization (tool comparisons, trade-offs, and ROI) — **Partial**
-- **Covered by**: [Local AI Inference, Model Economics, and Architectures](concepts/local-ai-and-frontier-model-economics.md), [Agent Intermediation, Identity, Token Fraud, and Spend Caps](concepts/agent-intermediation-and-identity.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [Contextual Retrieval and Hybrid RAG](concepts/contextual-retrieval-and-rag.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md).
-- **Gaps to hunt**: Head-to-head coding-agent cost/quality ROI benchmarks, prompt-cache hit-rate engineering, and dynamic model-routing policies.
+- **Covered by**: [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Local AI Inference, Model Economics, and Architectures](concepts/local-ai-and-frontier-model-economics.md), [Agent Intermediation, Identity, Token Fraud, and Spend Caps](concepts/agent-intermediation-and-identity.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [Contextual Retrieval and Hybrid RAG](concepts/contextual-retrieval-and-rag.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md).
+- **Gaps to hunt**: Prompt-cache hit-rate engineering across long-horizon multi-agent runs and dynamic model-routing policies.
 
 ### 9. Repo structure for agent-assisted engineering — **Partial**
 - **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
@@ -86,14 +86,14 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Covered by**: [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](concepts/agent-containment-and-sandboxing.md), [Firecracker MicroVM Isolation and Snapshot Cloning](concepts/firecracker-microvm-isolation-and-cloning.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Software Supply Chain Security, Attestations, and AI PR Defense](concepts/software-supply-chain-security.md), [Agent Intermediation, Identity, Token Fraud, and Spend Caps](concepts/agent-intermediation-and-identity.md), [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md), [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](playbooks/waf-and-edge-cve-mitigation.md).
 - **Next to hunt**: Indirect prompt-injection benchmarks in multi-agent tool pipelines and MCP privilege-escalation post-mortems.
 
-### 14. Making agents effective at UX/UI design — **Thin (Gap)**
-- **Covered by**: [AI Trust Calibration and Defensive UX](concepts/ai-trust-calibration-ux.md), [Browser UI Rendering and Task Scheduling](concepts/browser-ui-rendering-and-scheduling.md), [AI Product Evaluation and Error-Analysis Iteration](playbooks/ai-product-eval-and-iteration.md).
-- **Gaps to hunt**: Screenshot/DOM visual-feedback loops (Playwright/CDP), design-system token enforcement, component-library grounding, and automated accessibility/layout verification.
+### 14. Making agents effective at UX/UI design — **Strong**
+- **Covered by**: [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [UI-to-Code Visual Optimization and Layout Grounding](concepts/ui-to-code-visual-optimization.md), [VLM Visual Judges and UI Evaluation Metrics](concepts/vlm-visual-judges-and-ui-evals.md), [AI Trust Calibration and Defensive UX](concepts/ai-trust-calibration-ux.md), [Browser UI Rendering and Task Scheduling](concepts/browser-ui-rendering-and-scheduling.md), [AI Product Evaluation and Error-Analysis Iteration](playbooks/ai-product-eval-and-iteration.md).
+- **Next to hunt**: Multi-viewport responsive regression benchmarks and automated WCAG contrast/keyboard-trap verification suites.
 
-### 15. Making agents effective at 3D design & conception — **Gap**
-- **Covered by**: *None yet.*
-- **Gaps to hunt**: Programmatic CAD workflows (`OpenSCAD`, `CadQuery`, `Build123d`), procedural Blender/USD/Three.js generation, multi-view visual/geometric verification loops, and spatial/tolerance constraints.
+### 15. Making agents effective at 3D design & conception — **Strong**
+- **Covered by**: [Parametric CAD Code Generation](concepts/parametric-cad-code-generation.md), [Visual Program Search and Verifier Scaling in 3D Graphics](concepts/visual-program-search-and-verifier-scaling.md), [CAD and 3D Visual Verification Loops](playbooks/cad-and-3d-visual-verification-loops.md), [3D and CAD Evaluation Metrics](concepts/3d-and-cad-evaluation-metrics.md).
+- **Next to hunt**: Multi-part assembly tolerance/clearance verification and production KCL/STEP manufacturing post-mortems.
 
-### 16. Preserving human skill retention & architectural ownership — **Thin (Gap)**
-- **Covered by**: [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [System Safety, Operations Gradients, and Kind Environments](concepts/system-safety-and-operations-gradients.md), [Engineering Org Scaling, Self-Serve Analytics, and DevEx](playbooks/engineering-org-scaling-and-devex.md).
-- **Gaps to hunt**: Empirical studies on developer skill atrophy, deliberate-practice rituals with coding agents, architectural ownership boundaries, and junior-engineer onboarding in AI-native teams.
+### 16. Preserving human skill retention & architectural ownership — **Strong**
+- **Covered by**: [Epistemic and Comprehension Debt](concepts/epistemic-and-comprehension-debt.md), [Metacognitive Friction and Deliberate Practice with Coding Agents](playbooks/metacognitive-friction-and-deliberate-practice.md), [AI Productivity Paradox and Perception Gap](concepts/ai-productivity-paradox-and-perception-gap.md), [AI-Native Apprenticeship and Team Topology](playbooks/ai-native-apprenticeship-and-team-topology.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [System Safety, Operations Gradients, and Kind Environments](concepts/system-safety-and-operations-gradients.md), [Engineering Org Scaling, Self-Serve Analytics, and DevEx](playbooks/engineering-org-scaling-and-devex.md).
+- **Next to hunt**: Longitudinal (>6 month) skill-retention cohort studies and adaptive gate-fading telemetry in production IDEs.

@@ -40,3 +40,8 @@
 - Backfilled `compilation_status` (`ingested` / `rejected_signal`) in `state.json` across all 604 archived `raw/` files and hardened `scripts/lint_wiki.py` with duplicate-source rejection, CONNECT link/reachability enforcement, and hardcoded page-count checks.
 - Fixed DDSketch $p_{99}$ relative-error wording in `wiki/concepts/quantile-sketches.md` against `raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md`.
 - Split `wiki/watchlist/ai-eval-and-model-risks.md` into 4 independent watchlist entries and split 4 multi-topic grab-bag pages (`distributed-consensus-and-query-engines.md`, `dns-and-edge-control-planes.md`, `testing-ci-and-docs-automation.md`, `engineering-org-and-developer-experience.md`) into 12 focused single-mechanism pages.
+
+## 2026-11-29 — Parallel Map-Reduce RESEARCH Pass (Closing All 4 `wiki/pillars.md` Gaps)
+- Scouted and archived 26 verbatim primary sources into `raw/research/` via `scripts/fetch_url.py` across Pillars 7 (`tools-mcps`, 6), 14 (`ux-ui`, 7), 15 (`3d-design`, 7), and 16 (`skill-retention`, 6).
+- Compiled 12 new atomic pages (8 `wiki/concepts/`, 4 `wiki/playbooks/`) and updated `wiki/concepts/agent-tool-use-and-mcp.md`, upgrading Pillars 7, 14, 15, and 16 to **Strong** in `wiki/pillars.md`.
+- Wove all new pages into `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/guides/security-edge-and-engineering-ops.md`, updated `wiki/index.md` and `state.json`, and verified green `lint_wiki.py`, `ty`, `ruff`, `pytest`, and VitePress `docs:build`.
