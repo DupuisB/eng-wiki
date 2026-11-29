@@ -60,3 +60,4 @@ Because transformer attention scales quadratically ($n^2$) and **context rot** d
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [Contextual Retrieval and Hybrid RAG](../concepts/contextual-retrieval-and-rag.md)
 - [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)
+- [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](../playbooks/repository-context-files-agents-md.md)

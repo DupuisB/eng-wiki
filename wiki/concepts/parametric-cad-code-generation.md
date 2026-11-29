@@ -41,4 +41,4 @@ Generating parametric **Boundary Representation (B-Rep)** CAD directly in Python
 - [3D and CAD Evaluation Metrics](../concepts/3d-and-cad-evaluation-metrics.md)
 - [Visual Program Search and Verifier Scaling in 3D Graphics](../concepts/visual-program-search-and-verifier-scaling.md)
 - [Synthetic Data Generation for LLM Training and Evaluation](../concepts/synthetic-data-for-llm-training.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

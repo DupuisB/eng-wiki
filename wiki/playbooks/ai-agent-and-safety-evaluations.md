@@ -52,3 +52,4 @@ sources:
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
 - [Watchlist — Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
+- [Watchlist — Contested AI Math Proofs](../watchlist/contested-ai-math-proofs.md)

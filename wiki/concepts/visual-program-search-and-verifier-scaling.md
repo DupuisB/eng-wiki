@@ -42,4 +42,4 @@ Small parameter changes in 3D procedural programs (`bpy`, `Infinigen` shader/geo
 - [3D and CAD Evaluation Metrics](../concepts/3d-and-cad-evaluation-metrics.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

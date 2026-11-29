@@ -21,6 +21,7 @@ Synthesizing Wischnewski et al. (CHI '23, >1,000 papers) with Microsoft/Google P
 - **Anti-Anthropomorphism & Defensive UX**: Replace `"I think"` with `"analysis suggests"` + exact confidence percentages (`raw/articles/2025-08-18-calibrated-trust-trust-calibration-for-ai-software-builders.md`). Enable efficient dismissal, provide source attribution, and anchor on familiar UIs (chat demands high effort and raises user expectations) (`raw/articles/2023-07-30-patterns-for-building-llm-based-systems-products.md`).
 
 ## Related Pages
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
 - [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
 - [Production LLM Ops, Weak Supervision, and Serving Postmortems](../playbooks/production-llm-and-ml-ops.md)

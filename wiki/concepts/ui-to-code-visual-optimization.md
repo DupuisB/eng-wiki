@@ -42,4 +42,4 @@ Single-pass UI-to-code generation fails because static token prediction cannot o
 - [Agentic Frontend Design and Browser Verification Loops](../playbooks/agentic-frontend-design-and-browser-loops.md)
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
 - [Browser UI Rendering and Task Scheduling](../concepts/browser-ui-rendering-and-scheduling.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

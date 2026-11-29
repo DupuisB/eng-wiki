@@ -28,3 +28,4 @@ Reliable cloud services separate request-path data planes ($O(N)$ scaling) from 
 - [Metastable Failures in Distributed Systems](../concepts/metastable-failures-in-distributed-systems.md)
 - [Correlated Global Outages, Incident Response, and Graceful Degradation](../concepts/correlated-global-outages-and-recovery.md)
 - [Distributed System Design Review (CALISDO & Logical Redundancy)](../playbooks/distributed-system-design-review-calisdo.md)
+- [Static-Stability Configuration Distribution](../concepts/static-stability-config-distribution.md)

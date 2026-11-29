@@ -33,4 +33,4 @@ Evaluating 3D and CAD agents requires combining **executability** (`VSR`/`IR`), 
 - [Parametric CAD Code Generation](../concepts/parametric-cad-code-generation.md)
 - [CAD and 3D Visual Verification Loops](../playbooks/cad-and-3d-visual-verification-loops.md)
 - [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

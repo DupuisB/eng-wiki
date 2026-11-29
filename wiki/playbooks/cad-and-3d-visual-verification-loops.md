@@ -33,4 +33,4 @@ Static code inspection cannot catch 3D geometric, dimensional, or topological de
 - [3D and CAD Evaluation Metrics](../concepts/3d-and-cad-evaluation-metrics.md)
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

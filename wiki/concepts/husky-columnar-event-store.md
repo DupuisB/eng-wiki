@@ -41,3 +41,4 @@ Husky is Datadog's third-generation schemaless columnar event store (Logs, NPM, 
 - [Timeseries Indexing, Storage, and Stream Aggregation](../concepts/timeseries-and-stream-aggregation.md)
 - [Kafka at Scale, Partition Placement, and Multi-Tenant Log Delivery](../concepts/kafka-at-scale-and-log-delivery.md)
 - [Object-Storage Block Devices (SBD vs. JuiceFS)](../concepts/object-storage-block-devices.md)
+- [Distributed Query Execution and Join Cost Models](../concepts/distributed-query-execution.md)

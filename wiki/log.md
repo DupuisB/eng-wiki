@@ -1,56 +1,62 @@
 # Engineering Knowledge Log
 
-## 2026-11-29 — Pilot INGEST (5 files)
-- Ingested `raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md` → created `wiki/concepts/quantile-sketches.md`.
-- Ingested `raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md` → created `wiki/playbooks/fault-tolerant-batch-pipelines.md`.
-- Ingested `raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md` → created `wiki/playbooks/agentic-software-factories.md`.
-- Ingested `raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md` → created `wiki/concepts/bounded-decision-models.md`.
-- Ingested `raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md` → created `wiki/concepts/llm-as-a-judge-verification.md` and updated `wiki/concepts/bounded-decision-models.md`.
+## 2026-11-29 â€” Pilot INGEST (5 files)
+- Ingested `raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md` â†’ created `wiki/concepts/quantile-sketches.md`.
+- Ingested `raw/articles/2019-04-02-building-highly-reliable-data-pipelines-at-datadog.md` â†’ created `wiki/playbooks/fault-tolerant-batch-pipelines.md`.
+- Ingested `raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md` â†’ created `wiki/playbooks/agentic-software-factories.md`.
+- Ingested `raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md` â†’ created `wiki/concepts/bounded-decision-models.md`.
+- Ingested `raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md` â†’ created `wiki/concepts/llm-as-a-judge-verification.md` and updated `wiki/concepts/bounded-decision-models.md`.
 - Initialized `wiki/index.md` and `wiki/log.md`.
 
-## 2026-11-29 — Full Map-Reduce INGEST (190 files)
+## 2026-11-29 â€” Full Map-Reduce INGEST (190 files)
 - Processed remaining 190 unindexed `raw/articles/` and `raw/talks/` files via 13 map-phase extraction batches (`.tmp/batch-1.md`..`batch-13.md`) and reduced them into 34 new/updated pages across `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` (total: 27 concepts, 12 playbooks, 1 watchlist = 40 pages covering all 195 `raw/` sources).
 - Updated `wiki/concepts/bounded-decision-models.md` and `wiki/playbooks/agentic-software-factories.md` with System 1 (`Clef`/`Clairic`/Workday) and software-factory findings.
 - Updated `wiki/index.md` and ran LINT verification.
 
-## 2026-11-29 — Structural LINT Hardening & Grab-Bag Splits
+## 2026-11-29 â€” Structural LINT Hardening & Grab-Bag Splits
 - Added `scripts/lint_wiki.py` and `tests/test_wiki_lint.py` to enforce frontmatter schema, `raw/` citation paths, `confidence: high` >= 2 sources, <= 260-line limit, `wiki/index.md` 1:1 parity, and 60-day `wiki/watchlist/` TTL.
 - Recalibrated single-source pages (`contextual-retrieval-and-rag.md`, `quantile-sketches.md`, `fault-tolerant-batch-pipelines.md`, `splitting-shared-databases.md`) from `confidence: high` to `medium`.
 - Split `wiki/concepts/cloud-iam-chatops-and-post-quantum-privacy.md` into `cloud-iam-and-security-chatops.md` and `post-quantum-anonymous-credentials.md`.
 - Split `wiki/concepts/high-scale-ui-and-data-visualization.md` into `browser-ui-rendering-and-scheduling.md`, `high-scale-data-visualization.md`, and `steganographic-screenshot-watermarking.md`.
 - Updated `wiki/index.md` (total: 30 concepts, 12 playbooks, 1 watchlist = 43 pages).
 
-## 2026-11-29 — Map-Reduce INGEST (409 unindexed files across 20 batches)
+## 2026-11-29 â€” Map-Reduce INGEST (409 unindexed files across 20 batches)
 - Partitioned 409 unindexed `raw/articles/` files into 20 parallel map batches (`.tmp/batch-1.md`..`.tmp/batch-20.md`), extracting 243 high-signal sources and filtering 166 low-signal/career/tutorial files.
 - Reduced into 33 new atomic single-mechanism pages and 18 updated existing pages across `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/` (total: 63 concepts, 20 playbooks, 1 watchlist = 84 pages covering 438 high-signal `raw/` sources).
 - Updated `wiki/index.md` and `wiki/log.md`, removed `.tmp/`, and verified green `lint_wiki.py` and `pytest`.
 
-## 2026-11-29 — CONNECT + SYNTHESIZE (6 Domain Guides & Full Cross-Link Graph)
+## 2026-11-29 â€” CONNECT + SYNTHESIZE (6 Domain Guides & Full Cross-Link Graph)
 - Created 6 human entry-point synthesis guides in `wiki/guides/` covering 100% (84/84) of atomic pages across Agentic Systems, Distributed Systems & Resilience, Databases & Data Pipelines, Applied ML & Evaluation, Runtimes & Observability, and Security & Engineering Leverage.
 - Executed a full CONNECT pass weaving curated `## Related Pages` cross-links across all 84 atomic pages in `wiki/concepts/`, `wiki/playbooks/`, and `wiki/watchlist/`.
 - Extended `scripts/lint_wiki.py` and `tests/test_wiki_lint.py` to enforce `wiki/guides/` 1:1 index parity and validate all internal relative links and `[[...]]` wikilinks.
 - Upgraded the VitePress portal (`site/`) with Synthesis Guides navigation, landing-page guide cards, article metadata badges, and auto-computed `Referenced By` backlinks.
 
-## 2026-11-29 — Human Synthesis Voice Rewrite & `wiki/home.md`
+## 2026-11-29 â€” Human Synthesis Voice Rewrite & `wiki/home.md`
 - Rewrote all 6 synthesis guides in `wiki/guides/` in readable, senior-engineer narrative prose with intuitive mental models, real-world failure stories, clean paragraph-end `raw/` citations, and 100% (84/84) coverage of atomic pages.
 - Added narrative landing page `wiki/home.md` (mapped to `/` via VitePress `rewrites`, with `wiki/index.md` mapped to `/catalog`), updated `scripts/lint_wiki.py` to validate `wiki/home.md`, and codified the Reference Layer vs. Human Synthesis Layer distinction in `AGENTS.md` and `.agents/skills/synthesize-site/SKILL.md`.
 
-## 2026-11-29 — Audit Remediation, Single-Mechanism Splits, & Compilation State
+## 2026-11-29 â€” Audit Remediation, Single-Mechanism Splits, & Compilation State
 - Hardened `scripts/fetch_sources.py` and `scripts/fetch_url.py` with exclusive file creation (`open(..., "x")`), strict YouTube host checks, arXiv PDF-to-HTML/abs rewriting, and Jepsen `/analyses/` link following.
 - Backfilled `compilation_status` (`ingested` / `rejected_signal`) in `state.json` across all 604 archived `raw/` files and hardened `scripts/lint_wiki.py` with duplicate-source rejection, CONNECT link/reachability enforcement, and hardcoded page-count checks.
 - Fixed DDSketch $p_{99}$ relative-error wording in `wiki/concepts/quantile-sketches.md` against `raw/articles/2019-09-23-computing-accurate-percentiles-with-ddsketch.md`.
 - Split `wiki/watchlist/ai-eval-and-model-risks.md` into 4 independent watchlist entries and split 4 multi-topic grab-bag pages (`distributed-consensus-and-query-engines.md`, `dns-and-edge-control-planes.md`, `testing-ci-and-docs-automation.md`, `engineering-org-and-developer-experience.md`) into 12 focused single-mechanism pages.
 
-## 2026-11-29 — Parallel Map-Reduce RESEARCH Pass (Closing All 4 `wiki/pillars.md` Gaps)
+## 2026-11-29 â€” Parallel Map-Reduce RESEARCH Pass (Closing All 4 `wiki/pillars.md` Gaps)
 - Scouted and archived 26 verbatim primary sources into `raw/research/` via `scripts/fetch_url.py` across Pillars 7 (`tools-mcps`, 6), 14 (`ux-ui`, 7), 15 (`3d-design`, 7), and 16 (`skill-retention`, 6).
 - Compiled 12 new atomic pages (8 `wiki/concepts/`, 4 `wiki/playbooks/`) and updated `wiki/concepts/agent-tool-use-and-mcp.md`, upgrading Pillars 7, 14, 15, and 16 to **Strong** in `wiki/pillars.md`.
 - Wove all new pages into `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/guides/security-edge-and-engineering-ops.md`, updated `wiki/index.md` and `state.json`, and verified green `lint_wiki.py`, `ty`, `ruff`, `pytest`, and VitePress `docs:build`.
 
-## 2026-11-29 — RESEARCH Pass: Repository Context Files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`)
+## 2026-11-29 â€” RESEARCH Pass: Repository Context Files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`)
 - Scouted and archived 8 first-tier primary sources into `raw/research/` via `scripts/fetch_url.py --tag agents-md-design` (ETH Zurich `arXiv:2602.11988`, ICSE JAWs `arXiv:2601.20404`, HumanLayer, Vercel, Anthropic, Google Gemini CLI, `agents.md`, and OpenAI Codex).
 - Compiled `wiki/playbooks/repository-context-files-agents-md.md`, wove it into `wiki/guides/agentic-systems-and-ai-engineering.md`, and updated `state.json`, `wiki/index.md`, and `wiki/pillars.md` (Pillars 6 and 9).
 
-## 2026-11-29 � RESEARCH Update: Repository Context File Evidence
+## 2026-11-29 — RESEARCH Update: Repository Context File Evidence
 - Added two primary studies: an ACL Anthology REALM 2026 controlled ablation across Claude Code and Codex, and an arXiv corpus study of instruction-file consistency and maintenance.
 - Updated `wiki/playbooks/repository-context-files-agents-md.md` with the newer mixed evidence, cross-format drift rates, and a recommendation to treat templates as audit aids and evaluate instructions on representative tasks.
 - Marked both newly archived sources ingested in `state.json`.
+
+## [2026-11-29] CONNECT + SYNTHESIZE | Split Visual/3D Guide, Narrative Polish, & Reciprocal Backlinks
+- Created `wiki/guides/agentic-ui-3d-and-visual-verification.md` as the 7th Domain Synthesis Guide covering Focus Pillars 14 (UX/UI) and 15 (3D/CAD) plus calibrated trust UX (8 atomic pages), relieving overcrowding in `wiki/guides/agentic-systems-and-ai-engineering.md`.
+- Rewrote the newly added tool-interface/token-cost and human-skill-retention sections in `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/guides/security-edge-and-engineering-ops.md` into narrative prose with clean end-of-paragraph `raw/` citations and updated frontmatter `sources`.
+- Updated `wiki/home.md` and `wiki/index.md` for 7-guide parity.
+- Updated `## Related Pages` across the 8 visual/3D/UX atomic pages to link to their new parent guide and added reciprocal cross-links on 7 atomic pages (`husky-columnar-event-store`, `static-stability-and-constant-work`, `ci-test-impact-and-synthetics`, `software-supply-chain-security`, `agent-context-engineering-and-skills`, `agentic-coding-and-migrations`, `ai-agent-and-safety-evaluations`) so all 108 atomic pages have incoming atomic backlinks.

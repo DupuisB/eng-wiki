@@ -36,4 +36,5 @@ Making coding agents effective at UX/UI requires solving two orthogonal failure 
 - [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
 - [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
 - [Docs-as-Code Linting and Code-First Design Systems](../playbooks/docs-as-code-and-design-systems.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)

@@ -1,9 +1,10 @@
 # Engineering Knowledge Index
 
-Start with the **6 Domain Synthesis Guides** below for overarching mental models, recurring invariants, and curated reading paths across all atomic pages, or jump directly into **Playbooks**, **Concepts**, and the **Watchlist**.
+Start with the **7 Domain Synthesis Guides** below for overarching mental models, recurring invariants, and curated reading paths across all atomic pages, or jump directly into **Playbooks**, **Concepts**, and the **Watchlist**.
 
 ## Synthesis Guides
-- [Guide: Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md): Brain/session/hands decoupling, external verification oracles, OS/VM containment, bounded decision models, software factories, and agent evals.
+- [Guide: Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md): Brain/session/hands decoupling, context & MCP/token economics, external verification oracles, OS/VM containment, bounded decision models, software factories, and agent evals.
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](guides/agentic-ui-3d-and-visual-verification.md): Anti-slop frontend skills, browser verification loops, UI-to-code layout grounding, calibrated trust UX, parametric CAD code generation, and 3D visual verifier scaling.
 - [Guide: Distributed Systems & Operational Resilience](guides/distributed-systems-and-resilience.md): Control/data plane separation, static stability, concurrency bounds against metastability, coordination limits, queuing dynamics, and CALISDO reviews.
 - [Guide: Databases, Storage Engines, & Data Pipelines](guides/databases-storage-and-data-pipelines.md): Disaggregated journals and object-storage virtualization, Snapshot Isolation vs. Serializability, key locality, SSD IO tracing, and fault-tolerant pipelines.
 - [Guide: Applied ML, Search/RecSys, & Evaluation Rigor](guides/applied-ml-recsys-and-evaluation.md): Heuristics-first baselines, point-in-time feature stores, IPS/SNIPS counterfactuals, bandits, hybrid RAG, and decomposed verification.

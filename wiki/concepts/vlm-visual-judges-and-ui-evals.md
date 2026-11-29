@@ -37,4 +37,4 @@ Evaluating agent-generated UIs requires separating **coarse pixel/embedding simi
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
 - [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)
 - [Agentic Frontend Design and Browser Verification Loops](../playbooks/agentic-frontend-design-and-browser-loops.md)
-- [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Guide: Agentic UI, 3D/CAD, & Visual Verification](../guides/agentic-ui-3d-and-visual-verification.md)

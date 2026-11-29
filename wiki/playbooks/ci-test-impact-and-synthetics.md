@@ -22,3 +22,4 @@ sources:
 - [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
 - [Git Serving and Source Control at Agent Scale](../concepts/git-serving-at-agent-scale.md)
 - [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)
+- [Developer Tooling, Local Caching, and Support Sandboxes](../playbooks/dev-tooling-caching-and-sandboxes.md)

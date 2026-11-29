@@ -32,3 +32,5 @@ sources:
 - [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](../playbooks/agentic-vulnerability-scanning-and-patching.md)
 - [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](../playbooks/waf-and-edge-cve-mitigation.md)
 - [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
+- [OSS Sustainability Under AI PR Floods](../playbooks/oss-sustainability-and-ai-prs.md)
+- [Watchlist — Embedded WebView CA Patching Lag](../watchlist/embedded-webview-ca-patching-lag.md)

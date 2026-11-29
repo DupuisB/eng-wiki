@@ -52,3 +52,5 @@ sources:
 - [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](../playbooks/ci-test-impact-and-synthetics.md)
+- [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](../playbooks/repository-context-files-agents-md.md)
+- [Watchlist — Early AI-Built Runtimes and Capability Limiting](../watchlist/early-ai-built-runtimes.md)
