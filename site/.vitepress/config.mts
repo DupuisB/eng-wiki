@@ -86,6 +86,7 @@ export default defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Pillars', link: '/pillars' },
       { text: 'Guides', link: wikiData.firstRoutes.guides },
       { text: 'Playbooks', link: wikiData.firstRoutes.playbooks },
       { text: 'Concepts', link: wikiData.firstRoutes.concepts },

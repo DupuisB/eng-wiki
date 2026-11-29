@@ -302,34 +302,37 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                 )
             )
 
-    # Validate optional human landing page (wiki/home.md): length, citations, and internal links.
-    home_path = wiki_dir / "home.md"
-    if home_path.is_file():
-        home_text = home_path.read_text(encoding="utf-8")
-        home_rel = home_path.relative_to(repo_root).as_posix()
-        home_lines = len(home_text.splitlines())
-        if home_lines > MAX_LINES:
+    # Validate optional top-level portal pages (wiki/home.md, wiki/pillars.md):
+    # length, frontmatter syntax (if present), citations, and internal links.
+    for portal_name in ("home.md", "pillars.md"):
+        portal_path = wiki_dir / portal_name
+        if not portal_path.is_file():
+            continue
+        portal_text = portal_path.read_text(encoding="utf-8")
+        portal_rel = portal_path.relative_to(repo_root).as_posix()
+        portal_lines = len(portal_text.splitlines())
+        if portal_lines > MAX_LINES:
             issues.append(
                 LintIssue(
                     "PAGE_TOO_LONG",
-                    home_rel,
-                    f"{home_lines} lines exceeds limit of {MAX_LINES}",
+                    portal_rel,
+                    f"{portal_lines} lines exceeds limit of {MAX_LINES}",
                 )
             )
-        if home_text.startswith("---"):
-            _, home_fm_err = parse_frontmatter(home_text)
-            if home_fm_err is not None:
-                issues.append(LintIssue("INVALID_FRONTMATTER", home_rel, home_fm_err))
-        for match in sorted(set(INLINE_RAW_RE.findall(home_text))):
+        if portal_text.startswith("---"):
+            _, portal_fm_err = parse_frontmatter(portal_text)
+            if portal_fm_err is not None:
+                issues.append(LintIssue("INVALID_FRONTMATTER", portal_rel, portal_fm_err))
+        for match in sorted(set(INLINE_RAW_RE.findall(portal_text))):
             if not (repo_root / match).is_file():
                 issues.append(
                     LintIssue(
                         "BROKEN_RAW_CITATION",
-                        home_rel,
+                        portal_rel,
                         f"inline citation does not exist on disk: {match}",
                     )
                 )
-        issues.extend(_check_internal_links(home_path, home_text, wiki_dir, home_rel))
+        issues.extend(_check_internal_links(portal_path, portal_text, wiki_dir, portal_rel))
 
     return issues
 

@@ -4,7 +4,9 @@ title: Engineering Knowledge Wiki
 
 # Engineering Knowledge Wiki
 
-Welcome. This wiki is a living synthesis of hundreds of production post-mortems, systems architecture papers, ML field notes, and engineering talks—distilled for builders who care about shipping fast, reliable, verifiable software.
+Welcome. This wiki is a living synthesis of hundreds of production post-mortems, systems architecture papers, ML field notes, and engineering talks—distilled for builders who care about shipping fast, reliable, verifiable software in the age of coding agents.
+
+Everything we ingest and synthesize is anchored on our **[16 Focus Pillars](pillars.md)**—the core disciplines that separate durable, high-leverage agentic engineering from hype: multi-agent orchestration, context hygiene, Skills and MCP design, token and cost ROI, deterministic verification loops, anti-slop diff hygiene, sandboxing, debugging, UX/UI and 3D design loops, and preserving human architectural ownership.
 
 Because humans and AI agents read very differently, this site is intentionally built in **two layers**:
 
@@ -15,13 +17,13 @@ Because humans and AI agents read very differently, this site is intentionally b
 
 Not sure where to start? Pick the problem currently on your desk:
 
-- **Building or wrangling coding agents?** Start with [Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md) to see why context budgets, external test oracles, and OS/VM sandboxes matter far more than clever prompts.
+- **Building or wrangling coding agents?** Start with [Agentic Systems & AI-Native Engineering](guides/agentic-systems-and-ai-engineering.md)—the primary home for our agentic focus pillars, covering orchestration, context engineering, Skills/MCPs, token ROI, external verification oracles, anti-slop review seams, and OS/VM sandboxes.
 - **Chasing a strange outage or tail-latency cliff?** Read [Distributed Systems & Operational Resilience](guides/distributed-systems-and-resilience.md) for the mental models behind metastable collapse, static stability, adaptive retries, and safe rollouts.
 - **Designing or splitting stateful storage?** Open [Databases, Storage Engines, & Data Pipelines](guides/databases-storage-and-data-pipelines.md) to trace how modern systems unbundle compute, logs, and object storage—down to NVMe queues and `blktrace`.
 - **Trying to make ML, search, or LLM evals trustworthy?** Head to [Applied ML, Search/RecSys, & Evaluation Rigor](guides/applied-ml-recsys-and-evaluation.md) for heuristics-first baselines, point-in-time features, counterfactual debiasing, and receipt-grounded verification.
 - **Squeezing performance out of hardware or telemetry?** Explore [Runtimes, Hardware Performance, & Observability](guides/systems-performance-and-observability.md) for x86 cache lines, Rust/Go/Firecracker trade-offs, continuous profiling, and DDSketch percentiles.
-- **Hardening security or scaling an engineering org?** Visit [Security, Edge Defense, & Engineering Leverage](guides/security-edge-and-engineering-ops.md) for eBPF, supply-chain attestations, edge CVE shielding, CI acceleration, and high-leverage team design.
+- **Hardening security or scaling an engineering org?** Visit [Security, Edge Defense, & Engineering Leverage](guides/security-edge-and-engineering-ops.md) for eBPF, supply-chain attestations, edge CVE shielding, CI acceleration, and preserving human skill and ownership as teams scale.
 
 ## Browse Deeper
 
-If you already know the exact topic you want, press **⌘K / Ctrl+K** to search locally across every page, browse the [Full Catalog](index.md) for one-line summaries of all 90 pages, or inspect recent ingestion and synthesis passes in the [Knowledge Log](log.md).
+If you already know the exact topic you want, press **⌘K / Ctrl+K** to search locally across every page, inspect our [16 Focus Pillars & Coverage Map](pillars.md) to see where coverage is strong and where gaps remain, browse the [Full Catalog](index.md) for one-line summaries of all 90 pages, or check recent ingestion and synthesis passes in the [Knowledge Log](log.md).

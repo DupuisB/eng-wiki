@@ -16,23 +16,51 @@ It exists to separate durable system-design invariants, quantitative benchmarks,
    - **Tier 1**: Direct practitioner talks and primary lab engineering (`AI Engineer`, `Anthropic Engineering`, `Simon Willison`).
    - **Tier 2**: Large-scale production infrastructure and incident post-mortems (`Cloudflare Blog`, `Datadog Engineering`).
 
+## 16 Focus Pillars
+
+All source ingestion (`INGEST`), human-facing synthesis (`SYNTHESIZE`), and gap tracking (`wiki/pillars.md`) are anchored on 16 permanent focus pillars:
+
+1. Multi-agent orchestration and collaboration patterns
+2. Best-in-class agentic workflows
+3. Effective agent prompting
+4. Context engineering and memory hygiene
+5. Current agent capabilities and hard limitations
+6. Designing and writing effective Skills (`SKILL.md`) and MCPs
+7. High-leverage tools and MCPs worth adopting
+8. Token and cost optimization (tool comparisons, trade-offs, and ROI)
+9. Repo structure for agent-assisted engineering
+10. Deterministic verification loops and closing the feedback loop
+11. Diff hygiene, code review, and preventing "slop debt"
+12. Agent-assisted debugging and observability
+13. Security, sandboxing, and prompt-injection boundaries
+14. Making agents effective at UX/UI design
+15. Making agents effective at 3D design and conception
+16. Preserving human skill retention and architectural ownership
+
+See [`wiki/pillars.md`](wiki/pillars.md) for the live Coverage & Gap Map showing which wiki pages cover each pillar and where thin/zero-coverage gaps remain.
+
 ## Directory Layout
 
 ```text
 .
-├── AGENTS.md           # Compiler invariants, Signal Filter, and INGEST/QUERY/LINT specs
+├── AGENTS.md           # Compiler invariants, 16 Focus Pillars, and INGEST/QUERY/LINT/SYNTHESIZE specs
 ├── sources.yaml        # Tiered RSS and YouTube feeds
 ├── state.json          # Ingestion cursor state for fetch_sources.py
 ├── scripts/
-│   └── fetch_sources.py
+│   ├── fetch_sources.py
+│   └── lint_wiki.py
+├── site/               # VitePress web portal (srcDir: ../wiki)
 ├── tests/
 │   └── test_fetch_sources.py
 ├── raw/                # Immutable primary sources (never edit)
 │   ├── articles/       # Markdown articles with frontmatter
 │   └── talks/          # YouTube talk transcripts with frontmatter
-└── wiki/               # Compiled knowledge organized by concept/playbook
+└── wiki/               # Compiled knowledge (Reference + Human Synthesis layers)
+    ├── home.md         # Human-facing landing page (rewritten to / in VitePress)
+    ├── pillars.md      # 16 Focus Pillars Coverage & Gap Map
     ├── index.md        # 1-line summary per page
     ├── log.md          # Append-only ingestion & maintenance log
+    ├── guides/         # Narrative synthesis guides for human reading
     ├── concepts/       # Mechanisms, architectures, and benchmarks
     ├── playbooks/      # Operational procedures and decision frameworks
     └── watchlist/      # Unproven tools and contested claims (60-day TTL)
