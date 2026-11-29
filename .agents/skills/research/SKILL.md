@@ -34,9 +34,7 @@ uv run python scripts/fetch_url.py --tag <slug> <url_1> <url_2> ...
 - Inspect the `written` / `skipped_filter` / `skipped_unavailable` output. If a URL is rejected as too short or unavailable, replace it with another primary source rather than lowering standards.
 
 ### Step 3: Compile & Connect
-1. **INGEST**: Run the standard `INGEST` workflow (`AGENTS.md`) on the newly archived `raw/research/*.md` files:
-   - Update existing `wiki/concepts/` or `wiki/playbooks/` pages where mechanisms belong, or create new atomic pages following the Single-Mechanism Rule (<= 250 lines, YAML frontmatter with `topic`, `confidence`, `last_verified`, `sources`, and `## Tensions & Trade-offs` for conflicting claims).
-   - Update `wiki/index.md` (1:1 parity) and append an entry to `wiki/log.md`.
+1. **INGEST**: Follow the `ingest` skill (`.agents/skills/ingest/SKILL.md`) on the newly archived `raw/research/*.md` files to extract concrete mechanisms into atomic `wiki/` pages and update `state.json`, `wiki/index.md`, and `wiki/log.md`.
 2. **Update `wiki/pillars.md`**: Update the relevant pillar status (`Gap` → `Thin (Gap)` / `Partial` / `Strong`) and add the new or updated `wiki/` page links under `## Detailed Pillar Mapping`.
 3. **CONNECT**: If new cross-domain links emerge or a new atomic page needs a parent guide link, weave `## Related Pages` links and update the corresponding `wiki/guides/*.md` narrative (or run the full `synthesize-site` skill for larger batches).
 4. **Validate**: Run all checks until green:
