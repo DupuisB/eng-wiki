@@ -9,9 +9,10 @@ It exists to separate durable system-design invariants, quantitative benchmarks,
 ## Epistemic Rules
 
 1. **Immutable ground truth & mandatory citations**: `raw/` is append-only and never edited, renamed, or deleted. Every claim in `wiki/` must cite its `raw/...` source path inline and in YAML frontmatter (`topic`, `confidence`, `last_verified`, `sources`).
-2. **Preserve disagreement**: Conflicting production findings are never averaged into false consensus. Divergent results are recorded side-by-side in `## Tensions & Trade-offs` with dates and operating context.
-3. **60-day watchlist TTL**: Unproven tools, MCPs, and contested claims land in `wiki/watchlist/` with `last_verified` (YYYY-MM-DD). Entries older than 60 days are flagged by `LINT` and only graduate to `wiki/playbooks/` after surviving real codebase use.
-4. **Source tiering by skin-in-the-game** (`sources.yaml`):
+2. **Single-Mechanism Rule**: One atomic mechanism or workflow per wiki page—never bundle unrelated topics into "X-and-Y" grab-bag files.
+3. **Preserve disagreement**: Conflicting production findings are never averaged into false consensus. Divergent results are recorded side-by-side in `## Tensions & Trade-offs` with dates and operating context.
+4. **60-day watchlist TTL**: Unproven tools, MCPs, and contested claims land in `wiki/watchlist/` with `last_verified` (YYYY-MM-DD). Entries older than 60 days are flagged by `LINT` and only graduate to `wiki/playbooks/` after surviving real codebase use.
+5. **Source tiering by skin-in-the-game** (`sources.yaml`):
    - **Tier 1**: Direct practitioner talks and primary lab engineering (`AI Engineer`, `Anthropic Engineering`, `Simon Willison`).
    - **Tier 2**: Large-scale production infrastructure and incident post-mortems (`Cloudflare Blog`, `Datadog Engineering`).
 
@@ -75,8 +76,14 @@ Follow AGENTS.md (including Signal Filter) and run INGEST on all unindexed files
 
 ### 3. LINT (Audit `wiki/` Integrity)
 
-Copy-paste prompt for an agent session:
+Run deterministic structural checks first:
+
+```bash
+uv run python scripts/lint_wiki.py
+```
+
+Then run LLM review strictly for semantic contradictions and topic-splitting:
 
 ```text
-Follow AGENTS.md and run LINT across wiki/: flag any orphan pages missing from wiki/index.md, any raw/ files missing from wiki/ sources, any pages exceeding ~250 lines or missing required YAML frontmatter, any contradicted claims not captured in ## Tensions & Trade-offs, and any wiki/watchlist/ entries with last_verified older than 60 days.
+Follow AGENTS.md and run LINT across wiki/: run `uv run python scripts/lint_wiki.py` first for structural checks, then review pages strictly for contradicted claims not captured in ## Tensions & Trade-offs and any multi-topic grab-bag pages that violate the Single-Mechanism Rule.
 ```

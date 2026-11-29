@@ -5,7 +5,7 @@
 - `raw/` is immutable ground truth. Never edit, rename, or delete files inside `raw/`.
 - `wiki/` holds synthesized teachings organized by concept/playbook, never by source.
 - Run `uv run ty check`, `uv run ruff check .`, and `uv run pytest` before finishing any code change.
-- Commit changes regularly using atomic conventional commits, and push all changes to the remote repository.
+- Always commit and push all changes to the remote repository after finishing any task, using atomic conventional commits.
 
 ## Signal Filter
 - Prioritize production post-mortems, failure modes, quantitative benchmarks, context/verification architectures, and concrete trade-offs.
@@ -21,10 +21,12 @@
 - Preserve disagreements in a `## Tensions & Trade-offs` section with dates and context; never silently overwrite conflicting claims.
 - Update `wiki/index.md` (1-line summary per page) and append an entry to `wiki/log.md`.
 - Keep individual wiki/ pages under ~250 lines; if a page grows larger, split out sub-mechanisms into linked pages ([[concepts/...]]) and keep the parent page as a crisp overview.
+- **Single-Mechanism Rule**: One atomic mechanism or workflow per wiki page—never bundle unrelated topics into "X-and-Y" grab-bag files.
 
 ### 2. QUERY
 - Read `wiki/index.md`, open only the relevant `wiki/` pages, and answer with inline citations to `raw/` paths.
 
 ### 3. LINT
-- Flag orphan pages, contradicted claims, and `wiki/watchlist/` entries older than 60 days without validation.
+- Run `uv run python scripts/lint_wiki.py` first for all structural checks (frontmatter schema, `raw/` citation paths, `high` confidence source count >= 2, <= 260-line limit, `wiki/index.md` 1:1 parity, and 60-day `wiki/watchlist/` TTL).
+- Reserve LLM review strictly for semantic contradictions (`## Tensions & Trade-offs`) and topic-splitting (enforcing the Single-Mechanism Rule).
 
