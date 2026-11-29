@@ -428,6 +428,7 @@ def run_ingest(
 
             try:
                 if source_type == "youtube_channel":
+                    assert video_id is not None
                     if fetched_yt_count > 0 and delay_range[1] > 0:
                         time.sleep(random.uniform(*delay_range))
                     fetched_yt_count += 1
