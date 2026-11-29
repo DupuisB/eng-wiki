@@ -115,6 +115,11 @@ sources:
             "Broken: [Ghost](../concepts/missing.md) and [[playbooks/missing]].\n"
         ),
     )
+    (repo / "wiki" / "home.md").write_text(
+        "---\ntitle: Home\n---\n\n"
+        "See [Overview](guides/overview.md) and [Broken](guides/nope.md).\n",
+        encoding="utf-8",
+    )
     (repo / "wiki" / "index.md").write_text(
         "# Index\n"
         "- [Overview Guide](guides/overview.md): entry point\n"
@@ -123,7 +128,7 @@ sources:
     )
     issues = lint_wiki.lint_wiki(repo, today=dt.date(2026, 11, 29))
     broken = [i for i in issues if i.code == "BROKEN_WIKI_LINK"]
-    assert len(broken) == 2
+    assert len(broken) == 3
 
 
 def test_repo_wiki_passes_lint() -> None:

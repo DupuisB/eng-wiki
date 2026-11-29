@@ -302,6 +302,35 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                 )
             )
 
+    # Validate optional human landing page (wiki/home.md): length, citations, and internal links.
+    home_path = wiki_dir / "home.md"
+    if home_path.is_file():
+        home_text = home_path.read_text(encoding="utf-8")
+        home_rel = home_path.relative_to(repo_root).as_posix()
+        home_lines = len(home_text.splitlines())
+        if home_lines > MAX_LINES:
+            issues.append(
+                LintIssue(
+                    "PAGE_TOO_LONG",
+                    home_rel,
+                    f"{home_lines} lines exceeds limit of {MAX_LINES}",
+                )
+            )
+        if home_text.startswith("---"):
+            _, home_fm_err = parse_frontmatter(home_text)
+            if home_fm_err is not None:
+                issues.append(LintIssue("INVALID_FRONTMATTER", home_rel, home_fm_err))
+        for match in sorted(set(INLINE_RAW_RE.findall(home_text))):
+            if not (repo_root / match).is_file():
+                issues.append(
+                    LintIssue(
+                        "BROKEN_RAW_CITATION",
+                        home_rel,
+                        f"inline citation does not exist on disk: {match}",
+                    )
+                )
+        issues.extend(_check_internal_links(home_path, home_text, wiki_dir, home_rel))
+
     return issues
 
 
