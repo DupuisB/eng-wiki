@@ -5647,6 +5647,38 @@
       "source": "AI Engineer",
       "title": "1,000 Claude Agents Formalized Fermat's Last Theorem \u2014 Lance Martin, Anthropic",
       "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI"
+    },
+    "https://arxiv.org/html/2602.11988v1": {
+      "path": "raw/research/2026-01-31-evaluating-agents-md-are-repository-level-context-files-helpful-for-coding-agent.md",
+      "compilation_status": "ingested"
+    },
+    "https://arxiv.org/html/2601.20404v1": {
+      "path": "raw/research/2026-01-23-on-the-impact-of-agents-md-files-on-the-efficiency-of-ai-coding-agents.md",
+      "compilation_status": "ingested"
+    },
+    "https://www.humanlayer.dev/blog/writing-a-good-claude-md": {
+      "path": "raw/research/2025-11-25-writing-a-good-claude-md.md",
+      "compilation_status": "ingested"
+    },
+    "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals": {
+      "path": "raw/research/2026-01-27-agents-md-outperforms-skills-in-our-agent-evals.md",
+      "compilation_status": "ingested"
+    },
+    "https://claude.com/resources/articles/using-claude-md-files": {
+      "path": "raw/research/2025-11-25-using-claude-md-files-customizing-claude-code-for-your-codebase.md",
+      "compilation_status": "ingested"
+    },
+    "https://geminicli.com/docs/cli/gemini-md/": {
+      "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md",
+      "compilation_status": "ingested"
+    },
+    "https://agents.md/": {
+      "path": "raw/research/2026-11-29-agents-md.md",
+      "compilation_status": "ingested"
+    },
+    "https://developers.openai.com/codex/guides/agents-md": {
+      "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md",
+      "compilation_status": "ingested"
     }
   }
 }

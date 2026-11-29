@@ -55,8 +55,8 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Failure taxonomies on cross-repo refactoring, stateful concurrency bugs, and long-horizon planning decay.
 
 ### 6. Designing & writing effective Skills (`SKILL.md`) and `AGENTS.md` — **Strong**
-- **Covered by**: [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md).
-- **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries and `AGENTS.md` instruction-hierarchy benchmarks.
+- **Covered by**: [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](playbooks/repository-context-files-agents-md.md), [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md).
+- **Next to hunt**: Versioning, eval harnesses, and regression testing for `SKILL.md` libraries.
 
 ### 7. High-leverage tools & MCPs worth adopting — **Strong**
 - **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
@@ -67,8 +67,8 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Gaps to hunt**: Prompt-cache hit-rate engineering across long-horizon multi-agent runs and dynamic model-routing policies.
 
 ### 9. Repo structure for agent-assisted engineering — **Partial**
-- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
-- **Gaps to hunt**: Monorepo vs. polyrepo agent navigation benchmarks, `AGENTS.md`/`CLAUDE.md` hierarchy patterns, and module-boundary conventions that cut search turns.
+- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](playbooks/repository-context-files-agents-md.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
+- **Gaps to hunt**: Monorepo vs. polyrepo agent navigation benchmarks and module-boundary conventions that cut search turns.
 
 ### 10. Deterministic verification loops & closing the feedback loop — **Strong**
 - **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [AI Product Evaluation and Error-Analysis Iteration](playbooks/ai-product-eval-and-iteration.md), [ML System Testing and Pipeline Verification](playbooks/ml-system-testing.md), [Data Completeness Monitoring and Continuous Formal Verification](concepts/data-completeness-and-formal-verification.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md).

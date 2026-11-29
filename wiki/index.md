@@ -114,6 +114,7 @@ Start with the **6 Domain Synthesis Guides** below for overarching mental models
 - [ML System Testing and Pipeline Verification](playbooks/ml-system-testing.md): 4-tier ML unit testing (empty weights, no mocking, BART vs. T5 index trap), CheckList invariance, and additive pipeline tests.
 - [Production LLM Ops, Weak Supervision, and Serving Postmortems](playbooks/production-llm-and-ml-ops.md): Secret-scrubbed postmortems, weak-supervision deploy detection, XLA `approx_max_k`, Pilot/Co-pilot, and "No GPUs before PMF".
 - [Production ML Maintenance, Drift, and Rollback](playbooks/ml-production-maintenance.md): Silent structural/semantic drift, temporal splits, per-entity models, train-on-logged-features, >=7 Docker rollbacks, and Papermill+MLflow.
+- [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](playbooks/repository-context-files-agents-md.md): Harness loading hierarchies, 32 KiB / ~150-instruction budgets, progressive disclosure, compressed docs indexes, and empirical benchmarks.
 - [Splitting Shared Monolith Databases at Scale](playbooks/splitting-shared-databases.md): Three-phase logical/proxy/physical monolith DB split (<5 s downtime) and Amazon's 1997–98 Distributed Computing Manifesto.
 - [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](playbooks/waf-and-edge-cve-mitigation.md): Zero Wire triage, AI pentest defense, and edge/WAF mitigations for Java4Shell, phpAfterShell, ruby2shell, and nginx2root.
 

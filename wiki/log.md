@@ -45,3 +45,7 @@
 - Scouted and archived 26 verbatim primary sources into `raw/research/` via `scripts/fetch_url.py` across Pillars 7 (`tools-mcps`, 6), 14 (`ux-ui`, 7), 15 (`3d-design`, 7), and 16 (`skill-retention`, 6).
 - Compiled 12 new atomic pages (8 `wiki/concepts/`, 4 `wiki/playbooks/`) and updated `wiki/concepts/agent-tool-use-and-mcp.md`, upgrading Pillars 7, 14, 15, and 16 to **Strong** in `wiki/pillars.md`.
 - Wove all new pages into `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/guides/security-edge-and-engineering-ops.md`, updated `wiki/index.md` and `state.json`, and verified green `lint_wiki.py`, `ty`, `ruff`, `pytest`, and VitePress `docs:build`.
+
+## 2026-11-29 — RESEARCH Pass: Repository Context Files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`)
+- Scouted and archived 8 first-tier primary sources into `raw/research/` via `scripts/fetch_url.py --tag agents-md-design` (ETH Zurich `arXiv:2602.11988`, ICSE JAWs `arXiv:2601.20404`, HumanLayer, Vercel, Anthropic, Google Gemini CLI, `agents.md`, and OpenAI Codex).
+- Compiled `wiki/playbooks/repository-context-files-agents-md.md`, wove it into `wiki/guides/agentic-systems-and-ai-engineering.md`, and updated `state.json`, `wiki/index.md`, and `wiki/pillars.md` (Pillars 6 and 9).
