@@ -1,0 +1,37 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { useData } from 'vitepress'
+
+const { frontmatter } = useData()
+
+const meta = computed(() => frontmatter.value?._wikiMeta as
+  | {
+      confidence: 'high' | 'medium' | 'low'
+      lastVerified: string
+      sourceCount: number
+      sources: string[]
+      category: string
+    }
+  | undefined)
+</script>
+
+<template>
+  <div v-if="meta" class="wiki-meta-bar">
+    <span class="wiki-badge" :class="`wiki-badge--${meta.confidence}`">
+      {{ meta.confidence }} confidence
+    </span>
+    <span v-if="meta.lastVerified" class="wiki-meta-item">
+      Verified <code>{{ meta.lastVerified }}</code>
+    </span>
+    <details class="wiki-sources-details">
+      <summary class="wiki-meta-item wiki-sources-summary">
+        {{ meta.sourceCount }} {{ meta.sourceCount === 1 ? 'source' : 'sources' }}
+      </summary>
+      <ul class="wiki-sources-list">
+        <li v-for="src in meta.sources" :key="src">
+          <code>{{ src }}</code>
+        </li>
+      </ul>
+    </details>
+  </div>
+</template>
