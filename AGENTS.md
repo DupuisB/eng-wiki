@@ -4,7 +4,8 @@
 - Storage is plain Markdown + Git only. Never add vector DBs, SQLite/ORM layers, or external memory MCPs.
 - `raw/` is immutable ground truth. Never edit, rename, or delete files inside `raw/`.
 - `wiki/` holds synthesized teachings organized by concept/playbook, never by source.
-- Run `uv run ruff check .` and `uv run pytest` before finishing any code change.
+- Run `uv run ty check`, `uv run ruff check .`, and `uv run pytest` before finishing any code change.
+- Commit changes regularly using atomic conventional commits, and push all changes to the remote repository.
 
 ## Workflows
 ### 1. INGEST
