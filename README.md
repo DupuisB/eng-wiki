@@ -99,7 +99,7 @@ uv run ty check && uv run ruff check . && uv run pytest
 Copy-paste prompt for an agent session:
 
 ```text
-Follow AGENTS.md (including Signal Filter) and run INGEST on all unindexed files in raw/ (everything not yet listed in wiki/log.md). Read wiki/index.md first, update existing wiki/concepts/ or wiki/playbooks/ pages rather than creating duplicates, preserve disagreements in ## Tensions & Trade-offs, keep pages under ~250 lines, and update wiki/index.md and wiki/log.md.
+Follow AGENTS.md (including Signal Filter) and run INGEST on all uncompiled files in raw/ (entries in state.json with compilation_status "pending" or unset). Read wiki/index.md first, update existing wiki/concepts/ or wiki/playbooks/ pages rather than creating duplicates, preserve disagreements in ## Tensions & Trade-offs, keep pages under ~250 lines, update compilation_status in state.json ("ingested" or "rejected_signal"), and update wiki/index.md and wiki/log.md.
 ```
 
 ### 3. LINT (Audit `wiki/` Integrity)

@@ -35,10 +35,43 @@ sources:
   - raw/articles/a.md
   - raw/articles/b.md
 """,
-        body="See `raw/articles/a.md`.\n",
+        body=(
+            "See `raw/articles/a.md`, [Overview](../guides/overview.md), "
+            "and [Other](../concepts/other.md).\n"
+        ),
+    )
+    _write_page(
+        repo / "wiki" / "concepts" / "other.md",
+        """
+topic: Other
+confidence: medium
+last_verified: 2026-11-29
+sources:
+  - raw/articles/b.md
+""",
+        body=(
+            "See `raw/articles/b.md`, [Overview](../guides/overview.md), "
+            "and [Sample](../concepts/sample.md).\n"
+        ),
+    )
+    _write_page(
+        repo / "wiki" / "guides" / "overview.md",
+        """
+topic: Overview
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/a.md
+  - raw/articles/b.md
+""",
+        body="Covers [Sample](../concepts/sample.md) and [Other](../concepts/other.md).\n",
     )
     (repo / "wiki" / "index.md").write_text(
-        "# Index\n- [Sample](concepts/sample.md): summary\n", encoding="utf-8"
+        "# Index\n"
+        "- [Overview](guides/overview.md): guide\n"
+        "- [Other](concepts/other.md): other\n"
+        "- [Sample](concepts/sample.md): summary\n",
+        encoding="utf-8",
     )
     assert lint_wiki.lint_wiki(repo, today=dt.date(2026, 11, 29)) == []
 
@@ -135,3 +168,62 @@ def test_repo_wiki_passes_lint() -> None:
     repo_root = Path(__file__).resolve().parent.parent
     issues = lint_wiki.lint_wiki(repo_root)
     assert issues == [], "\n".join(i.format() for i in issues)
+
+
+def test_lint_wiki_rejects_duplicate_sources_for_high_confidence(tmp_path: Path) -> None:
+    repo = _setup_minimal_repo(tmp_path)
+    _write_page(
+        repo / "wiki" / "concepts" / "dup.md",
+        """
+topic: Duplicate Sources
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/a.md
+  - raw/articles/a.md
+""",
+        body="See `raw/articles/a.md`, [G](../guides/g.md), and [O](../concepts/other.md).\n",
+    )
+    _write_page(
+        repo / "wiki" / "concepts" / "other.md",
+        """
+topic: Other
+confidence: medium
+last_verified: 2026-11-29
+sources:
+  - raw/articles/b.md
+""",
+        body="See `raw/articles/b.md`, [G](../guides/g.md), and [D](../concepts/dup.md).\n",
+    )
+    _write_page(
+        repo / "wiki" / "guides" / "g.md",
+        """
+topic: Guide
+confidence: high
+last_verified: 2026-11-29
+sources:
+  - raw/articles/a.md
+  - raw/articles/b.md
+""",
+        body="[Dup](../concepts/dup.md) and [Other](../concepts/other.md).\n",
+    )
+    (repo / "wiki" / "index.md").write_text(
+        "# Index\n"
+        "- [Guide](guides/g.md): g\n"
+        "- [Dup](concepts/dup.md): d\n"
+        "- [Other](concepts/other.md): o\n",
+        encoding="utf-8",
+    )
+    issues = lint_wiki.lint_wiki(repo, today=dt.date(2026, 11, 29))
+    codes = {i.code for i in issues}
+    assert "DUPLICATE_SOURCE" in codes
+    assert "HIGH_CONFIDENCE_UNDER_SOURCED" in codes
+
+
+def test_agents_md_mirrors_stay_in_sync() -> None:
+    repo_root = Path(__file__).resolve().parent.parent
+    agents = (repo_root / "AGENTS.md").read_text(encoding="utf-8")
+    claude = (repo_root / "CLAUDE.md").read_text(encoding="utf-8")
+    gemini = (repo_root / "GEMINI.md").read_text(encoding="utf-8")
+    assert agents == claude
+    assert agents == gemini

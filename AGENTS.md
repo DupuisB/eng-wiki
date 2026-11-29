@@ -35,12 +35,12 @@ Signal rules:
 
 ## Workflows
 ### 1. INGEST
-- Read `wiki/index.md` first to see existing pages.
-- Process unindexed files in `raw/`. Extract concrete mechanisms, quantitative claims, and failure modes—never generic summaries.
+- Read `wiki/index.md` first to see existing pages, and check `state.json` for `raw/` files whose `compilation_status` is `"pending"` (or unset) rather than scanning `wiki/log.md`.
+- Process uncompiled files in `raw/`. Extract concrete mechanisms, quantitative claims, and failure modes—never generic summaries.
 - Update existing `wiki/concepts/` or `wiki/playbooks/` pages rather than creating duplicate topics.
-- Every wiki page must include YAML frontmatter: `topic`, `confidence` (`low` | `medium` | `high`), `last_verified` (YYYY-MM-DD), and `sources` (list of `raw/...` paths).
+- Every wiki page must include YAML frontmatter: `topic`, `confidence` (`low` | `medium` | `high`), `last_verified` (YYYY-MM-DD), and `sources` (list of distinct `raw/...` paths).
 - Preserve disagreements in a `## Tensions & Trade-offs` section with dates and context; never silently overwrite conflicting claims.
-- Update `wiki/index.md` (1-line summary per page) and append an entry to `wiki/log.md`.
+- Update each triaged file's `compilation_status` in `state.json` to `"ingested"` or `"rejected_signal"`, update `wiki/index.md` (1-line summary per page), and append an entry to `wiki/log.md`.
 - Keep individual wiki/ pages under ~250 lines; if a page grows larger, split out sub-mechanisms into linked pages ([[concepts/...]]) and keep the parent page as a crisp overview.
 - **Single-Mechanism Rule**: One atomic mechanism or workflow per wiki page—never bundle unrelated topics into "X-and-Y" grab-bag files.
 

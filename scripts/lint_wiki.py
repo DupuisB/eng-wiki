@@ -24,6 +24,9 @@ INDEX_LINK_RE = re.compile(
 )
 WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]")
 MD_LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)\s]+)\)")
+HARDCODED_COUNT_RE = re.compile(r"\b\d+\s+(?:total\s+|atomic\s+)?pages\b", re.IGNORECASE)
+ATOMIC_SUBDIRS = ("concepts/", "playbooks/", "watchlist/")
+MIN_ATOMIC_OUTGOING_LINKS = 2
 
 
 @dataclass(frozen=True)
@@ -92,9 +95,10 @@ def _collect_wiki_pages(wiki_dir: Path) -> list[Path]:
 
 def _check_internal_links(
     page: Path, text: str, wiki_dir: Path, rel_to_repo: str
-) -> list[LintIssue]:
+) -> tuple[list[LintIssue], set[str]]:
     """Verify relative markdown links and [[...]] wikilinks resolve inside wiki/."""
     issues: list[LintIssue] = []
+    outgoing_rel_paths: set[str] = set()
     wiki_resolved = wiki_dir.resolve()
 
     # Strip fenced code blocks and inline code spans so code examples are not linted as links.
@@ -114,6 +118,8 @@ def _check_internal_links(
                     f"wikilink does not resolve to a file in wiki/: [[{raw_target}]]",
                 )
             )
+        else:
+            outgoing_rel_paths.add(target_path.relative_to(wiki_resolved).as_posix())
 
     for raw_href in sorted(set(MD_LINK_RE.findall(cleaned))):
         href = raw_href.split("#", 1)[0].strip()
@@ -134,8 +140,10 @@ def _check_internal_links(
                     f"internal markdown link does not resolve in wiki/: {raw_href}",
                 )
             )
+        else:
+            outgoing_rel_paths.add(resolved.relative_to(wiki_resolved).as_posix())
 
-    return issues
+    return issues, outgoing_rel_paths
 
 
 def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
@@ -149,6 +157,8 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
 
     pages = _collect_wiki_pages(wiki_dir)
     actual_rel_paths: set[str] = set()
+    outgoing_by_page: dict[str, set[str]] = {}
+    guide_linked_pages: set[str] = set()
 
     for page in pages:
         rel_to_wiki = page.relative_to(wiki_dir).as_posix()
@@ -222,14 +232,8 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                     )
                 )
             else:
-                if confidence == "high" and len(sources) < 2:
-                    issues.append(
-                        LintIssue(
-                            "HIGH_CONFIDENCE_UNDER_SOURCED",
-                            rel_to_repo,
-                            f"confidence is 'high' but only {len(sources)} source(s) listed (< 2)",
-                        )
-                    )
+                seen_sources: set[str] = set()
+                duplicate_sources: set[str] = set()
                 for src in sources:
                     if not isinstance(src, str) or not src.startswith("raw/"):
                         issues.append(
@@ -240,6 +244,9 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                             )
                         )
                         continue
+                    if src in seen_sources:
+                        duplicate_sources.add(src)
+                    seen_sources.add(src)
                     if not (repo_root / src).is_file():
                         issues.append(
                             LintIssue(
@@ -248,6 +255,25 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                                 f"source path does not exist on disk: {src}",
                             )
                         )
+
+                for dup in sorted(duplicate_sources):
+                    issues.append(
+                        LintIssue(
+                            "DUPLICATE_SOURCE",
+                            rel_to_repo,
+                            f"duplicate source entry in frontmatter: {dup}",
+                        )
+                    )
+
+                if confidence == "high" and len(seen_sources) < 2:
+                    issues.append(
+                        LintIssue(
+                            "HIGH_CONFIDENCE_UNDER_SOURCED",
+                            rel_to_repo,
+                            f"confidence is 'high' but only {len(seen_sources)} "
+                            "distinct source(s) listed (< 2)",
+                        )
+                    )
 
         # Verify every inline raw/... citation exists on disk.
         for match in sorted(set(INLINE_RAW_RE.findall(text))):
@@ -261,7 +287,11 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                 )
 
         # Verify internal wiki cross-links (relative markdown links and [[...]] wikilinks).
-        issues.extend(_check_internal_links(page, text, wiki_dir, rel_to_repo))
+        link_issues, outgoing = _check_internal_links(page, text, wiki_dir, rel_to_repo)
+        issues.extend(link_issues)
+        outgoing_by_page[rel_to_wiki] = outgoing - {rel_to_wiki}
+        if rel_to_wiki.startswith("guides/"):
+            guide_linked_pages.update(outgoing)
 
         # Watchlist 60-day TTL check.
         if rel_to_wiki.startswith("watchlist/") and verified_date is not None:
@@ -301,6 +331,37 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                     f"links to missing page: {dead}",
                 )
             )
+        for match in HARDCODED_COUNT_RE.findall(index_text):
+            issues.append(
+                LintIssue(
+                    "HARDCODED_PAGE_COUNT",
+                    "wiki/index.md",
+                    f"contains hardcoded page count {match!r} that drifts over time",
+                )
+            )
+
+    # Enforce CONNECT invariants on atomic pages (concepts/, playbooks/, watchlist/).
+    for rel_to_wiki in sorted(outgoing_by_page):
+        if not rel_to_wiki.startswith(ATOMIC_SUBDIRS):
+            continue
+        outgoing = outgoing_by_page[rel_to_wiki]
+        if len(outgoing) < MIN_ATOMIC_OUTGOING_LINKS:
+            issues.append(
+                LintIssue(
+                    "UNDER_LINKED_PAGE",
+                    f"wiki/{rel_to_wiki}",
+                    f"has {len(outgoing)} outgoing internal link(s) "
+                    f"(< {MIN_ATOMIC_OUTGOING_LINKS})",
+                )
+            )
+        if rel_to_wiki not in guide_linked_pages:
+            issues.append(
+                LintIssue(
+                    "UNREACHABLE_FROM_GUIDE",
+                    f"wiki/{rel_to_wiki}",
+                    "atomic page is not linked from any guide in wiki/guides/",
+                )
+            )
 
     # Validate optional top-level portal pages (wiki/home.md, wiki/pillars.md):
     # length, frontmatter syntax (if present), citations, and internal links.
@@ -319,6 +380,15 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                     f"{portal_lines} lines exceeds limit of {MAX_LINES}",
                 )
             )
+        if portal_name == "home.md":
+            for match in HARDCODED_COUNT_RE.findall(portal_text):
+                issues.append(
+                    LintIssue(
+                        "HARDCODED_PAGE_COUNT",
+                        portal_rel,
+                        f"contains hardcoded page count {match!r} that drifts over time",
+                    )
+                )
         if portal_text.startswith("---"):
             _, portal_fm_err = parse_frontmatter(portal_text)
             if portal_fm_err is not None:
@@ -332,7 +402,10 @@ def lint_wiki(repo_root: Path, today: dt.date | None = None) -> list[LintIssue]:
                         f"inline citation does not exist on disk: {match}",
                     )
                 )
-        issues.extend(_check_internal_links(portal_path, portal_text, wiki_dir, portal_rel))
+        portal_link_issues, _ = _check_internal_links(
+            portal_path, portal_text, wiki_dir, portal_rel
+        )
+        issues.extend(portal_link_issues)
 
     return issues
 
