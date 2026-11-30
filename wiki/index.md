@@ -32,6 +32,7 @@ Start with the **7 Domain Synthesis Guides** below for overarching mental models
 - [Data Completeness Monitoring and Continuous Formal Verification](concepts/data-completeness-and-formal-verification.md): Segment create/ack tracking, TLA+/SimPy/DST (`turmoil`), `FETCh` production trace checking, and Hyrum's Law economics.
 - [Data Discovery Platforms and Metadata Catalogs](concepts/data-discovery-and-metadata-catalogs.md): Query-log usage ranking and OSS trade-offs across `DataHub`, `Amundsen`, `Metacat`, `Marquez`, and `Atlas`.
 - [Database Locality and Key Design](concepts/database-locality-and-key-design.md): Temporal-spatial locality, forward vs. reverse scan asymmetry, and keyed-hash `UUIDv7` (`unix_ts_ms ^ H(id, ...)`).
+- [Design-System Contracts (`DESIGN.md`) and Figma MCP Grounding](concepts/design-md-and-figma-mcp-grounding.md): `DESIGN.md` YAML+prose visual contracts (`@google/design.md lint`/`diff`), bidirectional Figma MCP (`write-to-canvas`/`code-to-canvas`), and Code Connect `.figma.ts` component mapping.
 - [Database Scalability, Coordination Avoidance, and Sharding](concepts/database-scalability-and-sharding.md): 4-tier coordination spectrum, 2PC $s/k$ cliff, Zipf/false-sharing skew, $\sim\sqrt{N}$ multi-tenancy, `MemDS`, and graph OLTP benchmarks.
 - [Distributed Query Execution and Join Cost Models](concepts/distributed-query-execution.md): `datafusion-distributed` physical-plan stages over Arrow Flight (up to 10× faster) and Spark SMJ vs. BHJ I/O cost model.
 - [Leaderless WAN Consensus and Classical Consensus Bounds](concepts/leaderless-wan-consensus.md): QuePaxa (>95% 1 RTT fast path), Ben-Or, Viewstamped Replication, $\Diamond W$ NB-AC bounds, `Physalia`, and Paxos prose bugs.
@@ -90,7 +91,7 @@ Start with the **7 Domain Synthesis Guides** below for overarching mental models
 
 ## Playbooks
 - [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md): `Claude Code` hygiene, shadow-verified Python/FDB-to-Rust/PG migrations, Bun AOT, TypeScript vs. `nbdev`, SDD, and `~/vault`.
-- [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md): Anti-slop `SKILL.md` prompting, `shadcn/ui` Registry+MCP, disk-backed `playwright-cli` vs. `playwright-mcp`, and WebMCP boundaries.
+- [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md): Anti-slop `SKILL.md` prompting (`impeccable`, `ui-ux-pro-max`, `web-design-guidelines`), `shadcn/ui` Registry+MCP, disk-backed `playwright-cli` vs. `playwright-mcp`, and WebMCP boundaries.
 - [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md): Ramp `Inspect`, Amp 21-person operations, voice homogenization, prompt-pruning collapse, and photojournalistic provenance.
 - [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md): Forward/back-pressure loops, expected-pain planning, left-tail defect economics, feedback inversion, and `Scorer` factories.
 - [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md): Proof-of-work security (100M-token runs), 6-step find-and-fix harness, and Cybench/CVE-Bench/ExploitGym/MHBench.

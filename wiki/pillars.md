@@ -87,7 +87,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Indirect prompt-injection benchmarks in multi-agent tool pipelines and MCP privilege-escalation post-mortems.
 
 ### 14. Making agents effective at UX/UI design — **Strong**
-- **Covered by**: [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [UI-to-Code Visual Optimization and Layout Grounding](concepts/ui-to-code-visual-optimization.md), [VLM Visual Judges and UI Evaluation Metrics](concepts/vlm-visual-judges-and-ui-evals.md), [AI Trust Calibration and Defensive UX](concepts/ai-trust-calibration-ux.md), [Browser UI Rendering and Task Scheduling](concepts/browser-ui-rendering-and-scheduling.md), [AI Product Evaluation and Error-Analysis Iteration](playbooks/ai-product-eval-and-iteration.md).
+- **Covered by**: [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Design-System Contracts (`DESIGN.md`) and Figma MCP Grounding](concepts/design-md-and-figma-mcp-grounding.md), [UI-to-Code Visual Optimization and Layout Grounding](concepts/ui-to-code-visual-optimization.md), [VLM Visual Judges and UI Evaluation Metrics](concepts/vlm-visual-judges-and-ui-evals.md), [AI Trust Calibration and Defensive UX](concepts/ai-trust-calibration-ux.md), [Browser UI Rendering and Task Scheduling](concepts/browser-ui-rendering-and-scheduling.md), [AI Product Evaluation and Error-Analysis Iteration](playbooks/ai-product-eval-and-iteration.md).
 - **Next to hunt**: Multi-viewport responsive regression benchmarks and automated WCAG contrast/keyboard-trap verification suites.
 
 ### 15. Making agents effective at 3D design & conception — **Strong**

@@ -60,3 +60,8 @@
 - Rewrote the newly added tool-interface/token-cost and human-skill-retention sections in `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/guides/security-edge-and-engineering-ops.md` into narrative prose with clean end-of-paragraph `raw/` citations and updated frontmatter `sources`.
 - Updated `wiki/home.md` and `wiki/index.md` for 7-guide parity.
 - Updated `## Related Pages` across the 8 visual/3D/UX atomic pages to link to their new parent guide and added reciprocal cross-links on 7 atomic pages (`husky-columnar-event-store`, `static-stability-and-constant-work`, `ci-test-impact-and-synthetics`, `software-supply-chain-security`, `agent-context-engineering-and-skills`, `agentic-coding-and-migrations`, `ai-agent-and-safety-evaluations`) so all 108 atomic pages have incoming atomic backlinks.
+
+## 2026-11-30 — RESEARCH: UX/UI Designer Vibe-Coding Prompts, Skills, & Tools (6 sources)
+- Archived 6 primary sources (`ux-vibe-coding`): `pbakaus/impeccable`, `nextlevelbuilder/ui-ux-pro-max-skill`, `vercel-labs/agent-skills`, `google-labs-code/design.md`, Figma MCP Server docs, and Figma Code Connect docs.
+- Created `wiki/concepts/design-md-and-figma-mcp-grounding.md` and updated `wiki/playbooks/agentic-frontend-design-and-browser-loops.md`, `wiki/guides/agentic-ui-3d-and-visual-verification.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 6 sources `"ingested"` in `state.json`.

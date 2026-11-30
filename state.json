@@ -1504,6 +1504,14 @@
       "title": "Traffic mix matters",
       "url": "http://brooker.co.za/blog/2026/11/18/workload-mix.html"
     },
+    "https://aclanthology.org/2026.realm-1.5/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-29T22:11:55.606111+00:00",
+      "path": "raw/research/2026-10-29-do-context-files-help-coding-agents-a-two-agent-ablation-study-on-real-repositor.md",
+      "source": "research:agents-md-design",
+      "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "url": "https://aclanthology.org/2026.realm-1.5/"
+    },
     "https://addyosmani.com/blog/comprehension-debt/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:27.036100+00:00",
@@ -1511,6 +1519,10 @@
       "source": "research:skill-retention",
       "title": "Comprehension Debt - the hidden cost of AI generated code.",
       "url": "https://addyosmani.com/blog/comprehension-debt/"
+    },
+    "https://agents.md/": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-11-29-agents-md.md"
     },
     "https://arxiv.org/html/2310.12945": {
       "compilation_status": "ingested",
@@ -1592,6 +1604,14 @@
       "title": "UI2CodeN{}^{\\text{N}}: UI-to-Code Generation as Interactive Visual Optimization",
       "url": "https://arxiv.org/html/2511.08195"
     },
+    "https://arxiv.org/html/2601.20404v1": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-01-23-on-the-impact-of-agents-md-files-on-the-efficiency-of-ai-coding-agents.md"
+    },
+    "https://arxiv.org/html/2602.11988v1": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-01-31-evaluating-agents-md-are-repository-level-context-files-helpful-for-coding-agent.md"
+    },
     "https://arxiv.org/html/2602.20206v1": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:25.506483+00:00",
@@ -1608,6 +1628,14 @@
       "title": "Token Reduction Is Not Cost Reduction: An Empirical Study of End-to-End Efficiency in API-Based Coding Agents",
       "url": "https://arxiv.org/html/2607.12161"
     },
+    "https://arxiv.org/html/2611.02383": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-29T22:11:56.411143+00:00",
+      "path": "raw/research/2026-01-31-toward-an-evidence-based-template-for-agent-instruction-files-an-empirical-study.md",
+      "source": "research:agents-md-design",
+      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
+      "url": "https://arxiv.org/html/2611.02383"
+    },
     "https://claude.com/blog/improving-frontend-design-through-skills": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:02:44.511311+00:00",
@@ -1615,6 +1643,30 @@
       "source": "research:ux-ui",
       "title": "Improving frontend design through Skills",
       "url": "https://claude.com/blog/improving-frontend-design-through-skills"
+    },
+    "https://claude.com/resources/articles/using-claude-md-files": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2025-11-25-using-claude-md-files-customizing-claude-code-for-your-codebase.md"
+    },
+    "https://developers.figma.com/docs/code-connect/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:45.833158+00:00",
+      "path": "raw/research/2026-11-30-introduction-169726.md",
+      "source": "research:ux-vibe-coding",
+      "title": "Introduction",
+      "url": "https://developers.figma.com/docs/code-connect/"
+    },
+    "https://developers.figma.com/docs/figma-mcp-server/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:45.413994+00:00",
+      "path": "raw/research/2026-11-30-introduction.md",
+      "source": "research:ux-vibe-coding",
+      "title": "Introduction",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/"
+    },
+    "https://developers.openai.com/codex/guides/agents-md": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md"
     },
     "https://eugeneyan.com//speaking/ai-eng-summit/": {
       "compilation_status": "ingested",
@@ -3656,6 +3708,18 @@
       "title": "My AI Skeptic Friends Are All Nuts",
       "url": "https://fly.io/blog/youre-all-nuts/"
     },
+    "https://geminicli.com/docs/cli/gemini-md/": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md"
+    },
+    "https://github.com/google-labs-code/design.md": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:44.894009+00:00",
+      "path": "raw/research/2026-04-10-github-google-labs-code-design-md-a-format-specification-for-describing-a-visual.md",
+      "source": "research:ux-vibe-coding",
+      "title": "GitHub - google-labs-code/design.md: A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+      "url": "https://github.com/google-labs-code/design.md"
+    },
     "https://github.com/microsoft/playwright-cli": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:02:33.419371+00:00",
@@ -3671,6 +3735,30 @@
       "source": "research:ux-ui",
       "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server",
       "url": "https://github.com/microsoft/playwright-mcp"
+    },
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:43.603957+00:00",
+      "path": "raw/research/2025-11-30-github-nextlevelbuilder-ui-ux-pro-max-skill-an-ai-skill-that-provides-design-int.md",
+      "source": "research:ux-vibe-coding",
+      "title": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "https://github.com/pbakaus/impeccable": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:42.733060+00:00",
+      "path": "raw/research/2025-11-16-github-pbakaus-impeccable-the-design-vocabulary-for-your-coding-agent-steer-with.md",
+      "source": "research:ux-vibe-coding",
+      "title": "GitHub - pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    "https://github.com/vercel-labs/agent-skills": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T16:25:44.104586+00:00",
+      "path": "raw/research/2025-12-08-github-vercel-labs-agent-skills-vercel-s-official-collection-of-agent-skills.md",
+      "source": "research:ux-vibe-coding",
+      "title": "GitHub - vercel-labs/agent-skills: Vercel's official collection of agent skills",
+      "url": "https://github.com/vercel-labs/agent-skills"
     },
     "https://hamel.dev/": {
       "filtered_at": "2026-11-29T18:03:54.317701+00:00",
@@ -4319,6 +4407,10 @@
       "source": "research:tools-mcps",
       "title": "Playwright CLI: The Token-Efficient Alternative to Playwright MCP for AI Coding Agents",
       "url": "https://testcollab.com/blog/playwright-cli"
+    },
+    "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2026-01-27-agents-md-outperforms-skills-in-our-agent-evals.md"
     },
     "https://vercel.com/blog/ai-powered-prototyping-with-design-systems": {
       "compilation_status": "ingested",
@@ -5512,6 +5604,10 @@
       "title": "Coding on Copilot: 2023 Data Suggests Downward Pressure on Code Quality",
       "url": "https://www.gitclear.com/coding_on_copilot_data_shows_ais_downward_pressure_on_code_quality"
     },
+    "https://www.humanlayer.dev/blog/writing-a-good-claude-md": {
+      "compilation_status": "ingested",
+      "path": "raw/research/2025-11-25-writing-a-good-claude-md.md"
+    },
     "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/": {
       "filtered_at": "2026-11-29T21:03:22.480267+00:00",
       "reason": "min_words:268<400",
@@ -5647,54 +5743,6 @@
       "source": "AI Engineer",
       "title": "1,000 Claude Agents Formalized Fermat's Last Theorem \u2014 Lance Martin, Anthropic",
       "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI"
-    },
-    "https://arxiv.org/html/2602.11988v1": {
-      "path": "raw/research/2026-01-31-evaluating-agents-md-are-repository-level-context-files-helpful-for-coding-agent.md",
-      "compilation_status": "ingested"
-    },
-    "https://arxiv.org/html/2601.20404v1": {
-      "path": "raw/research/2026-01-23-on-the-impact-of-agents-md-files-on-the-efficiency-of-ai-coding-agents.md",
-      "compilation_status": "ingested"
-    },
-    "https://www.humanlayer.dev/blog/writing-a-good-claude-md": {
-      "path": "raw/research/2025-11-25-writing-a-good-claude-md.md",
-      "compilation_status": "ingested"
-    },
-    "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals": {
-      "path": "raw/research/2026-01-27-agents-md-outperforms-skills-in-our-agent-evals.md",
-      "compilation_status": "ingested"
-    },
-    "https://claude.com/resources/articles/using-claude-md-files": {
-      "path": "raw/research/2025-11-25-using-claude-md-files-customizing-claude-code-for-your-codebase.md",
-      "compilation_status": "ingested"
-    },
-    "https://geminicli.com/docs/cli/gemini-md/": {
-      "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md",
-      "compilation_status": "ingested"
-    },
-    "https://agents.md/": {
-      "path": "raw/research/2026-11-29-agents-md.md",
-      "compilation_status": "ingested"
-    },
-    "https://developers.openai.com/codex/guides/agents-md": {
-      "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md",
-      "compilation_status": "ingested"
-    },
-    "https://aclanthology.org/2026.realm-1.5/": {
-      "compilation_status": "ingested",
-      "fetched_at": "2026-11-29T22:11:55.606111+00:00",
-      "path": "raw/research/2026-10-29-do-context-files-help-coding-agents-a-two-agent-ablation-study-on-real-repositor.md",
-      "source": "research:agents-md-design",
-      "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
-      "url": "https://aclanthology.org/2026.realm-1.5/"
-    },
-    "https://arxiv.org/html/2611.02383": {
-      "compilation_status": "ingested",
-      "fetched_at": "2026-11-29T22:11:56.411143+00:00",
-      "path": "raw/research/2026-01-31-toward-an-evidence-based-template-for-agent-instruction-files-an-empirical-study.md",
-      "source": "research:agents-md-design",
-      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
-      "url": "https://arxiv.org/html/2611.02383"
     }
   }
 }
