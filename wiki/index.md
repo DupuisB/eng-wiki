@@ -93,6 +93,7 @@ Start with the **7 Domain Synthesis Guides** below for overarching mental models
 - [x86 Memory Barriers, Atomics, and Lock Contention](concepts/x86-memory-barriers-and-cache-coherency.md): Java vs. C++11 `volatile`, `lock addl`/`cmpxchg` MESI bouncing, fair vs. unfair `ReentrantLock`, and `glibc` `random()` futexes.
 
 ## Playbooks
+- [Agent-Maintained Wikis and Human-Facing Documentation](playbooks/agent-maintained-wikis-and-human-docs.md): Three-layer `llm-wiki` compilation, AST/DAG repo wiki generation (`RepoAgent`/`CodeWiki`/`DeepWiki`), AI PR drift (63.2%), and `llms.txt`/Markdown content negotiation.
 - [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md): `Claude Code` hygiene, shadow-verified Python/FDB-to-Rust/PG migrations, Bun AOT, TypeScript vs. `nbdev`, SDD, and `~/vault`.
 - [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md): Anti-slop `SKILL.md` prompting (`impeccable`, `ui-ux-pro-max`, `web-design-guidelines`), `shadcn/ui` Registry+MCP, disk-backed `playwright-cli` vs. `playwright-mcp`, and WebMCP boundaries.
 - [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md): Ramp `Inspect`, Amp 21-person operations, voice homogenization, prompt-pruning collapse, and photojournalistic provenance.

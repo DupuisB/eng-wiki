@@ -1564,6 +1564,14 @@
       "title": "3D-GPT: Procedural 3D Modeling with Large Language Models",
       "url": "https://arxiv.org/html/2310.12945"
     },
+    "https://arxiv.org/html/2402.16667v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:33.423939+00:00",
+      "path": "raw/research/2016-05-03-repoagent-an-llm-powered-open-source-framework-for-repository-level-code-documen.md",
+      "source": "research:agent-wiki-docs",
+      "title": "RepoAgent: An LLM-Powered Open-Source Framework for Repository-level Code Documentation Generation",
+      "url": "https://arxiv.org/html/2402.16667v1"
+    },
     "https://arxiv.org/html/2404.17672": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:02:59.418228+00:00",
@@ -1644,6 +1652,14 @@
       "title": "How Well Do LLMs Imitate Human Writing Style? Thanks: The paper is accepted for publication at IEEE UEMCON 2025. More at https://github.com/rajeshjnu2006/writing-style-uemcon2025",
       "url": "https://arxiv.org/html/2509.24930v1"
     },
+    "https://arxiv.org/html/2510.24428v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:32.152891+00:00",
+      "path": "raw/research/2025-05-14-codewiki-automated-repository-level-documentation-at-scale.md",
+      "source": "research:agent-wiki-docs",
+      "title": "CodeWiki: Automated Repository-Level Documentation at Scale",
+      "url": "https://arxiv.org/html/2510.24428v1"
+    },
     "https://arxiv.org/html/2511.08195": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:02:43.566798+00:00",
@@ -1684,6 +1700,14 @@
       "title": "Token Reduction Is Not Cost Reduction: An Empirical Study of End-to-End Efficiency in API-Based Coding Agents",
       "url": "https://arxiv.org/html/2607.12161"
     },
+    "https://arxiv.org/html/2610.27381v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:29.279341+00:00",
+      "path": "raw/research/2026-01-31-documentation-drift-in-ai-generated-pull-requests.md",
+      "source": "research:agent-wiki-docs",
+      "title": "Documentation Drift in AI-Generated Pull Requests",
+      "url": "https://arxiv.org/html/2610.27381v1"
+    },
     "https://arxiv.org/html/2611.02383": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T22:11:56.411143+00:00",
@@ -1720,6 +1744,14 @@
       "compilation_status": "ingested",
       "path": "raw/research/2025-11-25-using-claude-md-files-customizing-claude-code-for-your-codebase.md"
     },
+    "https://cognition.ai/blog/deepwiki": {
+      "filtered_at": "2026-11-30T22:59:46.432641+00:00",
+      "reason": "min_words:102<400",
+      "source": "research:agent-wiki-docs",
+      "status": "skipped_filter",
+      "title": "DeepWiki: AI docs for any repo",
+      "url": "https://cognition.ai/blog/deepwiki"
+    },
     "https://developers.figma.com/docs/code-connect/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T16:25:45.833158+00:00",
@@ -1755,6 +1787,22 @@
     "https://developers.openai.com/codex/guides/agents-md": {
       "compilation_status": "ingested",
       "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md"
+    },
+    "https://diataxis.fr/": {
+      "filtered_at": "2026-11-30T22:59:33.728651+00:00",
+      "reason": "min_words:350<400",
+      "source": "research:agent-wiki-docs",
+      "status": "skipped_filter",
+      "title": "Di\u00e1taxis\u00b6",
+      "url": "https://diataxis.fr/"
+    },
+    "https://docs.devin.ai/work-with-devin/deepwiki": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:46.711803+00:00",
+      "path": "raw/research/2026-11-13-deepwiki-repository-wikis.md",
+      "source": "research:agent-wiki-docs",
+      "title": "DeepWiki repository wikis",
+      "url": "https://docs.devin.ai/work-with-devin/deepwiki"
     },
     "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing": {
       "compilation_status": "ingested",
@@ -3808,6 +3856,14 @@
       "compilation_status": "ingested",
       "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md"
     },
+    "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:29.113805+00:00",
+      "path": "raw/research/2026-10-16-llm-wiki.md",
+      "source": "research:agent-wiki-docs",
+      "title": "llm-wiki",
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+    },
     "https://github.com/blader/humanizer": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:11.905533+00:00",
@@ -4264,6 +4320,14 @@
       "title": "Breaking the Agent\u2019s Egress Gate: Lessons from the Muse Sentinel Bypass",
       "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-meta-muse-sentinel-bypass-agent-egress-202/"
     },
+    "https://llmstxt.org/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:33.576749+00:00",
+      "path": "raw/research/2024-09-03-the-llms-txt-file-v2-1.md",
+      "source": "research:agent-wiki-docs",
+      "title": "The /llms.txt file, v2.1",
+      "url": "https://llmstxt.org/"
+    },
     "https://lucumr.pocoo.org/2025/8/18/code-mcps/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:10.763945+00:00",
@@ -4619,6 +4683,14 @@
       "source": "research:ux-ui",
       "title": "AI-powered prototyping with design systems",
       "url": "https://vercel.com/blog/ai-powered-prototyping-with-design-systems"
+    },
+    "https://vercel.com/blog/making-agent-friendly-pages-with-content-negotiation": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:59:46.270351+00:00",
+      "path": "raw/research/2026-02-03-making-agent-friendly-pages-with-content-negotiation.md",
+      "source": "research:agent-wiki-docs",
+      "title": "Making agent-friendly pages with content negotiation",
+      "url": "https://vercel.com/blog/making-agent-friendly-pages-with-content-negotiation"
     },
     "https://vercel.com/blog/state-of-agent-skills": {
       "compilation_status": "ingested",

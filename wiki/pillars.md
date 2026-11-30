@@ -67,7 +67,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Gaps to hunt**: Prompt-cache hit-rate engineering across long-horizon multi-agent runs and dynamic model-routing policies.
 
 ### 9. Repo structure for agent-assisted engineering — **Partial**
-- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](playbooks/repository-context-files-agents-md.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
+- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Designing Repository Context Files (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`)](playbooks/repository-context-files-agents-md.md), [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](playbooks/ci-test-impact-and-synthetics.md), [Docs-as-Code Linting and Code-First Design Systems](playbooks/docs-as-code-and-design-systems.md), [Agent-Maintained Wikis and Human-Facing Documentation](playbooks/agent-maintained-wikis-and-human-docs.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md).
 - **Gaps to hunt**: Monorepo vs. polyrepo agent navigation benchmarks and module-boundary conventions that cut search turns.
 
 ### 10. Deterministic verification loops & closing the feedback loop — **Strong**
