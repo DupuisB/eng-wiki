@@ -110,11 +110,17 @@ uv run python scripts/fetch_url.py --tag <slug> <url_1> <url_2> ...
 
 ### 2. RESEARCH (Scout → Archive → Compile)
 
-Ask an agent *"Research \<topic\>"* (or *"Close the gap in Pillar N"*). Using `.agents/skills/research/SKILL.md`, it will scout 5–10 high-signal primary sources, archive them verbatim into `raw/research/` via `scripts/fetch_url.py`, run `ingest` into `wiki/`, update `wiki/pillars.md` and `wiki/guides/` links, run checks, and commit/push.
+Ask an agent *"Research \<topic\>"* (or *"Close the gap in Pillar N"*). The research skill archives and compiles a tagged batch on a research branch. It runs the checks, verifies claims against the archives, and prepares the branch for PR review. GitHub Pages publishes from `main` after review.
 
 ### 3. INGEST (Compile `raw/` → `wiki/`)
 
-After running `fetch_sources.py`, ask an agent to *"Run ingest"*. Using `.agents/skills/ingest/SKILL.md`, it triages `"pending"` entries in `state.json`, updates existing `wiki/concepts/` or `wiki/playbooks/` pages (or creates new atomic pages `<= 260` lines), preserves disagreements in `## Tensions & Trade-offs`, and updates `state.json`, `wiki/index.md`, and `wiki/log.md`.
+After running `fetch_sources.py`, ask an agent to *"Run ingest"*. The ingest skill lists pending archives, compiles reference pages, links new pages from a guide, and validates the wiki before updating the ledger.
+
+```bash
+uv run python scripts/wiki_queue.py queue
+uv run python scripts/wiki_queue.py search "context engineering"
+uv run python scripts/wiki_queue.py search --pillar 6
+```
 
 ### 4. LINT & Audit (`lint_wiki.py` + `wiki-audit`)
 
