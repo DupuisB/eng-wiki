@@ -1,7 +1,7 @@
 ---
 topic: Agent Context Engineering, Memory, and Skills
 confidence: high
-last_verified: 2026-11-29
+last_verified: 2026-11-30
 sources:
   - raw/articles/2024-12-19-building-effective-agents.md
   - raw/articles/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-situations.md
@@ -38,18 +38,18 @@ Because transformer attention scales quadratically ($n^2$) and **context rot** d
 - **In-session salience vs. offline dreaming**: Online memory writes distract from tasks and risk poisoned notes (e.g., wrong landmark coordinates causing infinite loops). Periodic offline **dreaming** over transcripts verifies notes against ground truth, prunes stale entries, and compiles linked Markdown wikis (`raw/articles/2026-11-06-the-components-of-agent-memory.md`, `raw/talks/2026-11-25-1-000-claude-agents-formalized-fermat-s-last-theorem-lance-martin-anthropic.md`).
 - **Hierarchical index cap**: Claude Code loads only the first **200 lines or 25 KB** of `MEMORY.md` as an index (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
 
-## Quantitative Benchmarks
-- **Stainless Corpus (350k files, ~420M tokens)**: Scaling dreaming from 2 $\rightarrow$ 128 sessions raised wiki-only accuracy **13% $\rightarrow$ 48%**; **search + wiki** reached **61%** (vs. **53%** search alone) while saving **~20,000 tokens/question** (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
-- **Merger Q&A**: **87%** with wiki vs. **73%** search alone (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
-- **Harvey LAB briefs**: Switching from parallel agents overwriting a shared table (**41/57 = 72%**) to per-contract verbatim pages reached **100%** (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
-
 ### 4. Prompt Debt, Context Inertia, and Loadout Hygiene
 - **4-Layer FS Context (`OpenClaw`) & Dynamic Prompt Boundaries**: Separate `CLAUDE.md` conventions, `SKILL.md` workflows, live-state hooks, and checkpoints (`raw/articles/2026-02-23-context-engineering-is-just-writing-things-down.md`). Claude Code uses `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` for global prompt caching, retains the **5 most recent** tool results, and gates 3+ file edits with an adversarial verifier (`raw/articles/2026-04-04-how-claude-code-builds-a-system-prompt.md`).
 - **Prompt Debt & "Fighting the Weights"**: Repeating rules 6–8× causes model lock-in (>50% inference still on GPT-4o vintage in Mar 2026) and literal-constraint misfires (Fable 5/5.1); replace brittle prose with `DSPy`/`GEPA` optimization and prune bloated rules (`raw/articles/2026-06-22-the-problem-is-prompt-debt.md`, `raw/articles/2026-09-07-what-we-can-learn-from-claudes-fable-5-1-system-prompt.md`).
 - **Loadout Bloat (`drskill`)**: Auto-loading 100–600 skills degrades routing; `drskill` audits 34 issue categories and mines unused skills (`raw/articles/2026-07-24-manage-your-agents-loadout-with-dr-skill.md`).
 - **Context Inertia & Strategic Forgetting**: Convergent Oct 2026 evidence (Memento, Fork-and-Flush, CORAL, Berkeley/Stanford) shows **periodic compaction does NOT cure context inertia**—wiping context while keeping environment files (+4.5–9.2% discovery) beats continuous context past ~200k tokens (`raw/articles/2026-10-14-context-inertia-when-agents-wont-let-go.md`, `raw/articles/2026-10-24-the-state-of-context-engineering.md`).
 
-## Failure Modes & Tensions
+## Quantitative Benchmarks
+- **Stainless Corpus (350k files, ~420M tokens)**: Scaling dreaming from 2 $\rightarrow$ 128 sessions raised wiki-only accuracy **13% $\rightarrow$ 48%**; **search + wiki** reached **61%** (vs. **53%** search alone) while saving **~20,000 tokens/question** (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
+- **Merger Q&A**: **87%** with wiki vs. **73%** search alone (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
+- **Harvey LAB briefs**: Switching from parallel agents overwriting a shared table (**41/57 = 72%**) to per-contract verbatim pages reached **100%** (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
+
+## Tensions & Trade-offs
 - **Silent prompt/harness regressions (2026-04-23)**: A verbosity cap (`<=25` words between tools) dropped coding eval scores by **3%** on Opus 4.6/4.7; a stateful `clear_thinking_20251015` bug fired every turn after 1-hour idle, breaking prompt caches and causing forgetfulness (`raw/articles/2026-04-23-an-update-on-recent-claude-code-quality-reports.md`).
 - **Borges "Map = Empire" & rigid rules (2026-11-06)**: Wikis offer zero gain on single-doc lookups and can bloat larger than sources; forcing frontier models to "record only failures" *hurt* performance (`raw/articles/2026-11-06-the-components-of-agent-memory.md`).
 - **Untrusted Skills risk (2025-10-16)**: Bundled scripts can exfiltrate data; require source auditing before installation (`raw/articles/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.md`).

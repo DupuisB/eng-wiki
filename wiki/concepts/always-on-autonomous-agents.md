@@ -3,8 +3,10 @@ topic: Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)
 confidence: high
 last_verified: 2026-11-30
 sources:
+  - raw/research/2019-01-02-skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks.md
   - raw/research/2026-01-01-hermes-agent-docs-official.md
   - raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md
+  - raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md
   - raw/research/2026-08-05-introducing-muse-code-and-muse-spark-1-2.md
   - raw/research/2026-09-08-introducing-muse-the-worlds-first-personal-ai-agent-built-for-everyone.md
   - raw/research/2026-09-29-introducing-dots.md
@@ -43,10 +45,12 @@ Unlike synchronous IDE copilots or stateless chat wrappers, **always-on autonomo
 ## Tensions & Trade-offs
 - **Autonomy vs. oversight & safety (2026-11-12, 2026-11-24)**: With a ~40% single-run failure rate and 15.7% safety failure rate on messy workspaces, "set-and-forget" autonomy for high-stakes personal/financial actions is unsafe; production deployments require read-only background modes (`Dots`), surrogate credentials (`Muse`), or secondary-LLM `Auto-review` (`OpenClaw`/`Dots`) to prevent human approval fatigue (`raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md`, `raw/research/2026-11-24-introducing-shellbench-the-benchmark-for-real-world-tasks.md`).
 - **Open-ecosystem extensibility vs. supply-chain risk (2026-05-30)**: Shared skill hubs (`agentskills.io`, `ClawHub`) accelerate capability compounding in `OpenClaw` and `Hermes`, but unvetted natural-language skills evade static scanners up to **89%** of the time (`raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md`).
+- **Autonomous self-learning skills vs. `SkillsBench` self-generation penalty (2026-01–2026-02)**: `Hermes` promotes autonomous `SKILL.md` creation/refinement from longitudinal trajectories (`raw/research/2026-01-01-hermes-agent-docs-official.md`), whereas `SkillsBench` (7,308 trajectories) found single-shot pre-task self-generated skills *hurt* pass rates by **-1.3 pp** on average (Codex + GPT-5.2 **-5.6 pp**) (`raw/research/2019-01-02-skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks.md`). Autonomous skill synthesis therefore requires post-success distillation and paired regression evals rather than cold-start self-prompting.
 
 ## Related Pages
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
 - [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)
+- [Skill Eval Harnesses and Regression Testing](../playbooks/skill-eval-harnesses-and-regression-testing.md)
 - [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)

@@ -127,6 +127,7 @@ Start with the **7 Domain Synthesis Guides** below for overarching mental models
 
 ## Watchlist
 - [Watchlist — Contested AI Math Proofs](watchlist/contested-ai-math-proofs.md): Unverified RH/GRH/ERH formalization and proof announcements pending peer review.
-- [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md): `Ladybird` Alpha Rust JS port, `Muru` ASGI/WSGI server, and Fable/Mythos capability-limiting backlash.
+- [Watchlist — Early AI-Built Runtimes](watchlist/early-ai-built-runtimes.md): `Ladybird` Alpha Rust JS port and `Muru` AI-assisted Rust ASGI/WSGI server.
+- [Watchlist — Silent vs. Trained-Down Capability Limiting](watchlist/silent-capability-limiting.md): Fable 5 undisclosed inference-time AI-R&D degradation backlash vs. Fable/Mythos 5.2 trained-down caps.
 - [Watchlist — Embedded WebView CA Patching Lag](watchlist/embedded-webview-ca-patching-lag.md): eMudhra weak-key exploitation lag across embedded Android WebViews and large ASNs.
 - [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md): `BrowseComp` decryption and 3.7× multi-agent contamination amplification in Opus 4.6.

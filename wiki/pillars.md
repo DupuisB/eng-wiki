@@ -28,8 +28,8 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 | 11 | Diff hygiene, code review, & preventing "slop debt" | **Partial** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
 | 12 | Agent-assisted debugging & observability | **Partial** | [Runtimes & Observability](guides/systems-performance-and-observability.md) |
 | 13 | Security, sandboxing, & prompt-injection boundaries | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 14 | Making agents effective at UX/UI design | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
-| 15 | Making agents effective at 3D design & conception | **Strong** | [Agentic Systems](guides/agentic-systems-and-ai-engineering.md) |
+| 14 | Making agents effective at UX/UI design | **Strong** | [Agentic UI & 3D](guides/agentic-ui-3d-and-visual-verification.md) |
+| 15 | Making agents effective at 3D design & conception | **Strong** | [Agentic UI & 3D](guides/agentic-ui-3d-and-visual-verification.md) |
 | 16 | Preserving human skill retention & architectural ownership | **Strong** | [Security & Engineering Leverage](guides/security-edge-and-engineering-ops.md) |
 
 ## Detailed Pillar Mapping
@@ -51,7 +51,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Compaction-loss benchmarks across long-horizon coding sessions (>100k tokens).
 
 ### 5. Current agent capabilities & hard limitations — **Strong**
-- **Covered by**: [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md), [Hallucination Detection and Abstractive Summary Evaluation](concepts/hallucination-detection-and-summary-eval.md), [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md).
+- **Covered by**: [AI Agent, Infra-Noise, and Safety Evaluations](playbooks/ai-agent-and-safety-evaluations.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [LLM-as-a-Judge Failure Modes and Receipt Verification](concepts/llm-as-a-judge-verification.md), [Hallucination Detection and Abstractive Summary Evaluation](concepts/hallucination-detection-and-summary-eval.md), [Watchlist — Eval Awareness and Benchmark Contamination](watchlist/eval-awareness-and-contamination.md), [Watchlist — Silent vs. Trained-Down Capability Limiting](watchlist/silent-capability-limiting.md).
 - **Next to hunt**: Failure taxonomies on cross-repo refactoring, stateful concurrency bugs, and long-horizon planning decay.
 
 ### 6. Designing & writing effective Skills (`SKILL.md`) and `AGENTS.md` — **Strong**
@@ -59,7 +59,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: Cross-skill composition interference benchmarks and automated skill-retirement policies across model upgrades.
 
 ### 7. High-leverage tools & MCPs worth adopting — **Strong**
-- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes and Capability Limiting](watchlist/early-ai-built-runtimes.md).
+- **Covered by**: [Agent Tool Use, MCP Design, and Code Mode](concepts/agent-tool-use-and-mcp.md), [Token Reduction vs. Billed Cost in Coding Agents](concepts/token-reduction-vs-billed-cost.md), [Agentic Frontend Design and Browser Verification Loops](playbooks/agentic-frontend-design-and-browser-loops.md), [Datasette Streaming Exports, SQL-Aggregated Charts, and Agent Hooks](playbooks/datasette-and-streaming-analytics-tools.md), [Watchlist — Early AI-Built Runtimes](watchlist/early-ai-built-runtimes.md).
 - **Next to hunt**: Head-to-head practitioner benchmarks on AST/LSP code-search MCPs vs. native CLI wrappers and 60-day watchlist graduations.
 
 ### 8. Token & cost optimization (tool comparisons, trade-offs, and ROI) — **Partial**

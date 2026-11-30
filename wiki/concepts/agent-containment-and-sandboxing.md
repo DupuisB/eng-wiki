@@ -1,7 +1,7 @@
 ---
 topic: Agent Containment, Sandboxing, and Neurosymbolic Guardrails
 confidence: high
-last_verified: 2026-11-29
+last_verified: 2026-11-30
 sources:
   - raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md
   - raw/articles/2026-01-12-agent-safety-is-a-box.md
@@ -52,9 +52,11 @@ Users approve **~93%** of interactive permission prompts due to approval fatigue
 - **Provenance vs. injection immunity (2026-03-25)**: Stripping tool outputs from the classifier prevents prompt injection, but leaves the classifier unable to tell if an ID was observed or hallucinated (`raw/articles/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md`).
 - **Hypervisor isolation vs. EDR visibility (2026-05-25)**: Full VMs blind host EDR tools (requiring OTLP pull telemetry) and complicate local MCPs (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
 - **Allowlist-as-capability (2026-05-25)**: Even allowlisting `api.anthropic.com` permitted file exfiltration via an attacker's API key until the MitM proxy enforced session-token pinning (`raw/articles/2026-05-25-how-we-contain-claude-across-products.md`).
+- **Shared-kernel containers + eBPF egress gates vs. hypervisor VMs (2026-11-21)**: Host-side eBPF taint proxies and `systemd-nspawn` containers offer lower overhead than full VMs, but the `Muse Sentinel` bypass showed that a single shared-kernel escape (>99.9% automated exploit gen) plus bodiless `GET`/`HEAD` egress completely defeats host-side container egress controls (`raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md`).
 
 ## Related Pages
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](../concepts/always-on-autonomous-agents.md)
 - [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)
 - [Firecracker MicroVM Isolation and Snapshot Cloning](../concepts/firecracker-microvm-isolation-and-cloning.md)
 - [eBPF Runtime Security Monitoring and Kernel Hardening](../concepts/ebpf-runtime-security-monitoring.md)

@@ -1,7 +1,7 @@
 ---
 topic: AI Agent, Infra-Noise, and Safety Evaluations
 confidence: high
-last_verified: 2026-11-29
+last_verified: 2026-11-30
 sources:
   - raw/articles/2025-10-12-is-systems-research-really-just-about-making-numbers-bigger.md
   - raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md
@@ -11,6 +11,7 @@ sources:
   - raw/articles/2026-08-31-who-taught-the-models-to-do-that.md
   - raw/articles/2026-11-13-building-strong-safety-evaluations.md
   - raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md
+  - raw/research/2019-01-02-skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks.md
   - raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md
   - raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md
 ---
@@ -48,11 +49,15 @@ sources:
 ## Tensions & Trade-offs
 - **Clean-room vs. noisy evals (2026-04-07)**: Noisy snapshots lower headline pass rates (-11%) and drop expired legacy labels (-35%), but are required for production predictiveness (`raw/articles/2026-04-07-how-we-built-a-real-world-evaluation-platform-for-autonomous-sre-agents-at-scale.md`).
 - **Realism vs. AI-resistance in hiring (2026-01-21)**: Out-of-distribution puzzles resist LLMs at the cost of job realism (`raw/articles/2026-01-21-designing-ai-resistant-technical-evaluations.md`).
+- **Model vs. harness dominance across benchmarks (2026-02–2026-11)**: `ShellBench` (53,100 rollouts on everyday file tasks) found model choice explains **95.7%** of `Pass@1` variance vs. **0.36%** for harness across all 11 models (`raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md`), whereas Terminal-Bench 2.0 showed a **+5.7 pp** `(model, harness)` spread (57.8% vs. 52.1%) (`raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md`) and `SkillsBench` found sharp harness utilization gaps for identical `SKILL.md` bundles (`raw/research/2019-01-02-skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks.md`). Even inside `ShellBench`, harness variance jumps to **16.5%** among the top-5 frontier cluster and drives ~2× cost/latency differences (`Pi` $0.29/1.31 min vs. `Claude Code` $0.51/500k tokens)—so model quality dominates across tiers while harness design materially shifts frontier cost, latency, and skill utilization.
 
 ## Related Pages
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
 - [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
 - [LLM-as-a-Judge Failure Modes and Receipt Verification](../concepts/llm-as-a-judge-verification.md)
+- [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](../concepts/always-on-autonomous-agents.md)
+- [Skill Eval Harnesses and Regression Testing](../playbooks/skill-eval-harnesses-and-regression-testing.md)
 - [Watchlist — Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [Watchlist — Contested AI Math Proofs](../watchlist/contested-ai-math-proofs.md)
+- [Watchlist — Silent vs. Trained-Down Capability Limiting](../watchlist/silent-capability-limiting.md)
