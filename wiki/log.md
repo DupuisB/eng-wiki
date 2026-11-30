@@ -75,3 +75,8 @@
 - Archived 6 primary sources (`prose-style`): `Wikipedia:Signs of AI writing`, `arXiv:2509.24930` (style imitation vs. perplexity separability), `arXiv:2409.14509` (LAMP corpus & 7-category edit taxonomy), `blader/humanizer`, `dteirney/vale-agent-prose`, and `sophiebits.com` ("no lossless transformations").
 - Created `wiki/concepts/ai-prose-tells-and-style-transfer.md` and `wiki/playbooks/humanizing-agent-prose-and-style-guides.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 6 sources `"ingested"` in `state.json`.
+
+## 2026-11-30 — RESEARCH: Always-On Autonomous Agents (`OpenClaw`, `Hermes`, `Dots`, `Muse`) (10 sources)
+- Archived 10 primary sources (`autonomous-agents`): `arXiv:2603.27517` (OpenClaw 470-advisory taxonomy), `arXiv:2606.00925` (`SkillVetBench` / `ClawHavoc`), `arXiv:2611.32946` + `openclaw.ai/blog/shellbench` (`ShellBench`, 53,100 rollouts), `developers.openai.com` (`OpenClaw Enterprise`), `openai.com/index/introducing-dots/`, `hermes-agent.nousresearch.com/docs`, `research.meta.ai` (`Muse Code` + `Muse Spark 1.2`), `about.fb.com` (`Muse`), and `labs.cloudsecurityalliance.org` (`Muse Sentinel` bypass).
+- Created `wiki/concepts/always-on-autonomous-agents.md` and updated `wiki/concepts/agent-containment-and-sandboxing.md`, `wiki/playbooks/ai-agent-and-safety-evaluations.md`, `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 10 sources `"ingested"` in `state.json`.

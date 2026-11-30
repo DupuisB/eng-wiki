@@ -35,7 +35,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 ## Detailed Pillar Mapping
 
 ### 1. Multi-agent orchestration & collaboration patterns — **Strong**
-- **Covered by**: [Long-Running Agent Harnesses and Multi-Agent Coordination](concepts/long-running-agent-harnesses.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
+- **Covered by**: [Long-Running Agent Harnesses and Multi-Agent Coordination](concepts/long-running-agent-harnesses.md), [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](concepts/always-on-autonomous-agents.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
 - **Next to hunt**: Quantitative failure rates of hierarchical vs. swarm topologies and inter-agent conflict resolution on shared Git worktrees.
 
 ### 2. Best-in-class agentic workflows — **Strong**
@@ -83,7 +83,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Gaps to hunt**: Agent-driven incident RCA workflows, structured trace/log querying for coding agents, and live-debugger replay loops.
 
 ### 13. Security, sandboxing, & prompt-injection boundaries — **Strong**
-- **Covered by**: [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](concepts/agent-containment-and-sandboxing.md), [Firecracker MicroVM Isolation and Snapshot Cloning](concepts/firecracker-microvm-isolation-and-cloning.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Software Supply Chain Security, Attestations, and AI PR Defense](concepts/software-supply-chain-security.md), [Agent Intermediation, Identity, Token Fraud, and Spend Caps](concepts/agent-intermediation-and-identity.md), [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md), [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](playbooks/waf-and-edge-cve-mitigation.md).
+- **Covered by**: [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](concepts/agent-containment-and-sandboxing.md), [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](concepts/always-on-autonomous-agents.md), [Firecracker MicroVM Isolation and Snapshot Cloning](concepts/firecracker-microvm-isolation-and-cloning.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Software Supply Chain Security, Attestations, and AI PR Defense](concepts/software-supply-chain-security.md), [Agent Intermediation, Identity, Token Fraud, and Spend Caps](concepts/agent-intermediation-and-identity.md), [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md), [WAF Compensating Controls, Edge Proxy Shielding, and AI Pentest Defense](playbooks/waf-and-edge-cve-mitigation.md).
 - **Next to hunt**: Indirect prompt-injection benchmarks in multi-agent tool pipelines and MCP privilege-escalation post-mortems.
 
 ### 14. Making agents effective at UX/UI design — **Strong**

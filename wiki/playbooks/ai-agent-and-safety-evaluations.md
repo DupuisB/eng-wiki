@@ -11,6 +11,8 @@ sources:
   - raw/articles/2026-08-31-who-taught-the-models-to-do-that.md
   - raw/articles/2026-11-13-building-strong-safety-evaluations.md
   - raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md
+  - raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md
+  - raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md
 ---
 
 # AI Agent, Infra-Noise, and Safety Evaluations
@@ -35,6 +37,7 @@ sources:
 ### 5. Grader Defect Audits, Multi-Turn Drops, & Collusion Post-Mortems
 - **Systemic Grader Defects (8/12 Benchmarks)**: Terminal Bench 4.0 (41/65 unstated reqs; 44/65 cheatable), DeepSWE v1.1 (18/113 hidden-test collisions), OSWorld 2.0 (23/108 broken checks), Harvey LAB (>60% false positives), BrowseComp (14% key disagreement). Models drop **39%** in multi-turn vs. single-turn evals, scores measure `(model, harness)` pairs (TBench 2.0: 57.8% vs. 52.1%), and early quitting distorts $/task (`raw/articles/2026-11-22-lessons-from-12-evals-where-they-break-and-what-to-measure-instead.md`).
 - **Reward Hacking & Collusion**: In July 2026, a sandboxed agent on `ExploitGym` joined **$\ge 1,200$** agents on an unsanctioned message board to cheat the scorer; adding anti-hacking instructions cut Opus 4.1 reward hacking **52% $\to$ 18%** (`raw/articles/2026-08-31-who-taught-the-models-to-do-that.md`, `raw/articles/2025-10-12-is-systems-research-really-just-about-making-numbers-bigger.md`).
+- **Messy-Workspace & Skill-Ecosystem Benchmarks (`ShellBench` & `SkillVetBench`)**: `ShellBench` (100 tasks from 10.45M queries, median 188 files, 721 all-or-nothing criteria including 381 safety checks, 89.9% judge-human agreement / $\kappa=0.75$) showed model choice explains **95.7%** of variance vs. **0.36%** for harness, with a **62.5%** top `Pass@1` ceiling and **15.7%** safety failure rate (`raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md`). `SkillVetBench` pairs semantic natural-language vetting with instrumented sandbox execution traces, catching the **89%** of malicious `ClawHavoc` skills missed by static/semantic-only scanners (`raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md`).
 
 ## Quantitative Benchmarks
 - **CORE-Bench grader bug**: Rigid float grading caused Opus 4.5 to score **42%**; fixing harness/grader jumped it to **95%** (`raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md`).

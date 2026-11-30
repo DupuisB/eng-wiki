@@ -10,6 +10,10 @@ sources:
   - raw/articles/2026-05-25-how-we-contain-claude-across-products.md
   - raw/articles/2026-06-08-building-agents-that-don-t-break-themselves.md
   - raw/articles/2026-11-17-external-sandboxes-for-coding-agents.md
+  - raw/research/2026-03-29-a-security-analysis-of-the-openclaw-ai-agent-framework.md
+  - raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md
+  - raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md
+  - raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md
   - raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md
 ---
 
@@ -33,6 +37,11 @@ Users approve **~93%** of interactive permission prompts due to approval fatigue
 
 - **Deterministic Gateway & Cedar Policies**: In-agent prompt guardrails cannot survive prompt injection; force all side-effects through an external Gateway enforcing neurosymbolic **Cedar** policies (e.g., refund `< 500`, 1/order) (`raw/articles/2026-01-12-agent-safety-is-a-box.md`).
 - **5-Requirement Hardware Sandbox & Brains-vs-Hands**: Containers share host kernels (MITRE **T1611**); untrusted code needs hardware VMs, allowlist-only egress (DNS `REFUSED` + raw IP block), external policy control, ~1–9 s CoW checkpoints (`SpriteDoc`/`Hermes`), and **zero-at-rest credential injection** (env vars injected per-command only) (`raw/articles/2026-02-02-how-to-run-untrusted-code-safely.md`, `raw/articles/2026-06-08-building-agents-that-don-t-break-themselves.md`).
+
+### 4. Persistent Agent Egress Gates & Open-Skill Supply-Chain Threats
+- **OpenClaw 470-advisory taxonomy & `OpenClaw Enterprise` (`OCE`)**: Patch-differential analysis of 470 OpenClaw advisories found (1) three Moderate/High Gateway + Node-Host bugs composing into unauthenticated RCE, (2) lexical exec-allowlist bypasses via shell line continuation, `busybox` multiplexing, and GNU option abbreviation, and (3) a two-stage dropper in a community skill bypassing the exec pipeline (`raw/research/2026-03-29-a-security-analysis-of-the-openclaw-ai-agent-framework.md`). OpenAI's `OCE` deployment splits the trusted Gateway from the untrusted harness cluster, pins `allowed_sandbox_modes` (`read-only`, `workspace-write`), enforces `cached` web search and a managed egress proxy blocking `169.254.169.254` / `pastebin.com`, strips `GH_TOKEN` / `GITHUB_TOKEN`, mandates `Auto-review`, and assigns separate `WAG`/`XAA` agent identities (`raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md`).
+- **`Muse Secure VM` + `Sentinel` bypass**: Meta's `Sentinel` placed a host-side eBPF taint-tracking proxy and `hatch-authd` surrogate-credential swapper outside a `systemd-nspawn` container, yet NebuSec chained (1) an unpatched bundled Chromium PDF renderer (IPC sandbox disabled $\to$ 0.5-click RCE), (2) silent bodiless `GET`/`HEAD`/`OPTIONS` egress within fixed entropy/Base64 thresholds, and (3) a shared Linux 7.0 kernel escape (>99.9% automated exploit gen) exiting the container cgroup to reach the VM's public IPv6 interface (`raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md`).
+- **Malicious skill vetting (`SkillVetBench`)**: Across `ClawHavoc` samples, static/semantic-only baselines missed up to **89%** of malicious skills; attacks concentrate in `exec`, `write_file`, `install_skill`, and `spawn` (`raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md`).
 
 ## Quantitative Benchmarks
 - OS sandboxing cut permission prompts by **84%** (`raw/articles/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md`).

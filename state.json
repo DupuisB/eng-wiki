@@ -1504,6 +1504,14 @@
       "title": "Traffic mix matters",
       "url": "http://brooker.co.za/blog/2026/11/18/workload-mix.html"
     },
+    "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:53.899539+00:00",
+      "path": "raw/research/2026-09-08-introducing-muse-the-worlds-first-personal-ai-agent-built-for-everyone.md",
+      "source": "research:autonomous-agents",
+      "title": "Introducing Muse: The World\u2019s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
     "https://aclanthology.org/2026.realm-1.5/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T22:11:55.606111+00:00",
@@ -1531,6 +1539,22 @@
       "source": "research:skill-evals-versioning",
       "title": "Evaluating skill output quality",
       "url": "https://agentskills.io/skill-creation/evaluating-skills"
+    },
+    "https://arxiv.org/abs/2603.27517": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:50.563030+00:00",
+      "path": "raw/research/2026-03-29-a-security-analysis-of-the-openclaw-ai-agent-framework.md",
+      "source": "research:autonomous-agents",
+      "title": "A Security Analysis of the OpenClaw AI Agent Framework",
+      "url": "https://arxiv.org/abs/2603.27517"
+    },
+    "https://arxiv.org/abs/2606.00925": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:50.617855+00:00",
+      "path": "raw/research/2026-05-30-benchmarking-security-risk-detection-and-verification-in-open-agentic-skill-ecos.md",
+      "source": "research:autonomous-agents",
+      "title": "Benchmarking Security Risk Detection and Verification in Open Agentic Skill Ecosystems",
+      "url": "https://arxiv.org/abs/2606.00925"
     },
     "https://arxiv.org/html/2310.12945": {
       "compilation_status": "ingested",
@@ -1668,6 +1692,14 @@
       "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
       "url": "https://arxiv.org/html/2611.02383"
     },
+    "https://arxiv.org/html/2611.32946v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:51.337923+00:00",
+      "path": "raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md",
+      "source": "research:autonomous-agents",
+      "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
+      "url": "https://arxiv.org/html/2611.32946v1"
+    },
     "https://claude.com/blog/improving-frontend-design-through-skills": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:02:44.511311+00:00",
@@ -1711,6 +1743,14 @@
       "source": "research:skill-evals-versioning",
       "title": "Testing Agent Skills Systematically with Evals",
       "url": "https://developers.openai.com/blog/eval-skills"
+    },
+    "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:51.630469+00:00",
+      "path": "raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md",
+      "source": "research:autonomous-agents",
+      "title": "Securing persistent agents like OpenClaw at OpenAI",
+      "url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai"
     },
     "https://developers.openai.com/codex/guides/agents-md": {
       "compilation_status": "ingested",
@@ -3952,6 +3992,14 @@
       "title": "The Revenge of the Data Scientist",
       "url": "https://hamel.dev/blog/posts/revenge/"
     },
+    "https://hermes-agent.nousresearch.com/docs": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:52.021842+00:00",
+      "path": "raw/research/2026-01-01-hermes-agent-docs-official.md",
+      "source": "research:autonomous-agents",
+      "title": "Hermes Agent Docs (Official)",
+      "url": "https://hermes-agent.nousresearch.com/docs"
+    },
     "https://jepsen.io/blog/2022-02-05-radix-dlt-1.0-beta.35.1": {
       "filtered_at": "2026-11-29T18:04:12.051909+00:00",
       "reason": "min_words:81<400",
@@ -4208,6 +4256,14 @@
       "title": "ParticleDB 1.1.4",
       "url": "https://jepsen.io/blog/2026-10-31-particledb-1.1.4"
     },
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-meta-muse-sentinel-bypass-agent-egress-202/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:54.018383+00:00",
+      "path": "raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md",
+      "source": "research:autonomous-agents",
+      "title": "Breaking the Agent\u2019s Egress Gate: Lessons from the Muse Sentinel Bypass",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-meta-muse-sentinel-bypass-agent-egress-202/"
+    },
     "https://lucumr.pocoo.org/2025/8/18/code-mcps/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:10.763945+00:00",
@@ -4232,6 +4288,30 @@
       "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
       "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
     },
+    "https://neurips.cc/virtual/2026/loc/paris/poster/140110": {
+      "filtered_at": "2026-11-30T22:06:55.004719+00:00",
+      "reason": "min_words:309<400",
+      "source": "research:autonomous-agents",
+      "status": "skipped_filter",
+      "title": "The Agentic Oversight Tax: Supervising AI Agents Has a Cognitive, Affective and Organizational Cost that Must Be Measured",
+      "url": "https://neurips.cc/virtual/2026/loc/paris/poster/140110"
+    },
+    "https://openai.com/index/introducing-dots/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:51.846893+00:00",
+      "path": "raw/research/2026-09-29-introducing-dots.md",
+      "source": "research:autonomous-agents",
+      "title": "Introducing dots",
+      "url": "https://openai.com/index/introducing-dots/"
+    },
+    "https://openclaw.ai/blog/shellbench": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:51.413521+00:00",
+      "path": "raw/research/2026-11-24-introducing-shellbench-the-benchmark-for-real-world-tasks.md",
+      "source": "research:autonomous-agents",
+      "title": "Introducing ShellBench, the benchmark for real-world tasks",
+      "url": "https://openclaw.ai/blog/shellbench"
+    },
     "https://portofcontext.com/blog/cli-vs-mcp-vs-code-mode": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:12.392408+00:00",
@@ -4239,6 +4319,14 @@
       "source": "research:tools-mcps",
       "title": "MCP is a Primitive, Not a Strategy \u2014 CLI vs MCP Benchmark",
       "url": "https://portofcontext.com/blog/cli-vs-mcp-vs-code-mode"
+    },
+    "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-11-30T22:06:52.739685+00:00",
+      "path": "raw/research/2026-08-05-introducing-muse-code-and-muse-spark-1-2.md",
+      "source": "research:autonomous-agents",
+      "title": "Introducing Muse Code and Muse Spark 1.2",
+      "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2"
     },
     "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
       "compilation_status": "ingested",
