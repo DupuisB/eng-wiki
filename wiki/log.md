@@ -65,3 +65,8 @@
 - Archived 6 primary sources (`ux-vibe-coding`): `pbakaus/impeccable`, `nextlevelbuilder/ui-ux-pro-max-skill`, `vercel-labs/agent-skills`, `google-labs-code/design.md`, Figma MCP Server docs, and Figma Code Connect docs.
 - Created `wiki/concepts/design-md-and-figma-mcp-grounding.md` and updated `wiki/playbooks/agentic-frontend-design-and-browser-loops.md`, `wiki/guides/agentic-ui-3d-and-visual-verification.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 6 sources `"ingested"` in `state.json`.
+
+## 2026-11-30 — RESEARCH: `SKILL.md` Versioning, Eval Harnesses, & Regression Testing (8 sources)
+- Archived 8 primary sources (`skill-evals-versioning`): Anthropic `skill-creator`, OpenAI `eval-skills`, `agentskills.io` evaluation guide, `SkillsBench` (`arXiv:2602.12670`), Tessl 3-tier evals & CI/CD tile publishing, `vercel-labs/skills` (`skills-lock.json` v2), and Vercel `State of agent skills`.
+- Created `wiki/playbooks/skill-eval-harnesses-and-regression-testing.md` and `wiki/concepts/skill-packaging-versioning-and-lockfiles.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 8 sources `"ingested"` in `state.json`.
