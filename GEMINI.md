@@ -15,7 +15,8 @@
 - Use `topic`, `confidence`, `last_verified`, and distinct `raw/...` sources in guide and atomic page frontmatter.
   High confidence requires at least two distinct sources. Preserve disagreements in `Tensions & Trade-offs`.
 - Keep catalog parity, guide reachability, and related links. Review watchlist pages within 60 days.
-- Commit and push completed changes using atomic conventional commits. Publish research through PR review.
+- Commit and push completed changes using atomic conventional commits.
+- Enable GitHub auto-merge on routine PRs you open. Research PRs require separate source review.
 
 ## Focus pillars
 
