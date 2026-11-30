@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import logging
 import re
+import sys
 from datetime import UTC, datetime
+from functools import partial
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -15,16 +17,15 @@ import yaml
 import yt_dlp
 from youtube_transcript_api import YouTubeTranscriptApi
 
-from scripts.fetch_sources import (
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from scripts.fetch_sources import (  # noqa: E402
     DEFAULT_RSS_MIN_WORDS,
+    FetchLedger,
     extract_youtube_video_id,
     fetch_youtube_transcript,
-    is_processed,
-    load_state,
-    mark_filtered,
-    mark_processed,
     parse_published_date,
-    save_state,
     write_exclusive_markdown,
 )
 
@@ -187,7 +188,7 @@ def fetch_urls(
     min_words: int = DEFAULT_RSS_MIN_WORDS,
 ) -> dict[str, int]:
     """Fetch one or more URLs into raw/research/ and record them in state.json."""
-    state = load_state(state_path)
+    ledger = FetchLedger(state_path, output_dir)
     counts = {
         "written": 0,
         "skipped_existing": 0,
@@ -206,7 +207,7 @@ def fetch_urls(
         video_id = extract_youtube_video_id({"link": url})
         item_id = f"youtube:{video_id}" if video_id else url
 
-        if is_processed(state, item_id, url):
+        if ledger.contains(item_id, url):
             logger.info("Skipping already recorded URL: %s", url)
             counts["skipped_existing"] += 1
             continue
@@ -235,20 +236,19 @@ def fetch_urls(
                 title,
                 url,
             )
-            mark_filtered(
-                state=state,
-                item_id=item_id,
-                url=url,
-                title=title,
-                source=source_label,
-                reason=f"min_words:{word_count}<{min_words}",
+            outcome = ledger.record_result(
+                item_id,
+                url,
+                title,
+                source_label,
+                filter_reason=f"min_words:{word_count}<{min_words}",
             )
-            save_state(state_path, state)
-            counts["skipped_filter"] += 1
+            counts[outcome] += 1
             continue
 
         fetched_at = datetime.now(UTC).isoformat()
-        written_path = write_research_document(
+        write_archive = partial(
+            write_research_document,
             output_dir=output_dir,
             published_at=published_at,
             fetched_at=fetched_at,
@@ -259,17 +259,10 @@ def fetch_urls(
             body=body,
             item_id=item_id,
         )
-        mark_processed(
-            state=state,
-            item_id=item_id,
-            url=url,
-            title=title,
-            source=source_label,
-            path=written_path,
+        outcome = ledger.record_result(
+            item_id, url, title, source_label, write_archive=write_archive
         )
-        save_state(state_path, state)
-        logger.info("Archived %s -> %s", url, written_path)
-        counts["written"] += 1
+        counts[outcome] += 1
 
     return counts
 

@@ -4,14 +4,16 @@ from __future__ import annotations
 
 import argparse
 import hashlib
-import json
 import logging
+import os
 import random
 import re
+import sys
 import time
 import unicodedata
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from datetime import UTC, datetime
+from functools import partial
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urljoin, urlparse
@@ -22,6 +24,18 @@ import yaml
 import yt_dlp
 from youtube_transcript_api import YouTubeTranscriptApi
 from youtube_transcript_api._errors import YouTubeTranscriptApiException
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from scripts.lint_wiki import read_frontmatter  # noqa: E402
+from scripts.wiki_ledger import (  # noqa: E402
+    load_state,
+    save_state,
+    staged_text,
+    state_lock,
+    sync_directory,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -81,25 +95,6 @@ def load_sources(sources_path: Path) -> list[dict[str, Any]]:
     return validated
 
 
-def load_state(state_path: Path) -> dict[str, Any]:
-    """Load processed-item state from JSON, or return an empty state structure."""
-    if not state_path.exists():
-        return {"processed": {}}
-    raw = json.loads(state_path.read_text(encoding="utf-8"))
-    if not isinstance(raw, dict) or not isinstance(raw.get("processed"), dict):
-        return {"processed": {}}
-    return raw
-
-
-def save_state(state_path: Path, state: dict[str, Any]) -> None:
-    """Persist processed-item state to JSON."""
-    state_path.parent.mkdir(parents=True, exist_ok=True)
-    state_path.write_text(
-        json.dumps(state, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
-
-
 def is_processed(state: dict[str, Any], item_id: str, url: str) -> bool:
     """Return True if an item ID or URL has already been recorded in state."""
     processed = state.get("processed", {})
@@ -144,6 +139,90 @@ def mark_filtered(
         "reason": reason,
         "filtered_at": datetime.now(UTC).isoformat(),
     }
+
+
+class FetchLedger:
+    """Coordinate archive publication and retries across both fetchers."""
+
+    def __init__(self, state_path: Path, output_dir: Path) -> None:
+        self.state_path = state_path.resolve()
+        self.output_dir = output_dir.resolve()
+
+    def _ledger_path(self, path: Path) -> Path:
+        path = path.resolve()
+        if path.is_relative_to(self.state_path.parent):
+            return path.relative_to(self.state_path.parent)
+        return path
+
+    def _contains_or_recovers(self, state: dict[str, Any], item_id: str, url: str) -> bool:
+        if is_processed(state, item_id, url):
+            return True
+
+        # Only inspect untracked archive files. A process may have published one before
+        # it could replace the ledger, even if its retry discovers a new title or tag.
+        known_paths = {
+            self.state_path.parent / entry["path"]
+            for entry in state["processed"].values()
+            if isinstance(entry, dict) and isinstance(entry.get("path"), str)
+        }
+        for path in sorted(self.output_dir.rglob("*.md")):
+            if path in known_paths or not path.is_file():
+                continue
+            meta = read_frontmatter(path)
+            archived_url = meta.get("url")
+            if not isinstance(archived_url, str):
+                continue
+            same_video = item_id.startswith("youtube:") and extract_youtube_video_id(
+                {"link": archived_url}
+            ) == item_id.removeprefix("youtube:")
+            if url != archived_url and not same_video:
+                continue
+            tag = meta.get("research_tag")
+            source = str(meta.get("source") or (f"research:{tag}" if tag else "research"))
+            mark_processed(
+                state,
+                item_id,
+                archived_url,
+                str(meta.get("title") or path.stem),
+                source,
+                self._ledger_path(path),
+            )
+            save_state(self.state_path, state)
+            logger.info("Recovered archived source %s -> %s", archived_url, path)
+            return True
+        return False
+
+    def contains(self, item_id: str, url: str, *, dry_run: bool = False) -> bool:
+        """Check before fetching, repairing completed archives when allowed to write."""
+        if dry_run:
+            return is_processed(load_state(self.state_path), item_id, url)
+        with state_lock(self.state_path):
+            return self._contains_or_recovers(load_state(self.state_path), item_id, url)
+
+    def record_result(
+        self,
+        item_id: str,
+        url: str,
+        title: str,
+        source: str,
+        *,
+        write_archive: Callable[[], Path] | None = None,
+        filter_reason: str = "",
+    ) -> str:
+        """Recheck after network I/O and record a filter or archive under one lock."""
+        with state_lock(self.state_path):
+            state = load_state(self.state_path)
+            if self._contains_or_recovers(state, item_id, url):
+                return "skipped_existing"
+            if write_archive is None:
+                mark_filtered(state, item_id, url, title, source, filter_reason)
+                save_state(self.state_path, state)
+                return "skipped_filter"
+            path = write_archive()
+            mark_processed(state, item_id, url, title, source, self._ledger_path(path))
+            save_state(self.state_path, state)
+            logger.info("Archived %s -> %s", url, path)
+            return "written"
 
 
 def passes_pattern_filters(
@@ -425,27 +504,21 @@ def write_exclusive_markdown(
     slug = slugify(title)
     short_hash = hashlib.sha256(item_id.encode("utf-8")).hexdigest()[:6]
 
-    candidates: list[Path] = [
-        target_dir / f"{date_prefix}-{slug}.md",
-        target_dir / f"{date_prefix}-{slug}-{short_hash}.md",
-    ]
-    for candidate in candidates:
-        try:
-            with candidate.open("x", encoding="utf-8") as handle:
-                handle.write(content)
+    stem = f"{date_prefix}-{slug}"
+    # Stage beside the archive root so a killed writer leaves no partial file in raw/.
+    with staged_text(target_dir.parent.parent, content, ".archive-") as staged_path:
+        candidate = target_dir / f"{stem}.md"
+        counter = 0
+        while True:
+            try:
+                os.link(staged_path, candidate)
+            except FileExistsError:
+                counter += 1
+                suffix = short_hash if counter == 1 else f"{short_hash}-{counter}"
+                candidate = target_dir / f"{stem}-{suffix}.md"
+                continue
+            sync_directory(target_dir)
             return candidate
-        except FileExistsError:
-            continue
-
-    counter = 2
-    while True:
-        candidate = target_dir / f"{date_prefix}-{slug}-{short_hash}-{counter}.md"
-        try:
-            with candidate.open("x", encoding="utf-8") as handle:
-                handle.write(content)
-            return candidate
-        except FileExistsError:
-            counter += 1
 
 
 def write_raw_document(
@@ -487,7 +560,7 @@ def run_ingest(
 ) -> dict[str, int]:
     """Run incremental ingestion across all configured sources."""
     sources = load_sources(sources_path)
-    state = load_state(state_path)
+    ledger = FetchLedger(state_path, output_dir)
     counts = {
         "written": 0,
         "skipped_existing": 0,
@@ -547,7 +620,7 @@ def run_ingest(
                 item_id = str(entry.get("id") or url)
                 subdir = "articles"
 
-            if is_processed(state, item_id, url):
+            if ledger.contains(item_id, url, dry_run=dry_run):
                 counts["skipped_existing"] += 1
                 continue
 
@@ -559,17 +632,16 @@ def run_ingest(
             )
             if not passes:
                 logger.info("Filtered (%s): %s (%s)", filter_reason, title, url)
+                outcome = "skipped_filter"
                 if not dry_run:
-                    mark_filtered(
-                        state=state,
-                        item_id=item_id,
-                        url=url,
-                        title=title,
-                        source=source_name,
-                        reason=filter_reason or "pattern_filter",
+                    outcome = ledger.record_result(
+                        item_id,
+                        url,
+                        title,
+                        source_name,
+                        filter_reason=filter_reason or "pattern_filter",
                     )
-                    save_state(state_path, state)
-                counts["skipped_filter"] += 1
+                counts[outcome] += 1
                 continue
 
             if dry_run:
@@ -604,19 +676,18 @@ def run_ingest(
                     title,
                     url,
                 )
-                mark_filtered(
-                    state=state,
-                    item_id=item_id,
-                    url=url,
-                    title=title,
-                    source=source_name,
-                    reason=f"min_words:{word_count}<{min_words}",
+                outcome = ledger.record_result(
+                    item_id,
+                    url,
+                    title,
+                    source_name,
+                    filter_reason=f"min_words:{word_count}<{min_words}",
                 )
-                save_state(state_path, state)
-                counts["skipped_filter"] += 1
+                counts[outcome] += 1
                 continue
 
-            written_path = write_raw_document(
+            write_archive = partial(
+                write_raw_document,
                 output_dir=output_dir,
                 subdir=subdir,
                 published=published,
@@ -627,16 +698,10 @@ def run_ingest(
                 body=body,
                 item_id=item_id,
             )
-            mark_processed(
-                state=state,
-                item_id=item_id,
-                url=url,
-                title=title,
-                source=source_name,
-                path=written_path,
+            outcome = ledger.record_result(
+                item_id, url, title, source_name, write_archive=write_archive
             )
-            save_state(state_path, state)
-            counts["written"] += 1
+            counts[outcome] += 1
 
     return counts
 

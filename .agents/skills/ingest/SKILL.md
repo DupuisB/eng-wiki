@@ -18,30 +18,29 @@ Use this skill to compile uncompiled files in `raw/` (from `fetch_sources.py` or
   - Required YAML frontmatter: `topic`, `confidence` (`low` | `medium` | `high`), `last_verified` (`YYYY-MM-DD`), and `sources` (list of distinct `raw/...` paths; `confidence: high` requires >= 2 distinct sources).
   - Use relative Markdown links (`../concepts/...`, `../playbooks/...`, `../guides/...`) and `## Related Pages` with >= 2 outgoing links per atomic page.
 
-## Step-by-Step Procedure
+## Procedure
 
-### 1. Discover Pending Sources & Existing Pages
-1. Read `wiki/index.md` first to see all existing `guides/`, `concepts/`, `playbooks/`, and `watchlist/` pages so you update existing topics instead of creating duplicates.
-2. Check `state.json` for `raw/` entries whose `compilation_status` is `"pending"` or unset (rather than scanning `wiki/log.md`):
-   ```bash
-   uv run python -c "
-   import json
-   from pathlib import Path
-   data = json.loads(Path('state.json').read_text(encoding='utf-8'))
-   pending = [
-       (k, v.get('path'), v.get('compilation_status'))
-       for k, v in data.get('processed', {}).items()
-       if v.get('compilation_status') in (None, 'pending')
-   ]
-   print(f'Pending: {len(pending)}')
-   for k, p, s in pending:
-       print(f'  {k}: {p} ({s})')
-   "
-   ```
+### 1. Select the Queue & Find Existing Pages
+
+Run the queue command for standalone ingestion. When called by `research`, use its exact batch tag.
+
+```bash
+uv run python scripts/wiki_queue.py queue
+uv run python scripts/wiki_queue.py queue --tag "$research_batch"
+```
+
+The queue lists explicitly pending entries with an existing file in `raw/`. Keep the returned item IDs and work only on those entries. If the queue is empty, finish without editing the wiki or ledger.
+
+Find likely existing pages by topic or pillar before opening them.
+
+```bash
+uv run python scripts/wiki_queue.py search "<keyword>"
+uv run python scripts/wiki_queue.py search --pillar 6
+```
 
 ### 2. Triage & Compile Each `raw/` File
 For each pending `raw/` file:
-1. **Read & Triage**: Evaluate against the Signal Filter and the 16 Focus Pillars in `wiki/pillars.md`. If it fails the Signal Filter, mark it `"rejected_signal"` in `state.json` and skip creating wiki content.
+1. **Read & Triage**: Evaluate against the Signal Filter and the 16 Focus Pillars in `wiki/pillars.md`. Record each intended outcome for the final ledger update. Skip creating wiki content for a source that fails the filter.
 2. **Extract Concrete Substance**: Pull exact mechanisms, formulas, quantitative benchmarks, failure modes, and operational trade-offs—never generic summaries. Cite the `raw/...` path inline.
 3. **Update or Create Atomic Pages**:
    - Prefer updating an existing `wiki/concepts/` or `wiki/playbooks/` page when the mechanism belongs there.
@@ -50,13 +49,13 @@ For each pending `raw/` file:
    - **Split Overgrown Pages**: If an updated page exceeds ~250 lines, extract a sub-mechanism into its own atomic page and link it cleanly.
 4. **Add Cross-Links**: Ensure every new or updated atomic page has a `## Related Pages` section with >= 2 relative links (including its parent guide in `../guides/`).
 
-### 3. Update State, Catalog, & Log
-1. Update each triaged entry's `compilation_status` in `state.json` to `"ingested"` or `"rejected_signal"`.
-2. Update `wiki/index.md` so it stays in **1:1 parity** with all files in `guides/`, `concepts/`, `playbooks/`, and `watchlist/` (1-line summary per page; no hardcoded page-count claims).
-3. Update `wiki/pillars.md` if any pillar status or page mapping changed.
-4. Append a dated entry to `wiki/log.md` summarizing ingested/rejected counts and pages created or updated.
+### 3. Link From the Guide & Update the Catalog
+
+1. Add an incoming link from the appropriate `wiki/guides/` page for every new atomic page. Weave the link into the guide's prose. For a large batch, follow Steps 1–3 of [synthesize-site](../synthesize-site/SKILL.md) here.
+2. Update `wiki/index.md` with one summary per cataloged page. Update `wiki/pillars.md` if coverage changed and append counts and changed pages to `wiki/log.md`.
 
 ### 4. Validate & Finish
+
 1. Run all checks until green:
    ```bash
    uv run python scripts/lint_wiki.py
@@ -64,5 +63,12 @@ For each pending `raw/` file:
    uv run ruff check .
    uv run pytest
    ```
-2. If you added new atomic pages or a large batch, run the `synthesize-site` skill next to weave them into `wiki/guides/` and verify `npm --prefix site run docs:build`.
-3. Commit and push all changes using atomic conventional commits (e.g., `docs(wiki): ingest pending raw sources`).
+2. Run `npm --prefix site run docs:build` when the wiki or site changed.
+3. After validation, use `wiki_queue.py mark` for each group of selected item IDs. The command acquires the ledger lock. Omit a group when it has no items.
+
+   ```bash
+   uv run python scripts/wiki_queue.py mark ingested <item-id> [<item-id> ...]
+   uv run python scripts/wiki_queue.py mark rejected_signal <item-id> [<item-id> ...]
+   ```
+
+4. When called by `research`, return to its source-review and publication step. For standalone ingestion, commit and push according to `AGENTS.md`.

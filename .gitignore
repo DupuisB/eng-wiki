@@ -7,4 +7,7 @@ __pycache__/
 site/node_modules/
 site/.vitepress/cache/
 site/.vitepress/dist/
+.*.json.lock
+.*.json.*.tmp
+.archive-*.tmp
 

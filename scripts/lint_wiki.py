@@ -69,6 +69,20 @@ def parse_frontmatter(text: str) -> tuple[dict[str, Any] | None, str | None]:
     return parsed, None
 
 
+def read_frontmatter(path: Path) -> dict[str, Any]:
+    """Read a Markdown file's metadata without reading its body."""
+    with path.open(encoding="utf-8") as handle:
+        first = handle.readline()
+        if first.strip() != "---":
+            return {}
+        lines = [first]
+        for line in handle:
+            lines.append(line)
+            if line.strip() == "---":
+                return parse_frontmatter("".join(lines))[0] or {}
+    return {}
+
+
 def _parse_iso_date(value: Any) -> dt.date | None:
     """Parse YYYY-MM-DD from a string or datetime.date (PyYAML auto-parses ISO dates)."""
     if isinstance(value, dt.datetime):
