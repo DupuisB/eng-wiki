@@ -29,3 +29,4 @@ From `raw/articles/2026-01-14-the-design-implementation-of-sprites.md`:
 - [Object-Storage Block Devices (SBD vs. JuiceFS)](../concepts/object-storage-block-devices.md)
 - [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
+- [Always-On Autonomous Agents (`OpenClaw`, `Hermes`, `Dots`, `Muse`)](../concepts/always-on-autonomous-agents.md)

@@ -56,3 +56,5 @@ Repository-level context files act as a persistent "README for agents," injectin
 - [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
 - [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)
 - [Token Reduction vs. Billed Cost in Coding Agents](../concepts/token-reduction-vs-billed-cost.md)
+- [Skill Eval Harnesses and Regression Testing](../playbooks/skill-eval-harnesses-and-regression-testing.md)
+- [Design-System Contracts (`DESIGN.md`) and Figma MCP Grounding](../concepts/design-md-and-figma-mcp-grounding.md)

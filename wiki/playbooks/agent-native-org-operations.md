@@ -33,3 +33,5 @@ sources:
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
 - [Engineering Org Scaling, Self-Serve Analytics, and DevEx](../playbooks/engineering-org-scaling-and-devex.md)
 - [AI Trust Calibration and Defensive UX](../concepts/ai-trust-calibration-ux.md)
+- [AI Prose Tells, Stylometry, and Style Transfer](../concepts/ai-prose-tells-and-style-transfer.md)
+- [Humanizing Agent Prose and Writing Style Instructions](../playbooks/humanizing-agent-prose-and-style-guides.md)

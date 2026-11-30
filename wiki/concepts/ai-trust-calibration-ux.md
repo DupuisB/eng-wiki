@@ -26,3 +26,4 @@ Synthesizing Wischnewski et al. (CHI '23, >1,000 papers) with Microsoft/Google P
 - [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md)
 - [Production LLM Ops, Weak Supervision, and Serving Postmortems](../playbooks/production-llm-and-ml-ops.md)
 - [Agent-Native Organization Operations and Provenance](../playbooks/agent-native-org-operations.md)
+- [Watchlist — Silent vs. Trained-Down Capability Limiting](../watchlist/silent-capability-limiting.md)

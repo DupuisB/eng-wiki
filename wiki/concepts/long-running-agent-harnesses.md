@@ -54,3 +54,4 @@ sources:
 - [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
 - [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
+- [Always-On Autonomous Agents (`OpenClaw`, `Hermes`, `Dots`, `Muse`)](../concepts/always-on-autonomous-agents.md)

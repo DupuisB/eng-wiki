@@ -19,3 +19,5 @@ sources:
 - [Guide: Security, Edge Defense, & Engineering Leverage](../guides/security-edge-and-engineering-ops.md)
 - [CI Test Impact Analysis, E2E Synthetics, and Notebook Reproducibility](../playbooks/ci-test-impact-and-synthetics.md)
 - [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md)
+- [Design-System Contracts (`DESIGN.md`) and Figma MCP Grounding](../concepts/design-md-and-figma-mcp-grounding.md)
+- [Humanizing Agent Prose and Writing Style Instructions](../playbooks/humanizing-agent-prose-and-style-guides.md)

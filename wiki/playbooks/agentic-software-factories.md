@@ -58,3 +58,4 @@ Scale upfront planning effort to **expected pain** = $\text{P(change later)} \ti
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md)
 - [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md)
+- [Humanizing Agent Prose and Writing Style Instructions](../playbooks/humanizing-agent-prose-and-style-guides.md)

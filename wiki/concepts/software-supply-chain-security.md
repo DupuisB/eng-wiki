@@ -34,3 +34,4 @@ sources:
 - [Agent Containment, Sandboxing, and Neurosymbolic Guardrails](../concepts/agent-containment-and-sandboxing.md)
 - [OSS Sustainability Under AI PR Floods](../playbooks/oss-sustainability-and-ai-prs.md)
 - [Watchlist — Embedded WebView CA Patching Lag](../watchlist/embedded-webview-ca-patching-lag.md)
+- [Skill Packaging, Versioning, and Lockfile Integrity](../concepts/skill-packaging-versioning-and-lockfiles.md)

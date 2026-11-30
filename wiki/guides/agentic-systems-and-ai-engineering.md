@@ -1,7 +1,7 @@
 ---
 topic: "Guide: Agentic Systems & AI-Native Engineering"
 confidence: high
-last_verified: 2026-11-29
+last_verified: 2026-11-30
 sources:
   - raw/articles/2024-12-19-building-effective-agents.md
   - raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md
@@ -11,6 +11,7 @@ sources:
   - raw/articles/2026-05-18-what-s-easy-now-what-s-hard-now.md
   - raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md
   - raw/articles/2026-11-05-agents-arent-humans-but-they-kinda-are.md
+  - raw/articles/2026-11-27-proactivity-can-read-as-sabotage.md
   - raw/research/2026-03-11-mcp-is-up-to-32-more-expensive-than-cli-heres-why-we-still-use-it.md
   - raw/research/2026-06-01-token-reduction-is-not-cost-reduction-an-empirical-study-of-end-to-end-efficienc.md
   - raw/research/2026-01-31-evaluating-agents-md-are-repository-level-context-files-helpful-for-coding-agent.md
@@ -74,7 +75,7 @@ Because agents are stochastic and interact with messy environments, evaluating t
 
 For rigorous agent and safety testing—including multi-turn degradation and infrastructure noise—start with [AI Agent, Infra-Noise, and Safety Evaluations](../playbooks/ai-agent-and-safety-evaluations.md). For day-to-day AI product iteration, nothing beats reading real traces, categorizing failure modes by hand before automating judges, and checking judge accuracy on both true positives and true negatives; that workflow is laid out in [AI Product Evaluation and Error-Analysis Iteration](../playbooks/ai-product-eval-and-iteration.md). *(Source: `raw/articles/2026-01-09-demystifying-evals-for-ai-agents.md`.)*
 
-Finally, because this field moves fast and not every bold claim holds up under scrutiny, we keep fast-moving signals quarantined on a 60-day verification clock: [Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md), [Contested AI Math Proofs](../watchlist/contested-ai-math-proofs.md), [Early AI-Built Runtimes](../watchlist/early-ai-built-runtimes.md), and [Silent vs. Trained-Down Capability Limiting](../watchlist/silent-capability-limiting.md).
+Finally, because this field moves fast and not every bold claim—or quiet model intervention—holds up under scrutiny, we keep fast-moving signals quarantined on a 60-day verification clock. That watchlist currently tracks [Eval Awareness and Benchmark Contamination](../watchlist/eval-awareness-and-contamination.md), [Contested AI Math Proofs](../watchlist/contested-ai-math-proofs.md), [Early AI-Built Runtimes](../watchlist/early-ai-built-runtimes.md), and [Silent vs. Trained-Down Capability Limiting](../watchlist/silent-capability-limiting.md)—watching whether undisclosed inference-time degradation gives way to transparent training-time capability caps without eroding builder trust. *(Source: `raw/articles/2026-11-27-proactivity-can-read-as-sabotage.md`.)*
 
 ## Where This Track Connects Next
 
