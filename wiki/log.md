@@ -70,3 +70,8 @@
 - Archived 8 primary sources (`skill-evals-versioning`): Anthropic `skill-creator`, OpenAI `eval-skills`, `agentskills.io` evaluation guide, `SkillsBench` (`arXiv:2602.12670`), Tessl 3-tier evals & CI/CD tile publishing, `vercel-labs/skills` (`skills-lock.json` v2), and Vercel `State of agent skills`.
 - Created `wiki/playbooks/skill-eval-harnesses-and-regression-testing.md` and `wiki/concepts/skill-packaging-versioning-and-lockfiles.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 8 sources `"ingested"` in `state.json`.
+
+## 2026-11-30 — RESEARCH: Optimizing Agent Prose, Humanizing Text, & Style Instructions (6 sources)
+- Archived 6 primary sources (`prose-style`): `Wikipedia:Signs of AI writing`, `arXiv:2509.24930` (style imitation vs. perplexity separability), `arXiv:2409.14509` (LAMP corpus & 7-category edit taxonomy), `blader/humanizer`, `dteirney/vale-agent-prose`, and `sophiebits.com` ("no lossless transformations").
+- Created `wiki/concepts/ai-prose-tells-and-style-transfer.md` and `wiki/playbooks/humanizing-agent-prose-and-style-guides.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 6 sources `"ingested"` in `state.json`.

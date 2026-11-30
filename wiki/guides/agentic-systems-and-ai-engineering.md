@@ -17,6 +17,12 @@ sources:
   - raw/research/2019-01-02-skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks.md
   - raw/research/2026-01-14-github-vercel-labs-skills-the-open-agent-skills-tool-npx-skills.md
   - raw/research/2026-03-03-improving-skill-creator-test-measure-and-refine-agent-skills.md
+  - raw/research/2025-07-10-wikipedia-signs-of-ai-writing.md
+  - raw/research/2025-09-28-how-well-do-llms-imitate-human-writing-style-thanks-the-paper-is-accepted-for-pu.md
+  - raw/research/2015-09-14-can-ai-writing-be-salvaged-mitigating-idiosyncrasies-and-improving-human-ai-alig.md
+  - raw/research/2026-01-18-github-blader-humanizer-agent-skill-that-removes-signs-of-ai-generated-writing-f.md
+  - raw/research/2026-10-08-github-dteirney-vale-agent-prose-ai-slop-linter-for-the-prose-a-coding-agent-wri.md
+  - raw/research/2026-06-25-there-are-no-lossless-transformations-of-natural-language-text.md
 ---
 
 # Guide: Agentic Systems & AI-Native Engineering
@@ -56,6 +62,8 @@ When you bring these primitives into daily software engineering, the bottleneck 
 The teams that succeed on huge agent-driven rewrites almost always have a rock-solid external oracle—something the agent cannot game. Rewriting a runtime in Rust works when an existing TypeScript test suite sits completely outside the language being ported, or when live production traffic can be shadowed against the new implementation to catch subtle behavioral drift. You can see the concrete tactics—from daily `Explore -> Plan -> Code -> Commit` discipline to shadow-verified migrations—in [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md). *(Source: `raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md`.)*
 
 At larger scale, engineering starts looking like a software factory where forward generation has to be balanced by automated back-pressure (compilers, linters, differential fuzzers, and tight review seams) so teams do not drown in plausible-looking slop. Two playbooks unpack that shift: [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md) focuses on the engineering loop itself, while [Agent-Native Organization Operations and Provenance](../playbooks/agent-native-org-operations.md) looks at how small, high-leverage teams organize around agents without losing human voice or accountability. The same find-and-verify loop is also transforming defensive security, where long-running agent runs hunt and patch real vulnerabilities; see [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](../playbooks/agentic-vulnerability-scanning-and-patching.md).
+
+That same back-pressure lesson applies when agents write prose instead of code. Left to default RLHF weights, every frontier model converges on the same inflated cadences—triads, negative parallelisms, and stock metaphors—while zero-shot style adjectives barely move the needle. What actually works is anchoring the prompt with two or three paragraphs of real human voice, separating slop detection from targeted rewriting, and wiring deterministic linters like Vale directly into edit and commit hooks so machine-sounding prose is caught before a human reviewer ever sees it. We unpack the empirical stylometry in [AI Prose Tells, Stylometry, and Style Transfer](../concepts/ai-prose-tells-and-style-transfer.md) and the concrete prompting and linting workflow in [Humanizing Agent Prose and Writing Style Instructions](../playbooks/humanizing-agent-prose-and-style-guides.md). *(Sources: `raw/research/2025-07-10-wikipedia-signs-of-ai-writing.md`, `raw/research/2025-09-28-how-well-do-llms-imitate-human-writing-style-thanks-the-paper-is-accepted-for-pu.md`, `raw/research/2015-09-14-can-ai-writing-be-salvaged-mitigating-idiosyncrasies-and-improving-human-ai-alig.md`, `raw/research/2026-01-18-github-blader-humanizer-agent-skill-that-removes-signs-of-ai-generated-writing-f.md`, `raw/research/2026-10-08-github-dteirney-vale-agent-prose-ai-slop-linter-for-the-prose-a-coding-agent-wri.md`, `raw/research/2026-06-25-there-are-no-lossless-transformations-of-natural-language-text.md`.)*
 
 ## Measuring What Actually Works
 

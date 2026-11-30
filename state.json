@@ -13,7 +13,7 @@
       "fetched_at": "2026-11-29T16:04:07.715847+00:00",
       "path": "raw/articles/2026-10-30-4-real-tracking-exploitation-and-patching-of-emudhras-weak-keys.md",
       "source": "Cloudflare Blog",
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
+      "title": "4 real? Tracking exploitation and patching of eMudhra\u2019s weak keys",
       "url": "https://blog.cloudflare.com/emudhra-patching/"
     },
     "01M6GJ3RNQ17SDPWXJVW49JAFW": {
@@ -29,7 +29,7 @@
       "fetched_at": "2026-11-29T16:04:07.449335+00:00",
       "path": "raw/articles/2026-11-05-agents-arent-humans-but-they-kinda-are.md",
       "source": "Cloudflare Blog",
-      "title": "Agents aren’t humans (but they kinda are)",
+      "title": "Agents aren\u2019t humans (but they kinda are)",
       "url": "https://blog.cloudflare.com/trusted-agent-delegation/"
     },
     "01M6HZ245M2MBZAF7ZQXKC85X6": {
@@ -61,7 +61,7 @@
       "fetched_at": "2026-11-29T16:04:07.248602+00:00",
       "path": "raw/articles/2026-11-11-choosing-quepaxa-an-unusual-consensus-algorithm.md",
       "source": "Cloudflare Blog",
-      "title": "Choosing QuePaxa, an unusual consensus algorithm",
+      "title": "Choosing QuePaxa, an unusual\u00a0consensus algorithm",
       "url": "https://blog.cloudflare.com/choosing-quepaxa/"
     },
     "01M7950HA1NFDM7V5HW3AMZ0SB": {
@@ -93,7 +93,7 @@
       "fetched_at": "2026-11-29T16:04:06.969775+00:00",
       "path": "raw/articles/2026-11-17-quad9s-withdrawal-from-france-a-canary-in-the-coal-mine.md",
       "source": "Cloudflare Blog",
-      "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+      "title": "Quad9\u2019s withdrawal from France: A canary in the coal mine",
       "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/"
     },
     "01M7QERD06VJ8ESJENBCYJESX5": {
@@ -981,7 +981,7 @@
       "fetched_at": "2026-11-29T18:04:03.331722+00:00",
       "path": "raw/articles/2023-06-23-belady-s-anomaly-doesn-t-happen-often.md",
       "source": "Marc Brooker",
-      "title": "Bélády's Anomaly Doesn't Happen Often",
+      "title": "B\u00e9l\u00e1dy's Anomaly Doesn't Happen Often",
       "url": "http://brooker.co.za/blog/2023/06/23/belady.html"
     },
     "http://brooker.co.za/blog/2023/07/13/osdi": {
@@ -1557,7 +1557,7 @@
       "url": "https://arxiv.org/html/2406.00144"
     },
     "https://arxiv.org/html/2409.14509v1": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:17.296012+00:00",
       "path": "raw/research/2015-09-14-can-ai-writing-be-salvaged-mitigating-idiosyncrasies-and-improving-human-ai-alig.md",
       "source": "research:prose-style",
@@ -1613,7 +1613,7 @@
       "url": "https://arxiv.org/html/2507.22827"
     },
     "https://arxiv.org/html/2509.24930v1": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:06.803511+00:00",
       "path": "raw/research/2025-09-28-how-well-do-llms-imitate-human-writing-style-thanks-the-paper-is-accepted-for-pu.md",
       "source": "research:prose-style",
@@ -1649,7 +1649,7 @@
       "fetched_at": "2026-11-29T21:03:25.506483+00:00",
       "path": "raw/research/2025-01-15-mitigating-epistemic-debt-in-generative-ai-scaffolded-novice-programming-using-m.md",
       "source": "research:skill-retention",
-      "title": "Mitigating “Epistemic Debt” in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts",
+      "title": "Mitigating \u201cEpistemic Debt\u201d in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts",
       "url": "https://arxiv.org/html/2602.20206v1"
     },
     "https://arxiv.org/html/2607.12161": {
@@ -1717,7 +1717,7 @@
       "path": "raw/research/2026-11-29-custom-instructions-with-agents-md.md"
     },
     "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:03.850700+00:00",
       "path": "raw/research/2025-07-10-wikipedia-signs-of-ai-writing.md",
       "source": "research:prose-style",
@@ -1777,7 +1777,7 @@
       "fetched_at": "2026-11-29T18:03:51.059361+00:00",
       "path": "raw/articles/2018-10-28-govtech-conference-data-science-and-agilecan-or-not.md",
       "source": "Eugene Yan",
-      "title": "GovTech Conference - Data Science and Agile—Can or Not?",
+      "title": "GovTech Conference - Data Science and Agile\u2014Can or Not?",
       "url": "https://eugeneyan.com/speaking/data-science-and-agile-can-or-not-talk"
     },
     "https://eugeneyan.com//speaking/data-science-challenges-impact-lazada-talk/": {
@@ -2233,7 +2233,7 @@
       "fetched_at": "2026-11-29T18:03:46.281525+00:00",
       "path": "raw/articles/2020-11-08-applied-research-scientist-ml-engineer-whats-the-difference.md",
       "source": "Eugene Yan",
-      "title": "Applied / Research Scientist, ML Engineer: What’s the Difference?",
+      "title": "Applied / Research Scientist, ML Engineer: What\u2019s the Difference?",
       "url": "https://eugeneyan.com/writing/data-science-roles"
     },
     "https://eugeneyan.com//writing/data-science-teams/": {
@@ -2249,7 +2249,7 @@
       "fetched_at": "2026-11-29T18:03:52.673811+00:00",
       "path": "raw/articles/2015-09-17-datakind-singapores-latest-project-accelerator.md",
       "source": "Eugene Yan",
-      "title": "DataKind Singapore’s Latest Project Accelerator",
+      "title": "DataKind Singapore\u2019s Latest Project Accelerator",
       "url": "https://eugeneyan.com/writing/datakind-sg-project-accelerator"
     },
     "https://eugeneyan.com//writing/design-patterns/": {
@@ -2273,7 +2273,7 @@
       "fetched_at": "2026-11-29T18:03:37.670674+00:00",
       "path": "raw/articles/2025-04-20-an-llm-as-judge-won-t-save-the-productfixing-your-process-will.md",
       "source": "Eugene Yan",
-      "title": "An LLM-as-Judge Won't Save The Product—Fixing Your Process Will",
+      "title": "An LLM-as-Judge Won't Save The Product\u2014Fixing Your Process Will",
       "url": "https://eugeneyan.com/writing/eval-process"
     },
     "https://eugeneyan.com//writing/evals/": {
@@ -2369,7 +2369,7 @@
       "fetched_at": "2026-11-29T18:03:41.746255+00:00",
       "path": "raw/articles/2023-01-08-what-to-do-if-dependency-teams-cant-help.md",
       "source": "Eugene Yan",
-      "title": "What To Do If Dependency Teams Can’t Help",
+      "title": "What To Do If Dependency Teams Can\u2019t Help",
       "url": "https://eugeneyan.com/writing/getting-help"
     },
     "https://eugeneyan.com//writing/goodbye-wordpress-hello-jekyll": {
@@ -2385,7 +2385,7 @@
       "fetched_at": "2026-11-29T18:03:45.931627+00:00",
       "path": "raw/articles/2020-12-06-how-im-reflecting-on-2020-and-planning-for-2021.md",
       "source": "Eugene Yan",
-      "title": "How I’m Reflecting on 2020 and Planning for 2021",
+      "title": "How I\u2019m Reflecting on 2020 and Planning for 2021",
       "url": "https://eugeneyan.com/writing/how-i-reflect-and-plan"
     },
     "https://eugeneyan.com//writing/how-to-accomplish-more-with-less/": {
@@ -2689,7 +2689,7 @@
       "fetched_at": "2026-11-29T18:03:47.440386+00:00",
       "path": "raw/articles/2020-09-04-mailbag-parsing-fields-from-pdfswhen-to-use-machine-learning.md",
       "source": "Eugene Yan",
-      "title": "Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?",
+      "title": "Mailbag: Parsing Fields from PDFs\u2014When to Use Machine Learning?",
       "url": "https://eugeneyan.com/writing/mailbag-pdf-fields"
     },
     "https://eugeneyan.com//writing/mailbag-resume-for-experienced-ds/": {
@@ -2705,7 +2705,7 @@
       "reason": "min_words:280<400",
       "source": "Eugene Yan",
       "status": "skipped_filter",
-      "title": "Mailbag: I'm Now a Senior DS—How should I Approach this?",
+      "title": "Mailbag: I'm Now a Senior DS\u2014How should I Approach this?",
       "url": "https://eugeneyan.com/writing/mailbag-senior-ds"
     },
     "https://eugeneyan.com//writing/mechanisms-for-projects/": {
@@ -3201,7 +3201,7 @@
       "fetched_at": "2026-11-29T18:03:49.495715+00:00",
       "path": "raw/articles/2020-04-26-serendipity-accuracys-unpopular-best-friend-in-recommenders.md",
       "source": "Eugene Yan",
-      "title": "Serendipity: Accuracy’s Unpopular Best Friend in Recommenders",
+      "title": "Serendipity: Accuracy\u2019s Unpopular Best Friend in Recommenders",
       "url": "https://eugeneyan.com/writing/serendipity-and-accuracy-in-recommender-systems"
     },
     "https://eugeneyan.com//writing/setting-up-python-project-for-automation-and-collaboration/": {
@@ -3385,7 +3385,7 @@
       "fetched_at": "2026-11-29T18:03:48.913475+00:00",
       "path": "raw/articles/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.md",
       "source": "Eugene Yan",
-      "title": "Why Are My Airflow Jobs Running “One Day Late”?",
+      "title": "Why Are My Airflow Jobs Running \u201cOne Day Late\u201d?",
       "url": "https://eugeneyan.com/writing/why-airflow-jobs-one-day-late"
     },
     "https://eugeneyan.com//writing/why-read-papers/": {
@@ -3689,7 +3689,7 @@
       "fetched_at": "2026-11-29T18:04:20.851090+00:00",
       "path": "raw/articles/2025-06-20-phoenix-new-the-remote-ai-runtime-for-phoenix.md",
       "source": "Fly.io Blog",
-      "title": "Phoenix.new – The Remote AI Runtime for Phoenix",
+      "title": "Phoenix.new \u2013 The Remote AI Runtime for Phoenix",
       "url": "https://fly.io/blog/phoenix-new-the-remote-ai-runtime/"
     },
     "https://fly.io/blog/running-untrusted-code/": {
@@ -3769,7 +3769,7 @@
       "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md"
     },
     "https://github.com/blader/humanizer": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:11.905533+00:00",
       "path": "raw/research/2026-01-18-github-blader-humanizer-agent-skill-that-removes-signs-of-ai-generated-writing-f.md",
       "source": "research:prose-style",
@@ -3777,7 +3777,7 @@
       "url": "https://github.com/blader/humanizer"
     },
     "https://github.com/dteirney/vale-agent-prose": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:13.380019+00:00",
       "path": "raw/research/2026-10-08-github-dteirney-vale-agent-prose-ai-slop-linter-for-the-prose-a-coding-agent-wri.md",
       "source": "research:prose-style",
@@ -3877,7 +3877,7 @@
       "fetched_at": "2026-11-29T18:03:53.998532+00:00",
       "path": "raw/articles/2026-09-30-claudes-new-auto-eval-tool.md",
       "source": "Hamel Husain",
-      "title": "Claude’s new auto eval tool",
+      "title": "Claude\u2019s new auto eval tool",
       "url": "https://hamel.dev/blog/posts/claude-auto-evals/"
     },
     "https://hamel.dev/blog/posts/course/": {
@@ -3901,7 +3901,7 @@
       "fetched_at": "2026-11-29T18:03:54.559049+00:00",
       "path": "raw/articles/2026-06-29-its-hard-to-eval-is-a-product-smell.md",
       "source": "Hamel Husain",
-      "title": "“It’s Hard to Eval” Is a Product Smell",
+      "title": "\u201cIt\u2019s Hard to Eval\u201d Is a Product Smell",
       "url": "https://hamel.dev/blog/posts/eval-smell/"
     },
     "https://hamel.dev/blog/posts/eval-tools/": {
@@ -4213,7 +4213,7 @@
       "fetched_at": "2026-11-29T21:03:10.763945+00:00",
       "path": "raw/research/2025-08-18-your-mcp-doesnt-need-30-tools-it-needs-code.md",
       "source": "research:tools-mcps",
-      "title": "Your MCP Doesn’t Need 30 Tools: It Needs Code",
+      "title": "Your MCP Doesn\u2019t Need 30 Tools: It Needs Code",
       "url": "https://lucumr.pocoo.org/2025/8/18/code-mcps/"
     },
     "https://mariozechner.at/posts/2025-11-02-what-if-you-dont-need-mcp/": {
@@ -4237,7 +4237,7 @@
       "fetched_at": "2026-11-29T21:03:12.392408+00:00",
       "path": "raw/research/2026-03-16-mcp-is-a-primitive-not-a-strategy-cli-vs-mcp-benchmark.md",
       "source": "research:tools-mcps",
-      "title": "MCP is a Primitive, Not a Strategy — CLI vs MCP Benchmark",
+      "title": "MCP is a Primitive, Not a Strategy \u2014 CLI vs MCP Benchmark",
       "url": "https://portofcontext.com/blog/cli-vs-mcp-vs-code-mode"
     },
     "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
@@ -4253,7 +4253,7 @@
       "fetched_at": "2026-11-29T16:04:06.004274+00:00",
       "path": "raw/articles/2026-11-17-gpt6-2-astra-and-gpt6-2-sol.md",
       "source": "Simon Willison",
-      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
+      "title": "GPT\u20116.2 Astra and GPT\u20116.2 Sol",
       "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/"
     },
     "https://simonwillison.net/2026/Nov/18/daniel-stenberg/": {
@@ -4301,7 +4301,7 @@
       "fetched_at": "2026-11-29T16:04:05.009412+00:00",
       "path": "raw/articles/2026-11-20-quoting-levent-alpoge.md",
       "source": "Simon Willison",
-      "title": "Quoting Levent Alpöge",
+      "title": "Quoting Levent Alp\u00f6ge",
       "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
     },
     "https://simonwillison.net/2026/Nov/20/llm-gemini/": {
@@ -4325,7 +4325,7 @@
       "fetched_at": "2026-11-29T16:04:05.270939+00:00",
       "path": "raw/articles/2026-11-20-token-fraud-is-here-and-its-bad-youtube.md",
       "source": "Simon Willison",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
+      "title": "Token fraud is here and it\u2019s BAD (YouTube)",
       "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
     },
     "https://simonwillison.net/2026/Nov/21/muru/": {
@@ -4481,7 +4481,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     "https://sophiebits.com/2026/06/25/there-are-no-lossless-transformations-of-natural-language-text": {
-      "compilation_status": "pending",
+      "compilation_status": "ingested",
       "fetched_at": "2026-11-30T19:05:17.467162+00:00",
       "path": "raw/research/2026-06-25-there-are-no-lossless-transformations-of-natural-language-text.md",
       "source": "research:prose-style",
@@ -4681,7 +4681,7 @@
       "fetched_at": "2026-11-29T16:04:01.149707+00:00",
       "path": "raw/articles/2026-03-06-eval-awareness-in-claude-opus-4-6s-browsecomp-performance.md",
       "source": "Anthropic Engineering",
-      "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
+      "title": "Eval awareness in Claude Opus 4.6\u2019s BrowseComp performance",
       "url": "https://www.anthropic.com/research/eval-awareness-browsecomp"
     },
     "https://www.anthropic.com/engineering/harness-design-long-running-apps": {
@@ -4745,7 +4745,7 @@
       "fetched_at": "2026-11-29T16:04:02.504483+00:00",
       "path": "raw/articles/2025-09-11-writing-effective-tools-for-agents-with-agents.md",
       "source": "Anthropic Engineering",
-      "title": "Writing effective tools for agents — with agents",
+      "title": "Writing effective tools for agents \u2014 with agents",
       "url": "https://www.anthropic.com/research/writing-tools-for-agents"
     },
     "https://www.anthropic.com/research/AI-assistance-coding-skills": {
@@ -4913,7 +4913,7 @@
       "fetched_at": "2026-11-29T16:04:09.151636+00:00",
       "path": "raw/articles/2026-03-23-when-upserts-dont-update-but-still-write-debugging-postgres-performance-at-scale.md",
       "source": "Datadog Engineering",
-      "title": "When upserts don’t update but still write: Debugging Postgres performance at scale",
+      "title": "When upserts don\u2019t update but still write: Debugging Postgres performance at scale",
       "url": "https://www.datadoghq.com/blog/engineering/debugging-postgres-performance/"
     },
     "https://www.datadoghq.com/blog/engineering/detecting-faulty-deployments/": {
@@ -5009,7 +5009,7 @@
       "fetched_at": "2026-11-29T16:04:15.887682+00:00",
       "path": "raw/articles/2021-02-10-engineering-spotlight-mael-nison.md",
       "source": "Datadog Engineering",
-      "title": "Engineering spotlight: Maël Nison",
+      "title": "Engineering spotlight: Ma\u00ebl Nison",
       "url": "https://www.datadoghq.com/blog/engineering/engineering-spotlight-mael-nison/"
     },
     "https://www.datadoghq.com/blog/engineering/engineering-spotlight-marie-laure-bardonnet-part-2/": {
@@ -5049,7 +5049,7 @@
       "fetched_at": "2026-11-29T16:04:08.548636+00:00",
       "path": "raw/articles/2026-08-19-20-the-ci-traffic-without-getting-slower-how-we-rebuilt-git-serving-at-datadog.md",
       "source": "Datadog Engineering",
-      "title": "20× the CI traffic without getting slower: How we rebuilt Git serving at Datadog",
+      "title": "20\u00d7 the CI traffic without getting slower: How we rebuilt Git serving at Datadog",
       "url": "https://www.datadoghq.com/blog/engineering/gitretriever/"
     },
     "https://www.datadoghq.com/blog/engineering/go-memory-regression/": {
@@ -5065,7 +5065,7 @@
       "fetched_at": "2026-11-29T16:04:09.994274+00:00",
       "path": "raw/articles/2025-07-17-how-go-1-24s-swiss-tables-saved-us-hundreds-of-gigabytes.md",
       "source": "Datadog Engineering",
-      "title": "How Go 1.24’s Swiss Tables saved us hundreds of gigabytes",
+      "title": "How Go 1.24\u2019s Swiss Tables saved us hundreds of gigabytes",
       "url": "https://www.datadoghq.com/blog/engineering/go-swiss-tables/"
     },
     "https://www.datadoghq.com/blog/engineering/grpc-dns-and-load-balancing-incident/": {
@@ -5073,7 +5073,7 @@
       "fetched_at": "2026-11-29T16:04:12.352831+00:00",
       "path": "raw/articles/2022-04-13-its-always-dns-except-when-its-not-a-deep-dive-through-grpc-kubernetes-and-aws-n.md",
       "source": "Datadog Engineering",
-      "title": "It’s always DNS . . . except when it’s not: A deep dive through gRPC, Kubernetes, and AWS networking",
+      "title": "It\u2019s always DNS . . . except when it\u2019s not: A deep dive through gRPC, Kubernetes, and AWS networking",
       "url": "https://www.datadoghq.com/blog/engineering/grpc-dns-and-load-balancing-incident/"
     },
     "https://www.datadoghq.com/blog/engineering/hackathon-project-viewing-datadog-metrics-in-minecraft/": {
@@ -5105,7 +5105,7 @@
       "fetched_at": "2026-11-29T16:04:12.303583+00:00",
       "path": "raw/articles/2022-05-12-how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management.md",
       "source": "Datadog Engineering",
-      "title": "How Datadog’s IT team automated account inactivity and SaaS spend management",
+      "title": "How Datadog\u2019s IT team automated account inactivity and SaaS spend management",
       "url": "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-account-inactivity-and-saas-spend-management/"
     },
     "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-monitoring-third-party-accounts/": {
@@ -5113,7 +5113,7 @@
       "fetched_at": "2026-11-29T16:04:15.712592+00:00",
       "path": "raw/articles/2021-04-30-how-datadogs-it-team-automated-monitoring-third-party-accounts.md",
       "source": "Datadog Engineering",
-      "title": "How Datadog’s IT team automated monitoring third-party accounts",
+      "title": "How Datadog\u2019s IT team automated monitoring third-party accounts",
       "url": "https://www.datadoghq.com/blog/engineering/how-datadogs-it-team-automated-monitoring-third-party-accounts/"
     },
     "https://www.datadoghq.com/blog/engineering/how-we-brought-datadog-data-visualization-to-ios-performance/": {
@@ -5121,7 +5121,7 @@
       "fetched_at": "2026-11-29T16:04:11.181851+00:00",
       "path": "raw/articles/2024-04-18-how-we-brought-datadogs-data-visualization-to-ios-a-focus-on-performance.md",
       "source": "Datadog Engineering",
-      "title": "How we brought Datadog’s data visualization to iOS: A focus on performance",
+      "title": "How we brought Datadog\u2019s data visualization to iOS: A focus on performance",
       "url": "https://www.datadoghq.com/blog/engineering/how-we-brought-datadog-data-visualization-to-ios-performance/"
     },
     "https://www.datadoghq.com/blog/engineering/how-we-built-the-datadog-heatmap-to-visualize-distributions-over-time-at-arbitrary-scale/": {
@@ -5145,7 +5145,7 @@
       "fetched_at": "2026-11-29T16:04:15.613669+00:00",
       "path": "raw/articles/2021-09-30-how-we-optimized-our-akka-application-using-datadogs-continuous-profiler.md",
       "source": "Datadog Engineering",
-      "title": "How we optimized our Akka application using Datadog’s Continuous Profiler",
+      "title": "How we optimized our Akka application using Datadog\u2019s Continuous Profiler",
       "url": "https://www.datadoghq.com/blog/engineering/how-we-optimized-our-akka-application-using-datadogs-continuous-profiler/"
     },
     "https://www.datadoghq.com/blog/engineering/how-we-scaled-metrics-aggregation/": {
@@ -5185,7 +5185,7 @@
       "fetched_at": "2026-11-29T16:04:09.749493+00:00",
       "path": "raw/articles/2025-10-01-inside-huskys-query-engine-real-time-access-to-100-trillion-events.md",
       "source": "Datadog Engineering",
-      "title": "Inside Husky’s query engine: Real-time access to 100 trillion events",
+      "title": "Inside Husky\u2019s query engine: Real-time access to 100 trillion events",
       "url": "https://www.datadoghq.com/blog/engineering/husky-query-architecture/"
     },
     "https://www.datadoghq.com/blog/engineering/husky-storage-compaction/": {
@@ -5233,7 +5233,7 @@
       "fetched_at": "2026-11-29T16:04:12.239878+00:00",
       "path": "raw/articles/2022-05-17-introducing-husky-datadogs-third-generation-event-store.md",
       "source": "Datadog Engineering",
-      "title": "Introducing Husky, Datadog’s third-generation event store",
+      "title": "Introducing Husky, Datadog\u2019s third-generation event store",
       "url": "https://www.datadoghq.com/blog/engineering/introducing-husky/"
     },
     "https://www.datadoghq.com/blog/engineering/introducing-kafka-kit-tools-for-scaling-kafka/": {
@@ -5281,7 +5281,7 @@
       "fetched_at": "2026-11-29T16:04:09.286317+00:00",
       "path": "raw/articles/2026-03-04-designing-mcp-tools-for-agents-lessons-from-building-datadogs-mcp-server.md",
       "source": "Datadog Engineering",
-      "title": "Designing MCP tools for agents: Lessons from building Datadog’s MCP server",
+      "title": "Designing MCP tools for agents: Lessons from building Datadog\u2019s MCP server",
       "url": "https://www.datadoghq.com/blog/engineering/mcp-server-agent-tools/"
     },
     "https://www.datadoghq.com/blog/engineering/migrating-acceptance-tests-to-synthetic-monitoring/": {
@@ -5345,7 +5345,7 @@
       "fetched_at": "2026-11-29T16:04:17.653450+00:00",
       "path": "raw/articles/2017-07-11-piecewise-regression-when-one-line-simply-isnt-enough.md",
       "source": "Datadog Engineering",
-      "title": "Piecewise regression: When one line simply isn’t enough",
+      "title": "Piecewise regression: When one line simply isn\u2019t enough",
       "url": "https://www.datadoghq.com/blog/engineering/piecewise-regression/"
     },
     "https://www.datadoghq.com/blog/engineering/postgresql-ha-kubernetes/": {
@@ -5353,7 +5353,7 @@
       "fetched_at": "2026-11-29T16:04:08.867018+00:00",
       "path": "raw/articles/2026-06-04-when-failover-isnt-safe-building-high-availability-postgresql-on-kubernetes.md",
       "source": "Datadog Engineering",
-      "title": "When failover isn’t safe: Building high-availability PostgreSQL on Kubernetes",
+      "title": "When failover isn\u2019t safe: Building high-availability PostgreSQL on Kubernetes",
       "url": "https://www.datadoghq.com/blog/engineering/postgresql-ha-kubernetes/"
     },
     "https://www.datadoghq.com/blog/engineering/profiling-improvements-in-go-1-18/": {
@@ -5513,7 +5513,7 @@
       "fetched_at": "2026-11-29T16:04:09.219829+00:00",
       "path": "raw/articles/2026-03-09-when-an-ai-agent-came-knocking-catching-malicious-contributions-in-datadogs-open.md",
       "source": "Datadog Engineering",
-      "title": "When an AI agent came knocking: Catching malicious contributions in Datadog’s open source repos",
+      "title": "When an AI agent came knocking: Catching malicious contributions in Datadog\u2019s open source repos",
       "url": "https://www.datadoghq.com/blog/engineering/stopping-hackerbot-claw-with-bewaire/"
     },
     "https://www.datadoghq.com/blog/engineering/streaming-platform-kafka-custom-abstractions/": {
@@ -5553,7 +5553,7 @@
       "fetched_at": "2026-11-29T16:04:10.275567+00:00",
       "path": "raw/articles/2025-06-17-breaking-up-a-monolith-how-were-unwinding-a-shared-database-at-scale.md",
       "source": "Datadog Engineering",
-      "title": "Breaking up a monolith: How we’re unwinding a shared database at scale",
+      "title": "Breaking up a monolith: How we\u2019re unwinding a shared database at scale",
       "url": "https://www.datadoghq.com/blog/engineering/unwinding-shared-database/"
     },
     "https://www.datadoghq.com/blog/engineering/using-datadog-apm-to-find-bottlenecks-and-performance-benchmarking/": {
@@ -5649,7 +5649,7 @@
       "fetched_at": "2026-11-29T18:03:56.730410+00:00",
       "path": "raw/articles/2026-07-24-manage-your-agents-loadout-with-dr-skill.md",
       "source": "Drew Breunig",
-      "title": "Manage Your Agent’s Loadout with Dr. Skill",
+      "title": "Manage Your Agent\u2019s Loadout with Dr. Skill",
       "url": "https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill.html"
     },
     "https://www.dbreunig.com/2026/08/14/harnesses-are-situated-agents": {
@@ -5681,7 +5681,7 @@
       "fetched_at": "2026-11-29T18:03:56.512128+00:00",
       "path": "raw/articles/2026-09-07-what-we-can-learn-from-claudes-fable-5-1-system-prompt.md",
       "source": "Drew Breunig",
-      "title": "What We Can Learn from Claude’s Fable 5.1 System Prompt",
+      "title": "What We Can Learn from Claude\u2019s Fable 5.1 System Prompt",
       "url": "https://www.dbreunig.com/2026/09/07/what-we-can-learn-from-claude-s-fable-5-1-system-prompt.html"
     },
     "https://www.dbreunig.com/2026/10/14/context-inertia": {
@@ -5689,7 +5689,7 @@
       "fetched_at": "2026-11-29T18:03:56.473358+00:00",
       "path": "raw/articles/2026-10-14-context-inertia-when-agents-wont-let-go.md",
       "source": "Drew Breunig",
-      "title": "Context Inertia: When Agents Won’t Let Go",
+      "title": "Context Inertia: When Agents Won\u2019t Let Go",
       "url": "https://www.dbreunig.com/2026/10/14/context-inertia.html"
     },
     "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering": {
@@ -5741,7 +5741,7 @@
       "fetched_at": "2026-11-29T21:03:11.407806+00:00",
       "path": "raw/research/2026-03-11-mcp-is-up-to-32-more-expensive-than-cli-heres-why-we-still-use-it.md",
       "source": "research:tools-mcps",
-      "title": "MCP is up to 32× more expensive than CLI. Here’s why we still use it.",
+      "title": "MCP is up to 32\u00d7 more expensive than CLI. Here\u2019s why we still use it.",
       "url": "https://www.scalekit.com/blog/mcp-vs-cli-use"
     },
     "youtube:-NFMsM2y0Vk": {
@@ -5749,7 +5749,7 @@
       "fetched_at": "2026-11-29T16:03:46.957217+00:00",
       "path": "raw/talks/2026-11-23-12-rules-for-a-software-factory-that-doesn-t-ship-slop-dex-horthy-factory.md",
       "source": "AI Engineer",
-      "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
+      "title": "12 Rules for a Software Factory That Doesn't Ship Slop \u2014 Dex Horthy, Factory",
       "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk"
     },
     "youtube:1S4hx3wgvBE": {
@@ -5757,7 +5757,7 @@
       "fetched_at": "2026-11-29T16:03:27.769973+00:00",
       "path": "raw/talks/2026-11-26-stop-building-software-factories-justin-mccarthy-diffusion.md",
       "source": "AI Engineer",
-      "title": "Stop Building Software Factories — Justin McCarthy, Diffusion",
+      "title": "Stop Building Software Factories \u2014 Justin McCarthy, Diffusion",
       "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE"
     },
     "youtube:438fSpJ-FjE": {
@@ -5765,7 +5765,7 @@
       "fetched_at": "2026-11-29T16:02:56.773491+00:00",
       "path": "raw/talks/2026-11-29-ontologies-as-guardrails-for-agents-frank-coyle-uc-berkeley.md",
       "source": "AI Engineer",
-      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "title": "Ontologies as Guardrails for Agents \u2014 Frank Coyle, UC Berkeley",
       "url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
     },
     "youtube:5hhlNHRVxB4": {
@@ -5773,7 +5773,7 @@
       "fetched_at": "2026-11-29T16:03:01.460436+00:00",
       "path": "raw/talks/2026-11-28-autocomplete-for-actions-system-one-from-the-ui-to-the-db-scott-roberts-workday.md",
       "source": "AI Engineer",
-      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "title": "Autocomplete for Actions: System One from the UI to the DB \u2014 Scott Roberts, Workday",
       "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4"
     },
     "youtube:DQwcuXgAIA0": {
@@ -5781,7 +5781,7 @@
       "fetched_at": "2026-11-29T16:03:04.271036+00:00",
       "path": "raw/talks/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo.md",
       "source": "AI Engineer",
-      "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+      "title": "Your LLM Judge Is Hallucinating Too \u2014 Brian Kennedy, ZoomInfo",
       "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0"
     },
     "youtube:GKSQYbELDzw": {
@@ -5789,7 +5789,7 @@
       "fetched_at": "2026-11-29T16:03:56.359885+00:00",
       "path": "raw/talks/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic.md",
       "source": "AI Engineer",
-      "title": "What Runs Where? Local AI in Production — Ahmad Osman, Osmantic",
+      "title": "What Runs Where? Local AI in Production \u2014 Ahmad Osman, Osmantic",
       "url": "https://www.youtube.com/watch?v=GKSQYbELDzw"
     },
     "youtube:JNexz3Tbiu8": {
@@ -5797,7 +5797,7 @@
       "fetched_at": "2026-11-29T16:03:51.509662+00:00",
       "path": "raw/talks/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronacher-earendil.md",
       "source": "AI Engineer",
-      "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
+      "title": "Build the Workshop Before the Software Factory \u2014 Armin Ronacher, Earendil",
       "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8"
     },
     "youtube:K5_ST-kMrvY": {
@@ -5805,7 +5805,7 @@
       "fetched_at": "2026-11-29T16:03:09.138292+00:00",
       "path": "raw/talks/2026-11-27-stop-paying-llm-prices-for-yes-or-no-answers-chinmay-goyal-glean.md",
       "source": "AI Engineer",
-      "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+      "title": "Stop Paying LLM Prices for Yes-or-No Answers \u2014 Chinmay Goyal, Glean",
       "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY"
     },
     "youtube:MDI81OaZAD4": {
@@ -5813,7 +5813,7 @@
       "fetched_at": "2026-11-29T16:03:59.754009+00:00",
       "path": "raw/talks/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman-ramp.md",
       "source": "AI Engineer",
-      "title": "How to build an agent that builds the culture — Zach Bruggeman, Ramp",
+      "title": "How to build an agent that builds the culture \u2014 Zach Bruggeman, Ramp",
       "url": "https://www.youtube.com/watch?v=MDI81OaZAD4"
     },
     "youtube:SRhXgeNluIk": {
@@ -5821,7 +5821,7 @@
       "fetched_at": "2026-11-29T16:03:42.771005+00:00",
       "path": "raw/talks/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-gas-town.md",
       "source": "AI Engineer",
-      "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
+      "title": "Software Factories: Escape from Trash Mountain \u2014 Steve Yegge, Gas Town",
       "url": "https://www.youtube.com/watch?v=SRhXgeNluIk"
     },
     "youtube:TvsF67C2F54": {
@@ -5829,7 +5829,7 @@
       "fetched_at": "2026-11-29T16:03:39.562477+00:00",
       "path": "raw/talks/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-sumner-anthropic.md",
       "source": "AI Engineer",
-      "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+      "title": "How to Ship Millions of Lines of Agent-Written Code \u2014 Jarred Sumner, Anthropic",
       "url": "https://www.youtube.com/watch?v=TvsF67C2F54"
     },
     "youtube:Xyb1Bn_L2U4": {
@@ -5837,7 +5837,7 @@
       "fetched_at": "2026-11-29T16:03:35.504786+00:00",
       "path": "raw/talks/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp.md",
       "source": "AI Engineer",
-      "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
+      "title": "How 21 People Built a $100M+ Agent Company \u2014 Quinn Slack, Amp",
       "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4"
     },
     "youtube:bFcob2p6u3A": {
@@ -5845,7 +5845,7 @@
       "fetched_at": "2026-11-29T16:03:23.918895+00:00",
       "path": "raw/talks/2026-11-26-execution-is-free-how-ambitious-are-you-jason-liu-openai.md",
       "source": "AI Engineer",
-      "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
+      "title": "Execution Is Free. How Ambitious Are You? \u2014 Jason Liu, OpenAI",
       "url": "https://www.youtube.com/watch?v=bFcob2p6u3A"
     },
     "youtube:cYcYfM9Mvwo": {
@@ -5853,7 +5853,7 @@
       "fetched_at": "2026-11-29T16:03:19.529661+00:00",
       "path": "raw/talks/2026-11-27-why-cloudflare-became-a-neolab-michelle-chen-cloudflare.md",
       "source": "AI Engineer",
-      "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+      "title": "Why Cloudflare Became a Neolab \u2014 Michelle Chen, Cloudflare",
       "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo"
     },
     "youtube:wrfbI5eyLAI": {
@@ -5861,7 +5861,7 @@
       "fetched_at": "2026-11-29T16:03:31.058399+00:00",
       "path": "raw/talks/2026-11-25-1-000-claude-agents-formalized-fermat-s-last-theorem-lance-martin-anthropic.md",
       "source": "AI Engineer",
-      "title": "1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic",
+      "title": "1,000 Claude Agents Formalized Fermat's Last Theorem \u2014 Lance Martin, Anthropic",
       "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI"
     }
   }
