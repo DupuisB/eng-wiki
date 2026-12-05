@@ -50,6 +50,8 @@ sources:
 
 ## Related Pages
 - [Guide: Agentic Systems & AI-Native Engineering](../guides/agentic-systems-and-ai-engineering.md)
+- [Loop vs. Graph Agent Orchestration and Scaling Laws](../concepts/loop-vs-graph-agent-orchestration.md)
+- [Ralph Wiggum and Fresh-Context Agent Loops](../playbooks/ralph-wiggum-and-fresh-context-loops.md)
 - [Agent Context Engineering, Memory, and Skills](../concepts/agent-context-engineering-and-skills.md)
 - [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md)
 - [Durable Agent Compute (Sprites)](../concepts/durable-agent-compute-sprites.md)

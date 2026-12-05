@@ -1,7 +1,7 @@
 ---
 topic: "Guide: Agentic Systems & AI-Native Engineering"
 confidence: high
-last_verified: 2026-11-30
+last_verified: 2026-12-05
 sources:
   - raw/articles/2024-12-19-building-effective-agents.md
   - raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md
@@ -27,6 +27,12 @@ sources:
   - raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md
   - raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md
   - raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md
+  - raw/research/2024-12-19-building-effective-ai-agents.md
+  - raw/research/2025-06-12-dont-build-multi-agents.md
+  - raw/research/2023-06-23-towards-a-science-of-scaling-agent-systems.md
+  - raw/research/2026-01-31-an-llm-compiler-for-parallel-function-calling.md
+  - raw/research/2026-11-13-langgraph-runtime.md
+  - raw/research/2025-07-14-ralph-wiggum-as-a-software-engineer.md
 ---
 
 # Guide: Agentic Systems & AI-Native Engineering
@@ -46,6 +52,8 @@ Once a team moves from one-off prompts to a shared library of `SKILL.md` modules
 The same attention economics govern how you expose tools. Stuffing forty verbose REST schemas into every turn burns context before the agent even reads the user's request. On quick single-step lookups, native CLIs paired with a compact `SKILL.md` beat raw MCP servers by an order of magnitude; on multi-step stateful workflows, **Code Mode MCP** lets the agent compose small sandboxed scripts instead of juggling intermediate JSON turns, while **MCP Gateways** restore token efficiency in multi-tenant B2B environments where ambient local credentials are unacceptable—see [Agent Tool Use, MCP Design, and Code Mode](../concepts/agent-tool-use-and-mcp.md). Just as importantly, don't assume cutting raw tool-output tokens automatically cuts your cloud bill: because prompt caching already discounts repeated prefix reads steeply, aggressive lossy compression can actually raise total spend by corrupting edit anchors and forcing extra diagnosis turns, a counterintuitive dynamic unpacked in [Token Reduction vs. Billed Cost in Coding Agents](../concepts/token-reduction-vs-billed-cost.md). *(Sources: `raw/research/2026-03-11-mcp-is-up-to-32-more-expensive-than-cli-heres-why-we-still-use-it.md`, `raw/research/2026-06-01-token-reduction-is-not-cost-reduction-an-empirical-study-of-end-to-end-efficienc.md`.)*
 
 Once tasks stretch past a single turn, the architecture itself needs to split apart. Treating the reasoning loop, the durable session state, and the execution sandbox as separate pieces lets an agent pause, inspect telemetry, spawn focused workers, and recover without losing the plot. You can trace those architectural patterns in [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md). When that loop runs 24/7 across messaging channels, browsers, and background crons—as in `OpenClaw`, `Hermes`, `Dots`, and `Muse`—the upside in asynchronous triage and long-horizon optimization collides with a ~60% messy-workspace ceiling and a ~15.7% safety failure rate, a trade-off unpacked in [Always-On Autonomous Agents (`OpenClaw`, `Hermes`, `Dots`, `Muse`)](../concepts/always-on-autonomous-agents.md). *(Sources: `raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md`, `raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md`, `raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md`.)*
+
+Choosing the right control-flow topology—a single-threaded loop, a compiled parallel DAG, or a checkpointed cyclic state machine—matters just as much as the harness around it. Adding agents indiscriminately backfires on sequential or tool-heavy work, degrading accuracy once a single agent already clears roughly 45%, whereas DAG planners and Pregel-style state machines shine when tool calls can be parallelized or runs must pause and resume durably—examined in [Loop vs. Graph Agent Orchestration and Scaling Laws](../concepts/loop-vs-graph-agent-orchestration.md). At the minimalist extreme, greenfield builders often skip graph frameworks altogether and run a stateless `while` loop that wipes the context window on every iteration and stores all state in `specs/*`, `@fix_plan.md`, and Git; that operational discipline is laid out in [Ralph Wiggum and Fresh-Context Agent Loops](../playbooks/ralph-wiggum-and-fresh-context-loops.md). *(Sources: `raw/research/2024-12-19-building-effective-ai-agents.md`, `raw/research/2025-06-12-dont-build-multi-agents.md`, `raw/research/2023-06-23-towards-a-science-of-scaling-agent-systems.md`, `raw/research/2026-01-31-an-llm-compiler-for-parallel-function-calling.md`, `raw/research/2026-11-13-langgraph-runtime.md`, `raw/research/2025-07-14-ralph-wiggum-as-a-software-engineer.md`.)*
 
 Just as important is knowing when *not* to reach for a giant generative model. Many routing, gating, and classification steps in an agent loop are simple yes-or-no decisions where paying frontier latency and token prices makes no sense. Smaller, prompt-steered models designed specifically for bounded decisions handle those gates faster and far more predictably—see [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md), alongside the broader hardware and cost curve in [Local AI Inference, Model Economics, and Architectures](../concepts/local-ai-and-frontier-model-economics.md). *(Source: `raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md`.)*
 

@@ -97,3 +97,8 @@
 - Archived 7 primary sources (`agent-wiki-docs`): Karpathy `llm-wiki.md` gist, `arXiv:2610.27381` (Documentation Drift in AI-Generated PRs), `arXiv:2510.24428` (`CodeWiki` + `CodeWikiBench`), `arXiv:2402.16667` (`RepoAgent`), `llmstxt.org` v2.1 spec, Vercel `Accept: text/markdown` content negotiation, and `docs.devin.ai` `DeepWiki` (`.devin/wiki.json`).
 - Created `wiki/playbooks/agent-maintained-wikis-and-human-docs.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 7 sources `"ingested"` in `state.json`.
+
+## 2026-12-05 — RESEARCH: Loop and Graph Agent Orchestration (6 sources)
+- Archived 6 primary sources (`loop-graph-orchestration-2026-12-05`): Anthropic (`Building effective AI agents`), Geoffrey Huntley (`Ralph Wiggum as a "software engineer"`), Cognition (`Don't Build Multi-Agents`), Google Research/MIT/DeepMind (`arXiv:2512.08296` scaling laws across 180 configurations), UC Berkeley (`arXiv:2312.04511` `LLMCompiler`), and LangGraph (`Pregel` runtime & `DeltaChannel`).
+- Created `wiki/concepts/loop-vs-graph-agent-orchestration.md` and `wiki/playbooks/ralph-wiggum-and-fresh-context-loops.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/concepts/long-running-agent-harnesses.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 6 sources `"ingested"` in `state.json`.
