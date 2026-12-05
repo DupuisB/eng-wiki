@@ -35,11 +35,11 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 ## Detailed Pillar Mapping
 
 ### 1. Multi-agent orchestration & collaboration patterns — **Strong**
-- **Covered by**: [Long-Running Agent Harnesses and Multi-Agent Coordination](concepts/long-running-agent-harnesses.md), [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](concepts/always-on-autonomous-agents.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
-- **Next to hunt**: Quantitative failure rates of hierarchical vs. swarm topologies and inter-agent conflict resolution on shared Git worktrees.
+- **Covered by**: [Long-Running Agent Harnesses and Multi-Agent Coordination](concepts/long-running-agent-harnesses.md), [Loop vs. Graph Agent Orchestration and Scaling Laws](concepts/loop-vs-graph-agent-orchestration.md), [Always-On Autonomous Agents (OpenClaw, Hermes, Dots, Muse)](concepts/always-on-autonomous-agents.md), [Durable Agent Compute (Sprites)](concepts/durable-agent-compute-sprites.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
+- **Next to hunt**: Inter-agent conflict resolution on shared Git worktrees and longitudinal production postmortems on checkpointed cyclic graphs.
 
 ### 2. Best-in-class agentic workflows — **Strong**
-- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
+- **Covered by**: [Agentic Coding Workflows and Large-Scale Migrations](playbooks/agentic-coding-and-migrations.md), [Ralph Wiggum and Fresh-Context Agent Loops](playbooks/ralph-wiggum-and-fresh-context-loops.md), [Agentic Software Factories and Anti-Slop Engineering](playbooks/agentic-software-factories.md), [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](playbooks/agentic-vulnerability-scanning-and-patching.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md).
 - **Next to hunt**: End-to-end greenfield feature-delivery post-mortems comparing spec-driven vs. iterative TDD loops.
 
 ### 3. Effective agent prompting — **Partial**
