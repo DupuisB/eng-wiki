@@ -98,6 +98,11 @@
 - Created `wiki/playbooks/agent-maintained-wikis-and-human-docs.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 7 sources `"ingested"` in `state.json`.
 
+## 2026-12-05 — RESEARCH: Ambitious Prompting, Property Tests, Formal Proofs & Dead Code Cleanup (6 sources)
+- Archived 6 primary sources (`ambitious-prompting-property-tests-2026-12-05`): `arXiv:2510.09907` + `anthropic.com/research/property-based-testing` (`agentic-pbt`), `arXiv:2506.18315` (`Property-Generated Solver`), `anthropic.com/research/formal-verification` (OSS-Fuzz RISC-V/Rocq proofs), `uber.com/us/en/blog/ai-code-cleanup/` (`AutoClean` + `PolyglotPiranha` + `CodeCourt`), and `factory.com/articles/dead-code-removal-coding-agents`.
+- Created `wiki/playbooks/agentic-property-based-testing.md`, `wiki/concepts/llm-formal-verification-and-proof-synthesis.md`, and `wiki/playbooks/agentic-dead-code-and-flag-cleanup.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md` and `wiki/index.md`.
+- Marked all 6 sources `"ingested"` in `state.json`.
+
 ## 2026-12-06 — RESEARCH: Delusional Prompting & Verification Bounds (5 sources)
 - Archived 5 primary sources (`delusional-prompting`): `blog.manig.dev` ("Delusional Prompts: Why AI Agents Need Bigger Asks"), `SpecBench` (`arXiv:2605.21384`), `Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems` (`arXiv:2610.12822`), `LSCBench` (`arXiv:2610.14766`), and `Towards Understanding Specification Gaming in Reasoning Models` (`arXiv:2605.02269`).
 - Created `wiki/concepts/delusional-prompting-and-verification-bounds.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md` (Pillar 3), and `wiki/index.md`.
