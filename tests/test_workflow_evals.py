@@ -237,6 +237,13 @@ def test_scoped_research_compiles_links_validates_and_marks_in_order(tmp_path: P
     indexed = run_script(tmp_path, "wiki_queue.py", "search", "restart behavior")
     assert indexed.stdout == matches.stdout
 
+    empty_pillar = run_script(tmp_path, "wiki_queue.py", "search", "--pillar", "16")
+    assert empty_pillar.returncode == 0
+    assert empty_pillar.stdout == ""
+
+    bad_limit = run_script(tmp_path, "wiki_queue.py", "search", "provenance", "--limit", "0")
+    assert bad_limit.returncode == 2
+
 
 def test_diff_review_uses_committed_evidence_for_claims_and_recommendations(tmp_path: Path) -> None:
     def git(*args: str) -> None:

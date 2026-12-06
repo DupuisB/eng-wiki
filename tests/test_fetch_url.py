@@ -237,3 +237,44 @@ def test_fetch_url_rewrites_arxiv_pdf_to_html_and_falls_back_to_abs(
         "https://arxiv.org/abs/2401.12345",
     ]
     assert (output_dir / "research" / "2024-01-22-paper-title.md").is_file()
+
+
+def test_fetch_url_fixes_stale_arxiv_metadata_date_and_dedups_variants(
+    tmp_path: Path, monkeypatch
+) -> None:
+    state_path = tmp_path / "state.json"
+    output_dir = tmp_path / "raw"
+    html_url = "https://arxiv.org/html/2512.08296v1"
+    abs_url = "https://arxiv.org/abs/2512.08296"
+    long_body = " ".join(["scaling"] * 420)
+
+    monkeypatch.setattr(
+        fetch_url.trafilatura, "fetch_url", MagicMock(return_value="<html>ok</html>")
+    )
+    monkeypatch.setattr(fetch_url.trafilatura, "extract", lambda html, **kw: long_body)
+    monkeypatch.setattr(
+        fetch_url.trafilatura,
+        "extract_metadata",
+        lambda html, **kw: SimpleNamespace(title="Scaling Agents", date="2023-06-23"),
+    )
+
+    first = fetch_url.fetch_urls(
+        urls=[html_url],
+        state_path=state_path,
+        output_dir=output_dir,
+        tag="orchestration",
+    )
+    assert first["written"] == 1
+    expected = output_dir / "research" / "2025-12-01-scaling-agents.md"
+    assert expected.is_file()
+    meta, _ = _parse_frontmatter(expected.read_text(encoding="utf-8"))
+    assert meta["published_at"] == "2025-12-01"
+
+    second = fetch_url.fetch_urls(
+        urls=[abs_url],
+        state_path=state_path,
+        output_dir=output_dir,
+        tag="orchestration-2",
+    )
+    assert second["skipped_existing"] == 1
+    assert second["written"] == 0

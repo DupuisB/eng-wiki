@@ -95,12 +95,50 @@ def load_sources(sources_path: Path) -> list[dict[str, Any]]:
     return validated
 
 
+ARXIV_PATH_RE = re.compile(r"^/(?:abs|html|pdf)/(\d{4}\.\d+(?:v\d+)?)(?:\.pdf)?/?$")
+
+
+def canonicalize_url(url: str) -> str:
+    """Normalize a URL for duplicate detection across feeds and direct fetches."""
+    raw = url.strip()
+    if not raw:
+        return ""
+    parsed = urlparse(raw)
+    if not parsed.scheme or not parsed.netloc:
+        return raw
+    host = parsed.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = parsed.path.rstrip("/") or "/"
+    if host == "arxiv.org":
+        match = ARXIV_PATH_RE.match(parsed.path)
+        if match:
+            paper_id = re.sub(r"v\d+$", "", match.group(1))
+            return f"https://arxiv.org/abs/{paper_id}"
+    query_pairs = [
+        (k, v)
+        for k, v in parse_qs(parsed.query, keep_blank_values=True).items()
+        if not k.lower().startswith("utm_")
+    ]
+    query = "&".join(f"{k}={v}" for k, vals in sorted(query_pairs) for v in vals)
+    return f"https://{host}{path}" + (f"?{query}" if query else "")
+
+
 def is_processed(state: dict[str, Any], item_id: str, url: str) -> bool:
     """Return True if an item ID or URL has already been recorded in state."""
     processed = state.get("processed", {})
     if item_id in processed:
         return True
-    return any(entry.get("url") == url for entry in processed.values() if isinstance(entry, dict))
+    target = canonicalize_url(url)
+    for entry in processed.values():
+        if not isinstance(entry, dict):
+            continue
+        entry_url = entry.get("url")
+        if entry_url == url or (
+            isinstance(entry_url, str) and target and canonicalize_url(entry_url) == target
+        ):
+            return True
+    return False
 
 
 def mark_processed(
@@ -175,7 +213,10 @@ class FetchLedger:
             same_video = item_id.startswith("youtube:") and extract_youtube_video_id(
                 {"link": archived_url}
             ) == item_id.removeprefix("youtube:")
-            if url != archived_url and not same_video:
+            same_url = url == archived_url or (
+                bool(url) and canonicalize_url(url) == canonicalize_url(archived_url)
+            )
+            if not same_url and not same_video:
                 continue
             tag = meta.get("research_tag")
             source = str(meta.get("source") or (f"research:{tag}" if tag else "research"))
