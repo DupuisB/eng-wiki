@@ -1540,6 +1540,14 @@
       "title": "Evaluating skill output quality",
       "url": "https://agentskills.io/skill-creation/evaluating-skills"
     },
+    "https://arxiv.org/abs/2510.09907": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:10.200295+00:00",
+      "path": "raw/research/2025-10-10-agentic-property-based-testing-finding-bugs-across-the-python-ecosystem.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "Agentic Property-Based Testing: Finding Bugs Across the Python Ecosystem",
+      "url": "https://arxiv.org/abs/2510.09907"
+    },
     "https://arxiv.org/abs/2603.27517": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T22:06:50.563030+00:00",
@@ -1635,6 +1643,14 @@
       "source": "research:ux-ui",
       "title": "DesignCoder: Hierarchy-Aware and Self-Correcting UI Code Generation with Large Language Models",
       "url": "https://arxiv.org/html/2506.13663"
+    },
+    "https://arxiv.org/html/2506.18315v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:09.451492+00:00",
+      "path": "raw/research/2026-01-31-use-property-based-testing-to-bridge-llm-code-generation-and-validationthanks-1t.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "Use Property-Based Testing to Bridge LLM Code Generation and ValidationThanks: 1These authors contributed equally to this work. Thanks: 2Corresponding author.",
+      "url": "https://arxiv.org/html/2506.18315v1"
     },
     "https://arxiv.org/html/2507.22827": {
       "compilation_status": "ingested",
@@ -3572,6 +3588,14 @@
       "title": "You Don't Really Need Another MOOC",
       "url": "https://eugeneyan.com/writing/you-dont-need-another-mooc"
     },
+    "https://factory.com/articles/dead-code-removal-coding-agents": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:10.059482+00:00",
+      "path": "raw/research/2026-09-22-dead-code-removal-with-coding-agents.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "Dead code removal with coding agents",
+      "url": "https://factory.com/articles/dead-code-removal-coding-agents"
+    },
     "https://fly.io/blog/agent-swarms-on-sprites/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T18:04:16.370211+00:00",
@@ -4980,6 +5004,14 @@
       "title": "Confidential Inference via Trusted Virtual Machines",
       "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
     },
+    "https://www.anthropic.com/research/formal-verification": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:09.665039+00:00",
+      "path": "raw/research/2026-10-22-llms-are-making-formal-software-verification-feasible-at-a-much-larger-scale.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "LLMs are making formal software verification feasible at a much larger scale",
+      "url": "https://www.anthropic.com/research/formal-verification"
+    },
     "https://www.anthropic.com/research/migrating-api-to-rust": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T16:04:00.112939+00:00",
@@ -4987,6 +5019,14 @@
       "source": "Anthropic Engineering",
       "title": "Migrating our Messages API to Rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    "https://www.anthropic.com/research/property-based-testing": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:06.578677+00:00",
+      "path": "raw/research/2026-01-14-finding-bugs-with-claude-and-property-based-testing.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "Finding bugs with Claude and property-based testing",
+      "url": "https://www.anthropic.com/research/property-based-testing"
     },
     "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-incident-response/": {
       "compilation_status": "ingested",
@@ -5943,6 +5983,14 @@
       "source": "research:tools-mcps",
       "title": "MCP is up to 32× more expensive than CLI. Here’s why we still use it.",
       "url": "https://www.scalekit.com/blog/mcp-vs-cli-use"
+    },
+    "https://www.uber.com/us/en/blog/ai-code-cleanup/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T20:27:09.915317+00:00",
+      "path": "raw/research/2026-12-05-using-ai-to-delete-code-agentic-tech-debt-cleanup-at-uber.md",
+      "source": "research:ambitious-prompting-property-tests-2026-12-05",
+      "title": "Using AI to Delete Code: Agentic Tech Debt Cleanup at Uber",
+      "url": "https://www.uber.com/us/en/blog/ai-code-cleanup/"
     },
     "youtube:-NFMsM2y0Vk": {
       "compilation_status": "ingested",
