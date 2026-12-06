@@ -90,6 +90,7 @@ export default defineConfig({
       { text: 'Guides', link: wikiData.firstRoutes.guides },
       { text: 'Playbooks', link: wikiData.firstRoutes.playbooks },
       { text: 'Concepts', link: wikiData.firstRoutes.concepts },
+      { text: 'Watchlist', link: wikiData.firstRoutes.watchlist },
       { text: 'Catalog', link: '/catalog' },
       { text: 'Log', link: '/log' },
     ],

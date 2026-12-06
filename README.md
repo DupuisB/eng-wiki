@@ -13,8 +13,8 @@ It exists to separate durable system-design invariants, quantitative benchmarks,
 3. **Preserve disagreement**: Conflicting production findings are never averaged into false consensus. Divergent results are recorded side-by-side in `## Tensions & Trade-offs` with dates and operating context.
 4. **60-day watchlist TTL**: Unproven tools, MCPs, and contested claims land in `wiki/watchlist/` with `last_verified` (YYYY-MM-DD). Entries older than 60 days are flagged by `LINT` and only graduate to `wiki/playbooks/` after surviving real codebase use.
 5. **Source tiering by skin-in-the-game** (`sources.yaml`):
-   - **Tier 1**: Direct practitioner talks and primary lab engineering (`AI Engineer`, `Anthropic Engineering`, `Simon Willison`).
-   - **Tier 2**: Large-scale production infrastructure and incident post-mortems (`Cloudflare Blog`, `Datadog Engineering`).
+   - **Tier 1**: Direct practitioner talks, primary lab engineering, and systems/ML deep-dives (`AI Engineer`, `Anthropic Engineering`, `Simon Willison`, `Eugene Yan`, `Hamel Husain`, `Drew Breunig`, `Marc Brooker`, `Jepsen`).
+   - **Tier 2**: Large-scale production infrastructure and incident post-mortems (`Fly.io Blog`, `Cloudflare Blog`, `Datadog Engineering`).
 
 ## 16 Focus Pillars
 
@@ -49,13 +49,17 @@ See [`wiki/pillars.md`](wiki/pillars.md) for the live Coverage & Gap Map showing
 ├── state.json          # Ingestion cursor state for fetch_sources.py and fetch_url.py
 ├── scripts/
 │   ├── fetch_sources.py
-│   ├── fetch_url.py    # Targeted primary-source archiver for raw/research/
-│   └── lint_wiki.py    # Structural linter for wiki/
+│   ├── fetch_url.py           # Targeted primary-source archiver for raw/research/
+│   ├── lint_wiki.py           # Structural linter for wiki/
+│   ├── verify_diff_claims.py  # Diff claim & archive evidence extractor for PR review
+│   ├── wiki_ledger.py         # Atomic JSON ledger locking and staged writes
+│   └── wiki_queue.py          # Pending queue, status marking, and catalog search
 ├── site/               # VitePress web portal (srcDir: ../wiki)
 ├── tests/
 │   ├── test_fetch_sources.py
 │   ├── test_fetch_url.py
-│   └── test_wiki_lint.py
+│   ├── test_wiki_lint.py
+│   └── test_workflow_evals.py
 ├── raw/                # Immutable primary sources (never edit)
 │   ├── articles/       # Markdown articles with frontmatter
 │   ├── research/       # Verbatim primary sources archived via fetch_url.py
