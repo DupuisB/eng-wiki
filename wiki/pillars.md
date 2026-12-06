@@ -43,7 +43,7 @@ This page is the permanent backbone of `eng-wiki`. It maps our **16 Focus Pillar
 - **Next to hunt**: End-to-end greenfield feature-delivery post-mortems comparing spec-driven vs. iterative TDD loops.
 
 ### 3. Effective agent prompting — **Partial**
-- **Covered by**: [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [AI Prose Tells, Stylometry, and Style Transfer](concepts/ai-prose-tells-and-style-transfer.md), [Humanizing Agent Prose and Writing Style Instructions](playbooks/humanizing-agent-prose-and-style-guides.md).
+- **Covered by**: [Agent Context Engineering, Memory, and Skills](concepts/agent-context-engineering-and-skills.md), [Delusional Prompting and Verification Bounds](concepts/delusional-prompting-and-verification-bounds.md), [Bounded Decision Models vs. Generative LLMs](concepts/bounded-decision-models.md), [Agent-Native Organization Operations and Provenance](playbooks/agent-native-org-operations.md), [AI Prose Tells, Stylometry, and Style Transfer](concepts/ai-prose-tells-and-style-transfer.md), [Humanizing Agent Prose and Writing Style Instructions](playbooks/humanizing-agent-prose-and-style-guides.md).
 - **Gaps to hunt**: Controlled benchmarks on system-prompt structure vs. tool-description placement, few-shot example selection, and structured-output failure modes.
 
 ### 4. Context engineering & memory hygiene — **Strong**

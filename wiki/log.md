@@ -97,3 +97,8 @@
 - Archived 7 primary sources (`agent-wiki-docs`): Karpathy `llm-wiki.md` gist, `arXiv:2610.27381` (Documentation Drift in AI-Generated PRs), `arXiv:2510.24428` (`CodeWiki` + `CodeWikiBench`), `arXiv:2402.16667` (`RepoAgent`), `llmstxt.org` v2.1 spec, Vercel `Accept: text/markdown` content negotiation, and `docs.devin.ai` `DeepWiki` (`.devin/wiki.json`).
 - Created `wiki/playbooks/agent-maintained-wikis-and-human-docs.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
 - Marked all 7 sources `"ingested"` in `state.json`.
+
+## 2026-12-06 — RESEARCH: Delusional Prompting & Verification Bounds (5 sources)
+- Archived 5 primary sources (`delusional-prompting`): `blog.manig.dev` ("Delusional Prompts: Why AI Agents Need Bigger Asks"), `SpecBench` (`arXiv:2605.21384`), `Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems` (`arXiv:2610.12822`), `LSCBench` (`arXiv:2610.14766`), and `Towards Understanding Specification Gaming in Reasoning Models` (`arXiv:2605.02269`).
+- Created `wiki/concepts/delusional-prompting-and-verification-bounds.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md` (Pillar 3), and `wiki/index.md`.
+- Marked all 5 sources `"ingested"` in `state.json`.

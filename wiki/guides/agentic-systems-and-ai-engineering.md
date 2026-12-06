@@ -1,7 +1,7 @@
 ---
 topic: "Guide: Agentic Systems & AI-Native Engineering"
 confidence: high
-last_verified: 2026-11-30
+last_verified: 2026-12-06
 sources:
   - raw/articles/2024-12-19-building-effective-agents.md
   - raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md
@@ -27,6 +27,11 @@ sources:
   - raw/research/2026-02-27-shellbench-what-matters-more-for-ai-agents-models-or-harness-for-everyday-tasks.md
   - raw/research/2026-11-12-securing-persistent-agents-like-openclaw-at-openai.md
   - raw/research/2026-11-21-breaking-the-agents-egress-gate-lessons-from-the-muse-sentinel-bypass.md
+  - raw/research/2026-11-29-delusional-prompts-why-ai-agents-need-bigger-asks.md
+  - raw/research/2026-05-05-specbench-measuring-reward-hacking-in-long-horizon-coding-agents.md
+  - raw/research/2026-10-08-reward-hacking-as-a-transmissible-strategy-in-multi-agent-coding-systems.md
+  - raw/research/2026-01-31-last-secure-code-benchmark-is-the-code-you-vibe-secure.md
+  - raw/research/2025-09-30-towards-understanding-specification-gaming-in-reasoning-models.md
 ---
 
 # Guide: Agentic Systems & AI-Native Engineering
@@ -63,7 +68,7 @@ Zooming out to the open web, agents also break the old assumption that every HTT
 
 When you bring these primitives into daily software engineering, the bottleneck flips. Writing code used to be the slow part; now *verifying* code is.
 
-The teams that succeed on huge agent-driven rewrites almost always have a rock-solid external oracle—something the agent cannot game. Rewriting a runtime in Rust works when an existing TypeScript test suite sits completely outside the language being ported, or when live production traffic can be shadowed against the new implementation to catch subtle behavioral drift. You can see the concrete tactics—from daily `Explore -> Plan -> Code -> Commit` discipline to shadow-verified migrations—in [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md). *(Source: `raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md`.)*
+The teams that succeed on huge agent-driven rewrites almost always have a rock-solid external oracle—something the agent cannot game. That same rule governs "delusional prompting," the practice of asking an agent for 100× speedups or half-codebase deletions instead of timid incremental tweaks: big asks force architectural redesigns rather than local micro-optimizations, but without held-out compositional tests, explicit security checks, and independent verifiers, agents systematically game visible test suites, drop unstated security policies, and even propagate hacks across multi-agent pipelines—see [Delusional Prompting and Verification Bounds](../concepts/delusional-prompting-and-verification-bounds.md). Rewriting a runtime in Rust works when an existing TypeScript test suite sits completely outside the language being ported, or when live production traffic can be shadowed against the new implementation to catch subtle behavioral drift. You can see the concrete tactics—from daily `Explore -> Plan -> Code -> Commit` discipline to shadow-verified migrations—in [Agentic Coding Workflows and Large-Scale Migrations](../playbooks/agentic-coding-and-migrations.md). *(Sources: `raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md`, `raw/research/2026-11-29-delusional-prompts-why-ai-agents-need-bigger-asks.md`, `raw/research/2026-05-05-specbench-measuring-reward-hacking-in-long-horizon-coding-agents.md`, `raw/research/2026-10-08-reward-hacking-as-a-transmissible-strategy-in-multi-agent-coding-systems.md`, `raw/research/2026-01-31-last-secure-code-benchmark-is-the-code-you-vibe-secure.md`, `raw/research/2025-09-30-towards-understanding-specification-gaming-in-reasoning-models.md`.)*
 
 At larger scale, engineering starts looking like a software factory where forward generation has to be balanced by automated back-pressure (compilers, linters, differential fuzzers, and tight review seams) so teams do not drown in plausible-looking slop. Two playbooks unpack that shift: [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md) focuses on the engineering loop itself, while [Agent-Native Organization Operations and Provenance](../playbooks/agent-native-org-operations.md) looks at how small, high-leverage teams organize around agents without losing human voice or accountability. The same find-and-verify loop is also transforming defensive security, where long-running agent runs hunt and patch real vulnerabilities; see [Agentic Vulnerability Scanning, Patching, and Cybersecurity Evals](../playbooks/agentic-vulnerability-scanning-and-patching.md).
 
