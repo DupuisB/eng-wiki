@@ -1572,6 +1572,14 @@
       "title": "3D-GPT: Procedural 3D Modeling with Large Language Models",
       "url": "https://arxiv.org/html/2310.12945"
     },
+    "https://arxiv.org/html/2312.04511v3": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:56.376451+00:00",
+      "path": "raw/research/2026-01-31-an-llm-compiler-for-parallel-function-calling.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "An LLM Compiler for Parallel Function Calling",
+      "url": "https://arxiv.org/html/2312.04511v3"
+    },
     "https://arxiv.org/html/2402.16667v1": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T22:59:33.423939+00:00",
@@ -1683,6 +1691,14 @@
       "source": "research:ux-ui",
       "title": "UI2CodeN{}^{\\text{N}}: UI-to-Code Generation as Interactive Visual Optimization",
       "url": "https://arxiv.org/html/2511.08195"
+    },
+    "https://arxiv.org/html/2512.08296v1": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:55.869795+00:00",
+      "path": "raw/research/2023-06-23-towards-a-science-of-scaling-agent-systems.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "Towards a Science of Scaling Agent Systems",
+      "url": "https://arxiv.org/html/2512.08296v1"
     },
     "https://arxiv.org/html/2601.20404v1": {
       "compilation_status": "ingested",
@@ -1808,6 +1824,14 @@
       "title": "DeepWiki: AI docs for any repo",
       "url": "https://cognition.ai/blog/deepwiki"
     },
+    "https://cognition.com/blog/dont-build-multi-agents": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:56.551049+00:00",
+      "path": "raw/research/2025-06-12-dont-build-multi-agents.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "Don’t Build Multi-Agents",
+      "url": "https://cognition.com/blog/dont-build-multi-agents"
+    },
     "https://developers.figma.com/docs/code-connect/": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T16:25:45.833158+00:00",
@@ -1859,6 +1883,14 @@
       "source": "research:agent-wiki-docs",
       "title": "DeepWiki repository wikis",
       "url": "https://docs.devin.ai/work-with-devin/deepwiki"
+    },
+    "https://docs.langchain.com/oss/python/langgraph/pregel": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:56.870006+00:00",
+      "path": "raw/research/2026-11-13-langgraph-runtime.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "LangGraph runtime",
+      "url": "https://docs.langchain.com/oss/python/langgraph/pregel"
     },
     "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing": {
       "compilation_status": "ingested",
@@ -3920,6 +3952,14 @@
       "compilation_status": "ingested",
       "path": "raw/research/2026-06-18-provide-context-with-gemini-md-files.md"
     },
+    "https://ghuntley.com/ralph/": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:52.612766+00:00",
+      "path": "raw/research/2025-07-14-ralph-wiggum-as-a-software-engineer.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "Ralph Wiggum as a \"software engineer\"",
+      "url": "https://ghuntley.com/ralph/"
+    },
     "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-30T22:59:29.113805+00:00",
@@ -4979,6 +5019,14 @@
       "source": "research:skill-retention",
       "title": "How AI assistance impacts the formation of coding skills",
       "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+    },
+    "https://www.anthropic.com/research/building-effective-agents": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-05T17:24:52.495787+00:00",
+      "path": "raw/research/2024-12-19-building-effective-ai-agents.md",
+      "source": "research:loop-graph-orchestration-2026-12-05",
+      "title": "Building effective AI agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     },
     "https://www.anthropic.com/research/building-strong-safety-evaluations": {
       "compilation_status": "ingested",
