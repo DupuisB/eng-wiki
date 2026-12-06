@@ -71,6 +71,21 @@ def format_research_frontmatter(
     return f"---\n{dumped.strip()}\n---\n\n"
 
 
+def _arxiv_id_date(url: str) -> str | None:
+    """Infer YYYY-MM-01 submission month from modern arXiv URLs (YYMM.NNNNN)."""
+    parsed = urlparse(url)
+    host = parsed.netloc.lower().split(":")[0]
+    if host not in ("arxiv.org", "www.arxiv.org"):
+        return None
+    match = re.search(r"/(?:abs|html|pdf)/(\d{2})(\d{2})\.\d+", parsed.path)
+    if not match:
+        return None
+    yy, mm = int(match.group(1)), int(match.group(2))
+    if not 1 <= mm <= 12:
+        return None
+    return f"20{yy:02d}-{mm:02d}-01"
+
+
 def _rewrite_arxiv_candidates(url: str) -> list[str]:
     """Return ordered candidate URLs for arXiv PDF links (html first, then abs)."""
     parsed = urlparse(url)
@@ -114,6 +129,9 @@ def fetch_article_with_metadata(url: str) -> tuple[str, str, str] | None:
             else _fallback_title_from_url(url)
         )
         published_at = _normalize_date(str(raw_date) if raw_date else None)
+        arxiv_floor = _arxiv_id_date(candidate_url)
+        if arxiv_floor is not None and (not raw_date or published_at[:7] < arxiv_floor[:7]):
+            published_at = arxiv_floor
         return title, published_at, extracted.strip()
 
     return None
