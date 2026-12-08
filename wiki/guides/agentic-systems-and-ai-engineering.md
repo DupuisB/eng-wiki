@@ -1,7 +1,7 @@
 ---
 topic: "Guide: Agentic Systems & AI-Native Engineering"
 confidence: high
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 sources:
   - raw/articles/2024-12-19-building-effective-agents.md
   - raw/articles/2025-04-18-claude-code-best-practices-for-agentic-coding.md
@@ -44,6 +44,27 @@ sources:
   - raw/research/2026-01-31-an-llm-compiler-for-parallel-function-calling.md
   - raw/research/2026-11-13-langgraph-runtime.md
   - raw/research/2025-07-14-ralph-wiggum-as-a-software-engineer.md
+  - raw/research/2023-06-23-the-instruction-hierarchy-training-llms-to-prioritize-privileged-instructions.md
+  - raw/research/2025-02-12-openai-model-spec.md
+  - raw/research/2024-03-26-does-prompt-formatting-have-any-impact-on-llm-performance.md
+  - raw/research/2025-06-30-mcpverse-an-expansive-real-world-benchmark-for-agentic-tool-use.md
+  - raw/research/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.md
+  - raw/research/2026-09-15-prompt-caching.md
+  - raw/research/2021-01-17-what-makes-good-in-context-examples-for-gpt-3.md
+  - raw/research/2025-07-01-exploring-the-role-of-diversity-in-example-selection-for-in-context-learning.md
+  - raw/research/2021-04-18-fantastically-ordered-prompts-and-where-to-find-them-overcoming-few-shot-prompt.md
+  - raw/research/2005-01-01-calibrate-before-use-improving-few-shot-performance-of-language-models.md
+  - raw/research/2020-01-01-contrastive-chain-of-thought-prompting.md
+  - raw/research/2024-06-17-optimizing-instructions-and-demonstrations-for-multi-stage-language-model-progra.md
+  - raw/research/2024-08-01-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learnin.md
+  - raw/research/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.md
+  - raw/research/2024-03-07-let-me-speak-freely-a-study-on-the-impact-of-format-restrictions-on-performance.md
+  - raw/research/2024-03-07-say-what-you-mean-a-response-to-let-me-speak-freely.md
+  - raw/research/2025-01-18-jsonschemabench-a-rigorous-benchmark-of-structured-outputs-for-language-models.md
+  - raw/research/2025-02-13-crane-reasoning-with-constrained-llm-generation.md
+  - raw/research/2020-12-01-constrained-decoding-eliminates-structural-failures-in-small-llms-but-reveals-a.md
+  - raw/research/2024-01-01-constrained-decoding-harmful-or-beneficial-revisiting-its-impact-on-llm-performa.md
+  - raw/research/2024-11-22-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-language.md
 ---
 
 # Guide: Agentic Systems & AI-Native Engineering
@@ -67,6 +88,8 @@ Once tasks stretch past a single turn, the architecture itself needs to split ap
 Choosing the right control-flow topology—a single-threaded loop, a compiled parallel DAG, or a checkpointed cyclic state machine—matters just as much as the harness around it. Adding agents indiscriminately backfires on sequential or tool-heavy work, degrading accuracy once a single agent already clears roughly 45%, whereas DAG planners and Pregel-style state machines shine when tool calls can be parallelized or runs must pause and resume durably—examined in [Loop vs. Graph Agent Orchestration and Scaling Laws](../concepts/loop-vs-graph-agent-orchestration.md). At the minimalist extreme, greenfield builders often skip graph frameworks altogether and run a stateless `while` loop that wipes the context window on every iteration and stores all state in `specs/*`, `@fix_plan.md`, and Git; that operational discipline is laid out in [Ralph Wiggum and Fresh-Context Agent Loops](../playbooks/ralph-wiggum-and-fresh-context-loops.md). *(Sources: `raw/research/2024-12-19-building-effective-ai-agents.md`, `raw/research/2025-06-12-dont-build-multi-agents.md`, `raw/research/2023-06-23-towards-a-science-of-scaling-agent-systems.md`, `raw/research/2026-01-31-an-llm-compiler-for-parallel-function-calling.md`, `raw/research/2026-11-13-langgraph-runtime.md`, `raw/research/2025-07-14-ralph-wiggum-as-a-software-engineer.md`.)*
 
 Just as important is knowing when *not* to reach for a giant generative model. Many routing, gating, and classification steps in an agent loop are simple yes-or-no decisions where paying frontier latency and token prices makes no sense. Smaller, prompt-steered models designed specifically for bounded decisions handle those gates faster and far more predictably—see [Bounded Decision Models vs. Generative LLMs](../concepts/bounded-decision-models.md), alongside the broader hardware and cost curve in [Local AI Inference, Model Economics, and Architectures](../concepts/local-ai-and-frontier-model-economics.md). *(Source: `raw/articles/2026-09-28-small-decisions-engineering-a-leading-model.md`.)*
+
+Even at the single-turn prompt boundary, structure, example selection, and output constraints behave like systems interfaces rather than prose style choices. Treating `system`/`developer` roles as privileged control planes above untrusted tool outputs while keeping `tools` in native schema slots (`tools -> system -> messages`) prevents injection hijacks, avoids prompt-injected schema hallucinations, and preserves KV-cache prefix hits via logit-masking rather than mutating tool lists mid-run—explored in [System-Prompt Structure and Instruction Hierarchy](../concepts/system-prompt-structure-and-instruction-hierarchy.md) and [Tool-Description Placement and Prefix Caching](../concepts/tool-description-placement-and-prefix-caching.md). When demonstrating behavior, retrieving diverse, well-ordered exemplars in alternating message turns—or replacing hand-tuned prompts with `MIPRO` optimization—beats static blocks, while RL-trained reasoning models often perform best with zero-shot specs; see [Few-Shot Example Selection and Ordering](../concepts/few-shot-example-selection-and-ordering.md) and [Few-Shot Optimization and Tool Demonstrations](../playbooks/few-shot-optimization-and-tool-demonstrations.md). Finally, enforcing strict JSON schemas at decode time eliminates syntax failures (especially in small models) but cannot fix hollow or missed-intent semantics and will crush multi-step reasoning unless free-form scratchpad tokens are decoupled from final constrained output—detailed in [Structured-Output and Constrained-Decoding Failure Modes](../concepts/structured-output-and-constrained-decoding-failure-modes.md) and [Constrained Decoding Engines and JSON Schema Coverage](../concepts/constrained-decoding-engines-and-json-schema-coverage.md). *(Sources: `raw/research/2023-06-23-the-instruction-hierarchy-training-llms-to-prioritize-privileged-instructions.md`, `raw/research/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.md`, `raw/research/2025-06-30-mcpverse-an-expansive-real-world-benchmark-for-agentic-tool-use.md`, `raw/research/2024-06-17-optimizing-instructions-and-demonstrations-for-multi-stage-language-model-progra.md`, `raw/research/2024-08-01-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learnin.md`, `raw/research/2025-02-13-crane-reasoning-with-constrained-llm-generation.md`, `raw/research/2025-01-18-jsonschemabench-a-rigorous-benchmark-of-structured-outputs-for-language-models.md`.)*
 
 ## Containment Below the Model Layer
 
