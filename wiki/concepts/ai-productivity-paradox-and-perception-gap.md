@@ -1,11 +1,12 @@
 ---
 topic: AI Productivity Paradox and Perception Gap
 confidence: high
-last_verified: 2026-11-29
+last_verified: 2026-12-15
 sources:
   - raw/research/2025-07-10-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-produ.md
   - raw/research/2026-01-29-how-ai-assistance-impacts-the-formation-of-coding-skills.md
   - raw/research/2026-01-01-coding-on-copilot-2023-data-suggests-downward-pressure-on-code-quality.md
+  - raw/research/2026-12-07-can-coding-agents-accelerate-social-science.md
 ---
 
 # AI Productivity Paradox and Perception Gap
@@ -25,6 +26,10 @@ Controlled randomized trials in realistic software settings consistently refute 
 
 ### 3. Typing Velocity vs. Churn-Adjusted Output
 - **Line-generation illusion**: Headline claims of **55% faster** coding mask rising short-term churn (lines reverted/updated $<2$ weeks projected to **2× in 2024** across 153M changed LOC) and declining reuse (`raw/research/2026-01-01-coding-on-copilot-2023-data-suggests-downward-pressure-on-code-quality.md`).
+
+### 4. Non-Coding Bottlenecks in Knowledge Work (`Social Science RCT`)
+- **6-month randomized trial ($N=960$ randomized: 400 treated with 2 months free Claude Code/Max, 560 control; +248 early adopters)**: Treated researchers used AI more for data cleaning (**34% vs. 25%**), analysis (**42% vs. 35%**), and robustness checks (**39% vs. 28%**), paid for Claude Max afterward at **31% vs. 14%**, and started **14% more** empirical projects—yet showed **no increase in submitted/posted papers or LLM-graded paper quality** after 6 months (`raw/research/2026-12-07-can-coding-agents-accelerate-social-science.md`).
+- **Why output didn't budge**: The CLI harness narrowed usage to coding/cleaning rather than broader workflow redesign (unlike early adopters), leaving the binding constraints—**data availability and writing**—untouched (`raw/research/2026-12-07-can-coding-agents-accelerate-social-science.md`).
 
 ## Tensions & Trade-offs
 - **Scope Boundary of Slowdown (2025-07-10)**: METR's 19% slowdown applies to early-2025 IDE workflows on deeply familiar 1M+ LOC repositories; it does not claim slowdowns for unfamiliar codebases, boilerplate tasks, or high-sampling autonomous harnesses, and notes late-2025/2026 tools may shift the curve (`raw/research/2025-07-10-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-produ.md`).

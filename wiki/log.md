@@ -112,3 +112,9 @@
 - Archived 5 primary sources (`delusional-prompting`): `blog.manig.dev` ("Delusional Prompts: Why AI Agents Need Bigger Asks"), `SpecBench` (`arXiv:2605.21384`), `Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems` (`arXiv:2610.12822`), `LSCBench` (`arXiv:2610.14766`), and `Towards Understanding Specification Gaming in Reasoning Models` (`arXiv:2605.02269`).
 - Created `wiki/concepts/delusional-prompting-and-verification-bounds.md`, woven into `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md` (Pillar 3), and `wiki/index.md`.
 - Marked all 5 sources `"ingested"` in `state.json`.
+
+## 2026-12-15 — RESEARCH: Anthropic Agent Scaling, Governance, Pacing, & Verification (9 sources)
+- Archived 9 primary Anthropic Institute & Research sources (`anthropic-agents-2026-12-15`): `scaling-agents`, `recursive-self-improvement`, `measuring-pace-of-ai-development`, `multi-agent-governance`, `provable-inference` (`FlashProve`), `finding-logic-bugs`, `discovering-vulnerabilities-with-claude`, `social-science-rct`, and `agents-judgment-calls`.
+- Created `wiki/concepts/multi-agent-team-scaling-and-governance.md`, `wiki/concepts/ai-rd-automation-and-frontier-pacing-metrics.md`, and `wiki/concepts/provable-inference-zksnarks.md`.
+- Updated `wiki/playbooks/agentic-vulnerability-scanning-and-patching.md`, `wiki/concepts/ai-productivity-paradox-and-perception-gap.md`, `wiki/concepts/epistemic-and-comprehension-debt.md`, `wiki/concepts/loop-vs-graph-agent-orchestration.md`, `wiki/guides/agentic-systems-and-ai-engineering.md`, `wiki/pillars.md`, and `wiki/index.md`.
+- Marked all 9 sources `"ingested"` in `state.json`.

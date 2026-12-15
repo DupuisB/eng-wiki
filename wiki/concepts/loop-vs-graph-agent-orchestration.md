@@ -42,3 +42,4 @@ Controlled evaluation across **180 configurations** (3 LLM families: OpenAI, Goo
 - [Ralph Wiggum and Fresh-Context Agent Loops](../playbooks/ralph-wiggum-and-fresh-context-loops.md)
 - [Long-Running Agent Harnesses and Multi-Agent Coordination](../concepts/long-running-agent-harnesses.md)
 - [Agentic Software Factories and Anti-Slop Engineering](../playbooks/agentic-software-factories.md)
+- [Multi-Agent Team Scaling and Political-Economy Governance](../concepts/multi-agent-team-scaling-and-governance.md)
