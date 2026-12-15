@@ -5012,6 +5012,30 @@
       "title": "Writing effective tools for agents — with agents",
       "url": "https://www.anthropic.com/research/writing-tools-for-agents"
     },
+    "https://www.anthropic.com/institute/measuring-pace-of-ai-development": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.269847+00:00",
+      "path": "raw/research/2026-12-15-measurements-for-understanding-the-pace-of-ai-development-inside-frontier-labs.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Measurements for understanding the pace of AI development inside frontier labs",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+    },
+    "https://www.anthropic.com/institute/recursive-self-improvement": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.057612+00:00",
+      "path": "raw/research/2026-09-18-when-ai-builds-itself.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "When AI builds itself",
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement"
+    },
+    "https://www.anthropic.com/institute/scaling-agents": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:32.903038+00:00",
+      "path": "raw/research/2026-12-15-evidence-from-scaling-agents-at-anthropic.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
     "https://www.anthropic.com/research/AI-assistance-coding-skills": {
       "compilation_status": "ingested",
       "fetched_at": "2026-11-29T21:03:21.384164+00:00",
@@ -5019,6 +5043,14 @@
       "source": "research:skill-retention",
       "title": "How AI assistance impacts the formation of coding skills",
       "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+    },
+    "https://www.anthropic.com/research/agents-judgment-calls": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.582819+00:00",
+      "path": "raw/research/2026-10-27-how-ai-agents-shape-experts-judgment-calls.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "How AI agents shape experts’ judgment calls",
+      "url": "https://www.anthropic.com/research/agents-judgment-calls"
     },
     "https://www.anthropic.com/research/building-effective-agents": {
       "compilation_status": "ingested",
@@ -5052,6 +5084,22 @@
       "title": "Confidential Inference via Trusted Virtual Machines",
       "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
     },
+    "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:34.267559+00:00",
+      "path": "raw/research/2026-10-27-discovering-and-exploiting-vulnerabilities-in-critical-real-world-software-with.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Discovering and exploiting vulnerabilities in critical, real-world software with Claude",
+      "url": "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude"
+    },
+    "https://www.anthropic.com/research/finding-logic-bugs": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:34.067947+00:00",
+      "path": "raw/research/2026-12-02-finding-logic-bugs-without-general-purpose-bug-oracles.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs"
+    },
     "https://www.anthropic.com/research/formal-verification": {
       "compilation_status": "ingested",
       "fetched_at": "2026-12-05T20:27:09.665039+00:00",
@@ -5068,6 +5116,14 @@
       "title": "Migrating our Messages API to Rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
     },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.431190+00:00",
+      "path": "raw/research/2026-12-09-the-political-economy-of-multi-agent-governance.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
     "https://www.anthropic.com/research/property-based-testing": {
       "compilation_status": "ingested",
       "fetched_at": "2026-12-05T20:27:06.578677+00:00",
@@ -5075,6 +5131,22 @@
       "source": "research:ambitious-prompting-property-tests-2026-12-05",
       "title": "Finding bugs with Claude and property-based testing",
       "url": "https://www.anthropic.com/research/property-based-testing"
+    },
+    "https://www.anthropic.com/research/provable-inference": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.917406+00:00",
+      "path": "raw/research/2026-11-02-progress-on-provable-inference-for-large-language-models.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Progress on provable inference for large language models",
+      "url": "https://www.anthropic.com/research/provable-inference"
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "compilation_status": "ingested",
+      "fetched_at": "2026-12-15T22:18:33.740031+00:00",
+      "path": "raw/research/2026-12-07-can-coding-agents-accelerate-social-science.md",
+      "source": "research:anthropic-agents-2026-12-15",
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct"
     },
     "https://www.datadoghq.com/blog/engineering/2023-03-08-deep-dive-into-incident-response/": {
       "compilation_status": "ingested",
